@@ -1,189 +1,65 @@
 id,site,job_url,job_url_direct,title,company,location,date_posted,job_type,salary_source,interval,min_amount,max_amount,currency,is_remote,job_level,job_function,listing_type,emails,description,company_industry,company_url,company_logo,company_url_direct,company_addresses,company_num_employees,company_revenue,company_description,skills,experience_range,company_rating,company_reviews_count,vacancy_count,work_from_home_type,search_site,search_term,search_location,job_key,match_score,matched_roles,matched_high_priority,matched_additional,matched_patching,matched_automation,matched_storage,matched_cloud,experience_status,location_match,excluded
-in-dbf217c4a08ebb23,indeed,https://in.indeed.com/viewjob?jk=dbf217c4a08ebb23,https://forterro.pinpointhq.com/fr/postings/281f6edf-91b2-4a45-b5b1-779b2f108c77,Infrastructure Services Talent Community - Linux Administrators to Principal Consultants,Forterro,"KA, India",2026-11-26,,,,,,,False,,,,,"We are continuing to grow our Infrastructure Services capability and are looking to connect with experienced infrastructure professionals interested in future opportunities with Forterro.
+nk-051126011501,naukri,https://www.naukri.com/job-listings-linux-system-administrator-rhel-ansible-tower-mandate-5-to-7-years-kiya-ai-chennai-5-to-7-years-051126011501,,Linux System Administrator(RHEL & Ansible Tower Mandate)_ 5 To 7 years,Kiya.ai,"Chennai, India",2026-11-30,,,,,,,False,,,,,,,https://www.naukri.com/kiya-ai-jobs-careers-18947,https://img.naukimg.com/logo_images/groups/v1/1140540.gif,,,,,,"Redhat Linux, Bash Shell, Shell scripting, System administration, Perl Script, System, Linux system administration, Linux",5-7 Yrs,3.9,787.0,4.0,Hybrid,naukri,Linux System Administrator,"Chennai, Tamil Nadu, India",https://www.naukri.com/job-listings-linux-system-administrator-rhel-ansible-tower-mandate-5-to-7-years-kiya-ai-chennai-5-to-7-years-051126011501,62,Linux System Administrator,"Linux, RHEL, Ansible",,,ansible,,,1,True,False
+in-42a22786f67d4ecf,indeed,https://in.indeed.com/viewjob?jk=42a22786f67d4ecf,https://claranet.keka.com/careers/jobdetails/155142?source=indeed%20job%20posts,DevOps System Administrator,Claranet,"TS, India",2026-11-29,,,,,,,False,,,,,"**Company Overview**
 
-**We recruit across a range of levels, from hands-on Linux Administrators and Infrastructure Services Consultants through to experienced Principal Consultants.**
+Claranet, founded and led by Charles Nasser, Founder and CEO, is a global technology services provider with €600m revenue, 10,000+ customers, 3,300 staff worldwide, and a 130-employee base in India.
 
-This is an evergreen opportunity rather than recruitment for one specific vacancy today. By joining our talent community, you can be considered for future Infrastructure Services opportunities that match your experience, technical expertise and career aspirations.
+For over 30 years, Claranet has helped clients modernize, secure, and optimize their digital ecosystems through expertise in Cloud, Data, AI, Cybersecurity, and Applications. The Core Cloud India team acts as an extended frontline support team for Claranet France. Working in an Agile and DevOps-driven environment, you will contribute to outsourcing and digital transformation projects while continuing to build your expertise across private and public cloud platforms.
 
-Département
+**Position Summary**
 
-Product Development & Research
-
-Type d'emploi
-
-Permanent
-
-Emplacement
-
-Inde, Bangalore
-
-Type de lieu de travail
-
-Hybride
-
-**What you could be working on**
---------------------------------
-
-Our Infrastructure Services teams support business-critical ERP and enterprise application environments for customers, helping ensure their systems remain stable, secure and high performing.
-
-Depending on your level and experience, your work could include:
-
-* Administering and supporting Linux-based server environments
-* Supporting ERP and other business-critical application infrastructure
-* Working with virtualised and cloud-hosted environments
-* Delivering system upgrades, patching, maintenance and migrations
-* Monitoring and optimising system performance, capacity and reliability
-* Diagnosing infrastructure issues and identifying root causes
-* Supporting infrastructure modernisation and customer technology projects
-* Managing networking, connectivity and secure remote-access requirements
-* Working directly with customers on technical issues, maintenance and projects
-* Collaborating across Consulting, Professional Services, Support and Development teams
-* Sharing technical knowledge and mentoring colleagues
-* At more senior levels, taking ownership of complex customer environments, leading technical activities and acting as a technical authority
-
-**Who we are looking for**
---------------------------
-
-Our opportunities span **Linux Administrator, Infrastructure Services Consultant, Senior Consultant and Principal Consultant-level profiles**.
-
-You might be a hands-on Linux Administrator looking to develop further into infrastructure services and consulting. Alternatively, you may already be an experienced customer-facing infrastructure professional or Principal Consultant who takes ownership of complex technical environments.
-
-Rather than provide a long checklist of technologies, we want to understand **what you genuinely know and where your technical strengths lie**.
-
-We are particularly interested in:
-
-* The technologies and infrastructure environments you work with today
-* Your experience administering Linux-based systems
-* The enterprise applications or ERP environments you have supported
-* Your experience with virtualisation, networking and cloud infrastructure
-* The upgrades, migrations or infrastructure projects you have delivered
-* The complexity and scale of the environments you have supported
-* How you approach troubleshooting and root-cause analysis
-* Your experience working directly with customers
-* The level of technical ownership and responsibility you currently hold
-
-You do not need experience with every technology used within Forterro. We are looking for strong infrastructure fundamentals, genuine technical capability and the ability to learn and adapt to new environments.
-
-### **Opportunities at different levels**
-
-The scope of our roles varies according to experience.
-
-As a **Linux Administrator or developing Infrastructure Services professional**, you might focus primarily on hands-on system administration, maintenance, monitoring, troubleshooting and supporting customer environments.
-
-As an experienced **Infrastructure Services Consultant**, you may take greater ownership of customer environments, independently deliver upgrades and projects, resolve more complex technical problems and work directly with customers.
-
-At **Senior and Principal Consultant level**, opportunities can involve taking ownership of complex environments, leading significant technical activities, acting as an escalation point, influencing technical decisions, mentoring colleagues and contributing to standards and best practices.
-
-We consider technical depth, complexity of experience, autonomy, customer responsibility and leadership when determining which opportunity and level may be the best fit.
-
-### **What matters to us**
-
-Technical capability is important, but so is how you apply it.
-
-We are looking for people who can solve problems methodically, take ownership and communicate effectively with technical and non-technical stakeholders.
-
-Fluent English is required. Additional language capabilities, including German, may be valuable for some opportunities.
-
-**Interested?**
----------------
-
-If you are a **Linux Administrator, Infrastructure Services professional or experienced Principal Consultant**, we would like to hear from you.
-
-Tell us about **the technologies you genuinely work with, the environments you have supported and the infrastructure problems you have solved**.
-
-Join our Infrastructure Services talent community and, when a suitable opportunity becomes available, our Talent Acquisition team can contact you to explore whether there is a match.
-
-**À propos de Forterro**
-------------------------
-
-Fondée en 2012, la société Forterro s'est développée pour devenir un leader dans le domaine des solutions logicielles pour le marché industriel- avec des implantations dans les principales économies manufacturières en Europe, ainsi que des centres régionaux de services clients et des centres de R&D dans le monde entier. Depuis plus de 40 bureaux, nos plus de 2500 employés fournissent des logiciels à plus de 13 000 entreprises industrielles et en assurent le support. Nos produits sont profondément ancrés dans les exigences de leur zone géographique locale. Chacun d'entre eux est conçu pour renforcer et augmenter la capacité de nos clients à opérer efficacement et à être compétitifs.",,https://in.indeed.com/cmp/Forterro,,,,,,,,,5.0,1.0,,,indeed,Linux Administrator,"Bengaluru, Karnataka, India",https://in.indeed.com/viewjob?jk=dbf217c4a08ebb23,56,Linux Administrator,"Linux, Root Cause Analysis","OCI, Networking, System Performance",patching,,,oci,0,True,False
-li-4493244613,linkedin,https://www.linkedin.com/jobs/view/4493244613,,Infrastructure Engineer(Linux Administration & AWS),DAZN,Greater Hyderabad Area,2026-11-27,,,,,,,False,,,,,,,https://uk.linkedin.com/company/dazn,,,,,,,,,,,,,linkedin,Linux System Administrator,"Hyderabad, Telangana, India",https://www.linkedin.com/jobs/view/4493244613,53,Infrastructure Engineer,"Linux, Linux Administration",AWS,,,,aws,0,True,False
-in-554dfd413d7807eb,indeed,https://in.indeed.com/viewjob?jk=554dfd413d7807eb,https://careers.srmtech.com/jobs/Careers/664168000027136099/Senior-DevOps-Engineer-%E2%80%93-SRE-SaaS-Operations?source=CareerSite,Senior DevOps Engineer – SRE & SaaS Operations,SRM Technologies,"TN, India",2026-11-26,fulltime,,,,,,False,,,,,"**Job Information**
--------------------
-
-* Date Opened 11/26/2026
-* Job Type Full time
-* City Chennai
-* State/Province Tamil Nadu
-* Country India
-* Zip/Postal Code 600096
-* Industry Technology
-
-**Job Description**
--------------------
-
-**Experience:** 5 – 8 Years
-
-**Location:** Chennai / Hybrid / Remote
-
-**Employment Type:** Full-Time
-
-**Role Overview**
-=================
-
-Seeking a DevOps Engineer with strong SRE expertise and SaaS platform operations experience. The role focuses on reliability, availability, scalability, automation, incident response, and 24x7 production support.
+The DevOps System Administrator supports client platforms across web technologies, hosting, systems, applications, middleware, databases, networks, monitoring, configuration management, release management, and Infrastructure as Code. The role focuses on platform performance, reliability, and availability.
 
 **Key Responsibilities**
-========================
 
-* Design and manage CI/CD pipelines.
-* Automate infrastructure using Terraform and Ansible.
-* Manage Kubernetes and cloud-native platforms.
-* Participate in 24x7 support and on-call rotations.
-* Perform RCA and service reliability improvements.
-* Support major incidents and SLA commitments.
+* Develop and maintain CI/CD pipelines for secure, reliable deployments.
+* Execute operations and planned service requests in line with procedures.
+* Manage events, incidents, and configuration requests through resolution.
+* Troubleshoot production issues, perform RCA, and automate recurring fixes.
+* Collaborate with cross-functional teams to support effective delivery.
+* Continuously build technical knowledge to improve service quality.
+* Work EMEA hours: **11:30 AM – 9:00 PM IST**.
 
-**Required Skills**
-===================
+**Required Experience and Skills**
 
-* AWS, Azure, or GCP
-* Docker, Kubernetes, OpenShift
-* Jenkins, GitHub Actions, Azure DevOps, GitLab CI/CD
-* Terraform, Ansible, CloudFormation
-* Prometheus, Grafana, Splunk, Datadog
-* Python, Bash, PowerShell
-* Linux Administration
+* Minimum 3 years’ experience in DevOps, systems engineering, system administration, or a similar technical operations role.
+* Shell Scripting: Advanced Bash/shell scripting for automation, administration, and monitoring.
+* Troubleshooting: Ability to diagnose CPU, memory, disk I/O, and network issues using standard Linux tools.
+* Networking: Understanding of Linux networking, routing, DNS, and firewall tools.
+* Configuration Management : Experience managing server configuration at scale using Puppet.
+* Cloud Platforms : Hands-on experience with AWS, Microsoft Azure, or Google Cloud.
+* DevOps Toolchain: Experience with Ansible, Kubernetes, Terraform, GitHub, and GitLab.
+* Automation: Proficiency in Python, Bash, and PowerShell.
 
-**SaaS Architecture Experience**
-================================
+**Preferred Qualifications**
 
-* Multi-tenant SaaS platforms
-* Microservices and API architectures
-* High Availability and Disaster Recovery
-* Cloud-native design and scalability
-* Security, IAM and governance controls
+* Relevant certifications such as AWS DevOps Engineer, CKA, Terraform Associate, RHCSA, RHCE, or LFCS.
+* Familiarity with database management and network security concepts.
 
-**Incident Management**
-=======================
+As a member of frontline customer support, you will work in a full DevOps environment. The performance and availability of the platforms are at the center of your mission. You will work as a DevOps System Administrator on clients’ projects with a complete technical ecosystem related to Web technologies (application engines, webserver, databases, network, etc.) and hosting (monitoring, code management, configuration and release management, IaaC, etc...).
 
-* Basic understanding of ITIL Incident Management
-* Major Incident coordination and escalation
-* Problem Management and RCA documentation
-* ServiceNow exposure preferred
+You’ll receive the training needed to become a true jack-of-all-trades, capable of quickly and independently handling issues related to systems, applications, middleware, databases, and networks.
 
-**Mandatory Requirements**
-==========================
+**Behavioral Competencies**
 
-* 5-8 years relevant experience
-* Strong DevOps and SRE background
-* Willingness to work in 24x7 rotational shifts
-* Excellent communication and stakeholder management
+* Autonomous, curious, rigorous, and proactive.
+* Strong communication, analytical, and problem-solving skills.
+* Adaptable to varied technical assignments and changing priorities.
+* Customer-focused, collaborative, open-minded, and team-oriented.
 
-**Preferred Certifications**
-============================
+**Benefits**
 
-* AWS Certified DevOps Engineer – Professional
-* Microsoft Azure DevOps Engineer Expert
-* Azure Administrator Associate
-* Certified Kubernetes Administrator (CKA)
-* Terraform Associate
-* ITIL Foundation Certification
-* Google Professional Cloud DevOps Engineer",,https://in.indeed.com/cmp/Srm-Technologies,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/8347dba7475c7e80e262c498446e8231,http://www.srmtechusa.com,"Woburn, MA",11 to 50,less than $1M (USD),,,,3.7,50.0,,,indeed,Linux Administrator,"Chennai, Tamil Nadu, India",https://in.indeed.com/viewjob?jk=554dfd413d7807eb,50,,"Linux, Linux Administration, Bash, Shell, Ansible, RCA, Incident Management","AWS, OCI, GCP, Grafana, Recovery, Disaster Recovery, ServiceNow, ITIL, SLA, Incident Management, Production Support, High Availability",,"ansible, bash, shell, automation",,"aws, oci, gcp",1,True,False
-li-4449815121,linkedin,https://www.linkedin.com/jobs/view/4449815121,,Linux System Administrator (IT Infrastructure & Operations),Analog Devices,Greater Bengaluru Area,2026-11-26,,,,,,,False,,,,,,,https://www.linkedin.com/company/analog-devices,,,,,,,,,,,,,linkedin,Linux System Administrator,"Bengaluru, Karnataka, India",https://www.linkedin.com/jobs/view/4449815121,48,Linux System Administrator,Linux,,,,,,0,True,False
-li-4493885888,linkedin,https://www.linkedin.com/jobs/view/4493885888,,Vista Plus Administrator (Linux Production Support),ZettaMine Labs Pvt. Ltd.,"Bengaluru, Karnataka, India",2026-11-27,,,,,,,False,,,,,,,https://in.linkedin.com/company/zettamine-labs,,,,,,,,,,,,,linkedin,Linux System Administrator,"Bengaluru, Karnataka, India",https://www.linkedin.com/jobs/view/4493885888,48,Linux Production Support,Linux,Production Support,,,,,0,True,False
-nk-271126932674,naukri,https://www.naukri.com/job-listings-windows-linux-administrator-with-japanese-bilingual-experience-capgemini-technology-services-india-limited-chennai-3-to-6-years-271126932674,,Windows/Linux Administrator with Japanese Bilingual Experience,Capgemini,"Chennai, India",2026-11-27,,,,,,,False,,,,,,,https://www.naukri.com/capgemini-jobs-careers-649,https://img.naukimg.com/logo_images/groups/v1/1288.gif,,,,,,"Windows administration, Change, Servicenow, Microsoft Windows, Operations management, Cloud, Japanese, Incident management",3-6 Yrs,3.6,61235.0,,Work from office,naukri,Linux Administrator,"Chennai, Tamil Nadu, India",https://www.naukri.com/job-listings-windows-linux-administrator-with-japanese-bilingual-experience-capgemini-technology-services-india-limited-chennai-3-to-6-years-271126932674,48,Linux Administrator,Linux,,,,,,0,True,False
-li-4491926361,linkedin,https://www.linkedin.com/jobs/view/4491926361,,Linux Systems Engineer – Trading Infrastructure,Ambition,"Bengaluru, Karnataka, India",2026-11-28,,,,,,,False,,,,,,,https://au.linkedin.com/company/ambitionrecruitment,,,,,,,,,,,,,linkedin,Linux System Administrator,"Bengaluru, Karnataka, India",https://www.linkedin.com/jobs/view/4491926361,48,Linux Systems Engineer,Linux,,,,,,0,True,False
-nk-271126053306,naukri,https://www.naukri.com/job-listings-vista-plus-administrator-linux-production-support-zettamine-labs-hyderabad-chennai-bengaluru-5-to-7-years-271126053306,,Vista Plus Administrator (Linux Production Support),Zettamine Labs,"Hyderabad, Chennai, Bengaluru, India",2026-11-27,,direct_data,yearly,700000.0,1000000.0,INR,False,,,,,,,https://www.naukri.com/zettamine-labs-jobs-careers-4229034,https://img.naukimg.com/logo_images/groups/v1/4641467.gif,,,,,,"Production support, Linux administration, Installation, Windows Vista, Administration, Production, Linux, Installation",5-7 Yrs,,,3.0,Work from office,naukri,Linux Administrator,"Hyderabad, Telangana, India",https://www.naukri.com/job-listings-vista-plus-administrator-linux-production-support-zettamine-labs-hyderabad-chennai-bengaluru-5-to-7-years-271126053306,48,Linux Production Support,Linux,Production Support,,,,,0,True,False
-li-4493855931,linkedin,https://www.linkedin.com/jobs/view/4493855931,,Cloud Operations Engineer,NiCE,"Pune City, Maharashtra, India",2026-11-27,,,,,,,False,,,,,,,https://www.linkedin.com/company/nice-systems,,,,,,,,,,,,,linkedin,Linux Administrator,"Pune, Maharashtra, India",https://www.linkedin.com/jobs/view/4493855931,45,"Cloud Operations Engineer, Cloud Operations",,,,,,,0,True,False
-li-4493833723,linkedin,https://www.linkedin.com/jobs/view/4493833723,,Senior Core Infrastructure Engineer,Oracle,"Chennai, Tamil Nadu, India",2026-11-26,,,,,,,False,,,,,,,https://www.linkedin.com/company/oracle,,,,,,,,,,,,,linkedin,Linux Administrator,"Chennai, Tamil Nadu, India",https://www.linkedin.com/jobs/view/4493833723,45,Infrastructure Engineer,,,,,,,0,True,False
-li-4493844234,linkedin,https://www.linkedin.com/jobs/view/4493844234,,Cloud & DevOps Infrastructure Engineer,Barclays,"Pune Division, Maharashtra, India",2026-11-28,,,,,,,False,,,,,,,https://uk.linkedin.com/company/barclays-bank,,,,,,,,,,,,,linkedin,Linux Administrator,"Pune, Maharashtra, India",https://www.linkedin.com/jobs/view/4493844234,45,Infrastructure Engineer,,,,,,,0,True,False
+* Competitive compensation.
+* Group Medical Insurance (including parental coverage), Group Term Life, and Personal Accident Insurance.
+* Tax-efficient flexible benefits.
+* Statutory benefits (PF, Gratuity).
+* Continuous learning and development opportunities.
+* Flexible work arrangements and strong focus on work–life balance.",,https://in.indeed.com/cmp/Claranet,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/5f3ee001b15d1e988d064080d7d0efac,https://www.claranet.com,"London, England","1,001 to 5,000",$100M to $500M (USD),Claranet is a provider of managed ICT services in Western Europe. The company operate 32 data centre facilities and provides managed network services as a network aggregator.,,,3.3,51.0,,,indeed,Linux Administrator,"Hyderabad, Telangana, India",https://in.indeed.com/viewjob?jk=42a22786f67d4ecf,53,,"Linux, Bash, Shell Scripting, Shell, Ansible, RCA","AWS, OCI, Google Cloud, DNS, Firewall, Networking, DNS, Server Configuration",,"ansible, bash, shell scripting, shell, automation",,"aws, oci, google cloud",0,False,False
+nk-201126015237,naukri,https://www.naukri.com/job-listings-linux-administrator-aws-image-builder-engineer-infosys-pune-chennai-bengaluru-8-to-13-years-201126015237,,Linux Administrator / AWS Image Builder Engineer,Infosys,"Pune, Chennai, Bengaluru, India",2026-11-30,,,,,,,False,,,,,,,https://www.naukri.com/infosys-jobs-careers-11244,https://img.naukimg.com/logo_images/groups/v1/13832.gif,,,,,,"Amazon Ec2, Linux administration, AWS, Cloud, RHEL, Patching, Ami, Administration",8-13 Yrs,3.5,55367.0,10.0,Hybrid,naukri,Linux Administrator,"Pune, Maharashtra, India",https://www.naukri.com/job-listings-linux-administrator-aws-image-builder-engineer-infosys-pune-chennai-bengaluru-8-to-13-years-201126015237,50,Linux Administrator,Linux,AWS,,,,aws,0,True,False
+nk-301126020890,naukri,https://www.naukri.com/job-listings-linux-administrator-kairos-technologies-bengaluru-3-to-5-years-301126020890,,Linux Administrator,Kairos Technologies,"Bengaluru, India",2026-11-30,,direct_data,yearly,1200000.0,1400000.0,INR,False,,,,,,,https://www.naukri.com/kairos-technologies-jobs-careers-123867647,https://img.naukimg.com/logo_images/groups/v1/4673477.gif,,,,,,"Networking Concepts, Administration, KVM, Networking, Storage, Concepts, Linux, Linux administration",3-5 Yrs,3.5,59.0,5.0,Hybrid,naukri,Linux Administrator,"Bengaluru, Karnataka, India",https://www.naukri.com/job-listings-linux-administrator-kairos-technologies-bengaluru-3-to-5-years-301126020890,48,Linux Administrator,Linux,,,,,,0,True,False
+nk-301126002306,naukri,https://www.naukri.com/job-listings-linux-system-administrator-vilwaa-tech-enablers-chennai-4-to-7-years-301126002306,,Linux System Administrator,Vilwaa Tech Enablers,"Chennai, India",2026-11-30,,direct_data,yearly,800000.0,1600000.0,INR,False,,,,,,,https://www.naukri.com/vilwaa-tech-enablers-jobs-careers-124023660,https://img.naukimg.com/logo_images/groups/v1/10877914.gif,,,,,,"Iac, Boot, Spring Boot, Shell scripting, System administration, Elk, Devops, Incident Resolution",4-7 Yrs,,,,Work from office,naukri,Linux System Administrator,"Chennai, Tamil Nadu, India",https://www.naukri.com/job-listings-linux-system-administrator-vilwaa-tech-enablers-chennai-4-to-7-years-301126002306,48,Linux System Administrator,Linux,,,,,,0,True,False
+li-4436197883,linkedin,https://www.linkedin.com/jobs/view/4436197883,,Cloud Platforms Infrastructure Engineer,Guidehouse,"Chennai, Tamil Nadu, India",2026-11-30,,,,,,,False,,,,,,,https://www.linkedin.com/company/guidehouse,,,,,,,,,,,,,linkedin,Linux Administrator,"Chennai, Tamil Nadu, India",https://www.linkedin.com/jobs/view/4436197883,45,Infrastructure Engineer,,,,,,,0,True,False
+li-4487611955,linkedin,https://www.linkedin.com/jobs/view/4487611955,,Sr Engineer - Cloud Operations,Tata Communications,"Chennai, Tamil Nadu, India",2026-11-29,,,,,,,False,,,,,,,https://in.linkedin.com/company/tata-communication,,,,,,,,,,,,,linkedin,Linux Administrator,"Chennai, Tamil Nadu, India",https://www.linkedin.com/jobs/view/4487611955,45,Cloud Operations,,,,,,,0,True,False
+nk-301126028067,naukri,https://www.naukri.com/job-listings-infrastructure-engineer-redwood-software-india-hyderabad-3-to-6-years-301126028067,,Infrastructure Engineer,Redwood Software India,"Hyderabad, India",2026-11-30,,,,,,,False,,,,,,,https://www.naukri.com/redwood-india-jobs-careers-125588908,https://img.naukimg.com/logo_images/groups/v1/12403989.gif,,,,,,"Windows administration, Windows Server Administration, Microsoft Windows, Microsoft Azure, Cloud, AWS, Infrastructure, Tools",3-6 Yrs,2.4,10.0,,Hybrid,naukri,Linux Administrator,"Hyderabad, Telangana, India",https://www.naukri.com/job-listings-infrastructure-engineer-redwood-software-india-hyderabad-3-to-6-years-301126028067,45,Infrastructure Engineer,,,,,,,0,True,False
+li-4493844234,linkedin,https://www.linkedin.com/jobs/view/4493844234,,Cloud & DevOps Infrastructure Engineer,Barclays,"Pune Division, Maharashtra, India",2026-11-28,,,,,,,False,,,,,,,https://uk.linkedin.com/company/barclays-bank,,,,,,,,,,,,,linkedin,Linux System Administrator,"Pune, Maharashtra, India",https://www.linkedin.com/jobs/view/4493844234,45,Infrastructure Engineer,,,,,,,0,True,False
+nk-051126911195,naukri,https://www.naukri.com/job-listings-hybrid-cloud-infrastructure-engineer-ws-atkins-india-private-limited-gurugram-bengaluru-5-to-10-years-051126911195,,Hybrid Cloud Infrastructure Engineer,AtkinsRéalis,"Bengaluru, Gurugram, India",2026-11-30,,,,,,,False,,,,,,,https://www.naukri.com/atkinsr-alis-jobs-careers-25521,https://img.naukimg.com/logo_images/groups/v1/26078.gif,,,,,,"Cloud Infrastructure, Azure Devops, Architecture, Migration, Azure Iaas, Gateways, Application, Cloud Operations",5-10 Yrs,3.7,1567.0,,Work from office,naukri,Linux System Administrator,"Bengaluru, Karnataka, India",https://www.naukri.com/job-listings-hybrid-cloud-infrastructure-engineer-ws-atkins-india-private-limited-gurugram-bengaluru-5-to-10-years-051126911195,45,"Infrastructure Engineer, Cloud Infrastructure Engineer",,,,,,,0,True,False
