@@ -1,60 +1,5 @@
 id,site,job_url,job_url_direct,title,company,location,date_posted,job_type,salary_source,interval,min_amount,max_amount,currency,is_remote,job_level,job_function,listing_type,emails,description,company_industry,company_url,company_logo,company_url_direct,company_addresses,company_num_employees,company_revenue,company_description,skills,experience_range,company_rating,company_reviews_count,vacancy_count,work_from_home_type,search_site,search_term,search_location,job_key,match_score,matched_roles,matched_high_priority,matched_additional,matched_patching,matched_automation,matched_storage,matched_cloud,experience_status,location_match,excluded
-nk-051126011501,naukri,https://www.naukri.com/job-listings-linux-system-administrator-rhel-ansible-tower-mandate-5-to-7-years-kiya-ai-chennai-5-to-7-years-051126011501,,Linux System Administrator(RHEL & Ansible Tower Mandate)_ 5 To 7 years,Kiya.ai,"Chennai, India",2026-11-30,,,,,,,False,,,,,,,https://www.naukri.com/kiya-ai-jobs-careers-18947,https://img.naukimg.com/logo_images/groups/v1/1140540.gif,,,,,,"Redhat Linux, Bash Shell, Shell scripting, System administration, Perl Script, System, Linux system administration, Linux",5-7 Yrs,3.9,789.0,4.0,Hybrid,naukri,Linux System Administrator,"Chennai, Tamil Nadu, India",https://www.naukri.com/job-listings-linux-system-administrator-rhel-ansible-tower-mandate-5-to-7-years-kiya-ai-chennai-5-to-7-years-051126011501,62,Linux System Administrator,"Linux, RHEL, Ansible",,,ansible,,,1,True,False
-in-42a22786f67d4ecf,indeed,https://in.indeed.com/viewjob?jk=42a22786f67d4ecf,https://claranet.keka.com/careers/jobdetails/155142?source=indeed%20job%20posts,DevOps System Administrator,Claranet,"TS, India",2026-11-29,,,,,,,False,,,,,"**Company Overview**
-
-Claranet, founded and led by Charles Nasser, Founder and CEO, is a global technology services provider with €600m revenue, 10,000+ customers, 3,300 staff worldwide, and a 130-employee base in India.
-
-For over 30 years, Claranet has helped clients modernize, secure, and optimize their digital ecosystems through expertise in Cloud, Data, AI, Cybersecurity, and Applications. The Core Cloud India team acts as an extended frontline support team for Claranet France. Working in an Agile and DevOps-driven environment, you will contribute to outsourcing and digital transformation projects while continuing to build your expertise across private and public cloud platforms.
-
-**Position Summary**
-
-The DevOps System Administrator supports client platforms across web technologies, hosting, systems, applications, middleware, databases, networks, monitoring, configuration management, release management, and Infrastructure as Code. The role focuses on platform performance, reliability, and availability.
-
-**Key Responsibilities**
-
-* Develop and maintain CI/CD pipelines for secure, reliable deployments.
-* Execute operations and planned service requests in line with procedures.
-* Manage events, incidents, and configuration requests through resolution.
-* Troubleshoot production issues, perform RCA, and automate recurring fixes.
-* Collaborate with cross-functional teams to support effective delivery.
-* Continuously build technical knowledge to improve service quality.
-* Work EMEA hours: **11:30 AM – 9:00 PM IST**.
-
-**Required Experience and Skills**
-
-* Minimum 3 years’ experience in DevOps, systems engineering, system administration, or a similar technical operations role.
-* Shell Scripting: Advanced Bash/shell scripting for automation, administration, and monitoring.
-* Troubleshooting: Ability to diagnose CPU, memory, disk I/O, and network issues using standard Linux tools.
-* Networking: Understanding of Linux networking, routing, DNS, and firewall tools.
-* Configuration Management : Experience managing server configuration at scale using Puppet.
-* Cloud Platforms : Hands-on experience with AWS, Microsoft Azure, or Google Cloud.
-* DevOps Toolchain: Experience with Ansible, Kubernetes, Terraform, GitHub, and GitLab.
-* Automation: Proficiency in Python, Bash, and PowerShell.
-
-**Preferred Qualifications**
-
-* Relevant certifications such as AWS DevOps Engineer, CKA, Terraform Associate, RHCSA, RHCE, or LFCS.
-* Familiarity with database management and network security concepts.
-
-As a member of frontline customer support, you will work in a full DevOps environment. The performance and availability of the platforms are at the center of your mission. You will work as a DevOps System Administrator on clients’ projects with a complete technical ecosystem related to Web technologies (application engines, webserver, databases, network, etc.) and hosting (monitoring, code management, configuration and release management, IaaC, etc...).
-
-You’ll receive the training needed to become a true jack-of-all-trades, capable of quickly and independently handling issues related to systems, applications, middleware, databases, and networks.
-
-**Behavioral Competencies**
-
-* Autonomous, curious, rigorous, and proactive.
-* Strong communication, analytical, and problem-solving skills.
-* Adaptable to varied technical assignments and changing priorities.
-* Customer-focused, collaborative, open-minded, and team-oriented.
-
-**Benefits**
-
-* Competitive compensation.
-* Group Medical Insurance (including parental coverage), Group Term Life, and Personal Accident Insurance.
-* Tax-efficient flexible benefits.
-* Statutory benefits (PF, Gratuity).
-* Continuous learning and development opportunities.
-* Flexible work arrangements and strong focus on work–life balance.",,https://in.indeed.com/cmp/Claranet,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/5f3ee001b15d1e988d064080d7d0efac,https://www.claranet.com,"London, England","1,001 to 5,000",$100M to $500M (USD),Claranet is a provider of managed ICT services in Western Europe. The company operate 32 data centre facilities and provides managed network services as a network aggregator.,,,3.3,51.0,,,indeed,Linux Administrator,"Hyderabad, Telangana, India",https://in.indeed.com/viewjob?jk=42a22786f67d4ecf,53,,"Linux, Bash, Shell Scripting, Shell, Ansible, RCA","AWS, OCI, Google Cloud, DNS, Firewall, Networking, DNS, Server Configuration",,"ansible, bash, shell scripting, shell, automation",,"aws, oci, google cloud",0,False,False
+nk-051126011501,naukri,https://www.naukri.com/job-listings-linux-system-administrator-rhel-ansible-tower-mandate-5-to-7-years-kiya-ai-chennai-5-to-7-years-051126011501,,Linux System Administrator(RHEL & Ansible Tower Mandate)_ 5 To 7 years,Kiya.ai,"Chennai, India",2026-11-30,,,,,,,False,,,,,,,https://www.naukri.com/kiya-ai-jobs-careers-18947,https://img.naukimg.com/logo_images/groups/v1/1140540.gif,,,,,,"Redhat Linux, Bash Shell, Shell scripting, System administration, Perl Script, System, Linux system administration, Linux",5-7 Yrs,3.9,791.0,4.0,Hybrid,naukri,Linux System Administrator,"Chennai, Tamil Nadu, India",https://www.naukri.com/job-listings-linux-system-administrator-rhel-ansible-tower-mandate-5-to-7-years-kiya-ai-chennai-5-to-7-years-051126011501,62,Linux System Administrator,"Linux, RHEL, Ansible",,,ansible,,,1,True,False
 in-fd8d252df0513772,indeed,https://in.indeed.com/viewjob?jk=fd8d252df0513772,https://jobs.ebayinc.com/us/en/job/R0077661,Netskope Security & Operations Engineer,eBay,"KA, India",2026-12-01,fulltime,,,,,,False,,,,talent@ebay.com,"JOB DESCRIPTION
 
 At eBay, we're more than a global ecommerce leader — we’re changing the way the world shops and sells. Our platform empowers millions of buyers and sellers in more than 190 markets around the world. We’re committed to pushing boundaries and leaving our mark as we reinvent the future of ecommerce for enthusiasts.
@@ -120,10 +65,299 @@ We use cookies to enhance your experience and may use AI tools for administrativ
 
 Apply Now
 
-Save Job",,https://in.indeed.com/cmp/Ebay,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/6954015870469ef6655584dcf75c7b1d,http://www.ebayinc.com,"San Jose, CA","10,000+",more than $10B (USD),We connect people and build communities to create economic opportunity for all.,,,3.9,2602.0,,,indeed,Linux Administrator,"Bengaluru, Karnataka, India",https://in.indeed.com/viewjob?jk=fd8d252df0513772,52,,"Linux, Bash, Shell","GCP, Google Cloud, Firewall, Networking, iLO, Log Analysis, System Logs",,"bash, shell, automation",,"gcp, google cloud",0,True,False
-nk-011226501298,naukri,https://www.naukri.com/job-listings-unix-linux-systems-engineer-dns-iflowtech-solutions-private-limited-hyderabad-bengaluru-12-to-17-years-011226501298,https://iflowglobal.com/careers/job-listings/?job_id=z5G7h3l6a1kMvyS65NP3c9NAqcS3yhADAZbfevCZ7uM=,Unix/Linux Systems Engineer - DNS,Iflowtech Solutions,"Hyderabad, Bengaluru, India",2026-12-01,,,,,,,False,,,,,,,https://www.naukri.com/iflowtech-solutions-jobs-careers-123555637,https://img.naukimg.com/logo_images/groups/v1/7892517.gif,,,,,,"Unix, CCNA, Microsoft Azure, Architecture, Cloud, AWS, Bind, Linux",12-17 Yrs,4.7,6.0,,Work from office,naukri,Linux System Administrator,"Hyderabad, Telangana, India",https://www.naukri.com/job-listings-unix-linux-systems-engineer-dns-iflowtech-solutions-private-limited-hyderabad-bengaluru-12-to-17-years-011226501298,51,Linux Systems Engineer,"Linux, Unix","DNS, DNS",,,,,0,True,False
-nk-011226017323,naukri,https://www.naukri.com/job-listings-linux-system-administrator-support-engineer-aws-dec-joiners-bangalore-ridik-bengaluru-6-to-11-years-011226017323,,Linux System Administrator_Support Engineer_AWS_Dec Joiners _Bangalore,RiDiK,"Bengaluru, India",2026-12-01,,direct_data,yearly,1000000.0,1800000.0,INR,False,,,,,,,https://www.naukri.com/ridik-jobs-careers-2672606,https://img.naukimg.com/logo_images/groups/v1/4621803.gif,,,,,,"Operating systems, AWS Certified, RHEL Linux, Certified, Linux System, AWS, Linux, System administration",6-11 Yrs,2.9,6.0,,Work from office,naukri,Linux System Administrator,"Bengaluru, Karnataka, India",https://www.naukri.com/job-listings-linux-system-administrator-support-engineer-aws-dec-joiners-bangalore-ridik-bengaluru-6-to-11-years-011226017323,50,Linux System Administrator,Linux,AWS,,,,aws,0,True,False
-nk-201126015237,naukri,https://www.naukri.com/job-listings-linux-administrator-aws-image-builder-engineer-infosys-pune-chennai-bengaluru-8-to-13-years-201126015237,,Linux Administrator / AWS Image Builder Engineer,Infosys,"Chennai, Pune, Bengaluru, India",2026-12-01,,,,,,,False,,,,,,,https://www.naukri.com/infosys-jobs-careers-11244,https://img.naukimg.com/logo_images/groups/v1/13832.gif,,,,,,"Amazon Ec2, Linux administration, AWS, Cloud, RHEL, Patching, Ami, Administration",8-13 Yrs,3.5,55400.0,10.0,Hybrid,naukri,Linux Administrator,"Chennai, Tamil Nadu, India",https://www.naukri.com/job-listings-linux-administrator-aws-image-builder-engineer-infosys-pune-chennai-bengaluru-8-to-13-years-201126015237,50,Linux Administrator,Linux,AWS,,,,aws,0,True,False
+Save Job",,https://in.indeed.com/cmp/Ebay,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/6954015870469ef6655584dcf75c7b1d,http://www.ebayinc.com,"San Jose, CA","10,000+",more than $10B (USD),We connect people and build communities to create economic opportunity for all.,,,3.9,2603.0,,,indeed,Linux Administrator,"Bengaluru, Karnataka, India",https://in.indeed.com/viewjob?jk=fd8d252df0513772,52,,"Linux, Bash, Shell","GCP, Google Cloud, Firewall, Networking, iLO, Log Analysis, System Logs",,"bash, shell, automation",,"gcp, google cloud",0,True,False
+in-46413e71b821c2e4,indeed,https://in.indeed.com/viewjob?jk=46413e71b821c2e4,,VMware Engineer,Wits Innovation Lab,"TS, India",2026-12-02,fulltime,direct_data,yearly,,2000000.0,INR,False,,,,,"**Role Summary**  
+We are seeking experienced Data Center L2 Engineers with strong expertise in VMware Virtualization and OpenStack Cloud Platforms, along with exposure to Python scripting and Terraform automation. The ideal candidate will be responsible for managing, supporting, and optimizing enterprise virtualization and cloud infrastructure, ensuring high availability, operational efficiency, and compliance in a 24x7 production environment.
+
+**Key Responsibilities:-**  
+**VMware Administration**
+
+* Manage and administer VMware vSphere environments, including ESXi hosts, vCenter Server, Clusters, DRS, HA, and vMotion.
+* Perform provisioning, configuration, upgrades, patching, and lifecycle management of virtual infrastructure.
+* Monitor resource utilization and optimize compute, memory, storage, and networking resources.
+* Troubleshoot VMware-related incidents and performance issues.
+
+**OpenStack Administration**
+
+* Manage and support OpenStack services including Nova, Neutron, Cinder, Keystone, Glance, and Horizon.
+* Provision and maintain virtual machines, storage, and networking services.
+* Perform OpenStack upgrades, patching, troubleshooting, and capacity planning.
+* Support private cloud operations and infrastructure scalability initiatives.
+
+**Infrastructure Automation**
+
+* Develop and maintain automation scripts using Python for operational and administrative tasks.
+* Use Terraform for infrastructure provisioning, configuration, and Infrastructure-as-Code (IaC) implementations.
+* Automate routine deployment, configuration management, and compliance activities.
+* Collaborate with DevOps and Engineering teams to improve automation maturity.
+
+**Data Center Operations**
+
+* Support critical production and DR environments.
+* Participate in planned maintenance, infrastructure upgrades, and migration activities.
+* Coordinate with Network, Storage, Security, and Application teams for issue resolution.
+* Ensure infrastructure availability, reliability, and SLA compliance.
+
+**Monitoring & Incident Management**
+
+* Handle L2 incidents and conduct root cause analysis (RCA).
+* Monitor infrastructure health using enterprise monitoring tools.
+* Participate in on-call support and major incident management.
+* Maintain operational documentation, SOPs, and knowledge repositories.
+
+**Security & Compliance**
+
+* Implement security best practices and vulnerability remediation activities.
+* Ensure adherence to organizational security standards and audit requirements.
+* Support compliance assessments and infrastructure governance activities.
+
+**Required Technical Skills:-**  
+**Mandatory Skills**
+
+* VMware vSphere, ESXi, vCenter
+* VMware HA, DRS, vMotion, Storage vMotion
+* OpenStack Administration
+* Linux Administration (RHEL/CentOS/Ubuntu)
+* Python Scripting
+* Terraform
+* Infrastructure Troubleshooting
+* Data Center Operations Support
+
+**Preferred Skills**
+
+* Kubernetes / Containers
+* Ansible Automation
+* SAN/NAS Storage Administration
+* Networking Fundamentals (TCP/IP, VLAN, Routing, Firewall)
+* Monitoring Tools (Zabbix, Grafana, Prometheus, SolarWinds, Nagios)
+* Git / Version Control
+* ITIL Processes
+
+**Experience & Qualifications**
+
+* Bachelor's Degree in Computer Science, Information Technology, Electronics, or equivalent.
+* Minimum 5 years of hands-on experience in VMware and OpenStack administration.
+* Strong exposure to enterprise virtualization and cloud infrastructure environments.
+* Experience with Python scripting and Terraform-based automation.
+* Experience supporting large-scale production environments and data centers.
+* Knowledge of high availability, disaster recovery, backup, and infrastructure security concepts.
+
+**Preferred Certifications**
+
+* VMware Certified Professional (VCP-DCV)
+* VMware Certified Advanced Professional (VCAP) (Preferred)
+* Red Hat Certified System Administrator (RHCSA)
+* OpenStack Certification (Preferred)
+* HashiCorp Terraform Associate
+* ITIL Foundation Certification
+
+**Key Competencies**
+
+* Strong troubleshooting and analytical skills.
+* Ability to manage multiple priorities in mission-critical environments.
+* Excellent communication and stakeholder management skills.
+* Strong documentation and process adherence capabilities.
+* Ability to work in rotational shifts and provide on-call support.
+
+**Hiring Requirement Summary:-**  
+Experience: 5+ Years  
+Location: Hyderabad & Chennai  
+Mandatory Skills: VMware, OpenStack, Python, Terraform  
+Preferred Skills: Linux, Ansible, Kubernetes, Monitoring Tools  
+Support Model: 24x7 Production Support
+
+Pay: Up to ₹2,000,000.00 per year
+
+Benefits:
+
+* Health insurance
+* Paid sick time
+* Provident Fund
+
+Application Question(s):
+
+* What is your Current CTC?
+* What are your expectations?
+* Your official notice period is...
+
+Experience:
+
+* VMWare: 5 years (Required)
+
+Work Location: In person",,https://in.indeed.com/cmp/Wits-Innovation-Lab-2,,,,,,,,,,,,,indeed,Linux Administrator,"Hyderabad, Telangana, India",https://in.indeed.com/viewjob?jk=46413e71b821c2e4,51,,"Linux, Linux Administration, RHEL, Red Hat, CentOS, Ansible, Root Cause Analysis, RCA, Incident Management","CentOS, VMware, VMware vSphere, vSphere, OCI, TCP/IP, TCP IP, Firewall, Networking, Nagios, Grafana, Backup, Recovery, Disaster Recovery, ITIL, SLA, Incident Management, Production Support, Operations Support, High Availability",patching,"ansible, automation",storage,"oci, vmware, vsphere",1,True,False
+li-4471590783,linkedin,https://www.linkedin.com/jobs/view/4471590783,,Linux Infrastructure Engineer - (RHEL/ SUSE),Lenovo,"Bangalore Rural, Karnataka, India",2026-12-02,,,,,,,False,,,,,,,https://www.linkedin.com/company/lenovo,,,,,,,,,,,,,linkedin,Linux Administrator,"Bengaluru, Karnataka, India",https://www.linkedin.com/jobs/view/4471590783,51,"Infrastructure Engineer, Linux Infrastructure Engineer","Linux, RHEL",,,,,,0,True,False
+in-0dbae2b01cc59c7a,indeed,https://in.indeed.com/viewjob?jk=0dbae2b01cc59c7a,https://careers.ey.com/ey/job/Chennai-DE-Cloud-Infrastructure-and-DevOps-Engineer-GDSF02-TN-600032/1462497233/,DE-Cloud Infrastructure and DevOps Engineer-GDSF02,EY,"TN, India",2026-12-02,,,,,,,False,,,,,"Location: Chennai
+
+Other locations: Primary Location Only
+
+Salary: Competitive
+
+Date: Dec 2, 2026
+
+**Job description**
+-------------------
+
+Requisition ID: 1765131
+
+At EY, you’ll have the chance to build a career as unique as you are, with the global scale, support, inclusive culture and technology to become the best version of you. And we’re counting on your unique voice and perspective to help EY become even better, too. Join us and build an exceptional experience for yourself, and a better working world for all.
+
+  
+
+**Career Family-Cloud**
+
+**Role Type-Platform Engineer**
+
+  
+
+**The opportunity**
+
+Your role will be a Technology Lead, or Senior Technology Lead in the Cloud Engineering team. You will be responsible to be a part of the delivery of IT projects for our customers across the globe.
+
+  
+
+**Your key responsibilities**
+
+* Setup CI/CD pipeline in Cloud platforms in GitHub Action CI/CD/ Jenkins/Cloud Bees.
+* Setup CI/CD pipeline for technology stack like: Java, Angular, .Net, Python, Bigdata.
+* Must be good in DevSecOps and Integrate Security tools in the CI/CD Pipeline such as SonarQube, Wiz, Black duck, Coverity, CheckMarx, WhiteSource, Veracode, Fortify etc.
+* Write scripts for automation using Linux Bash, Perl, Python, Groovy, PowerShell. Hands on experience with the CLI, PowerShell.
+* Design and implement AWS platform to host production running workload.
+* Automate AWS infrastructure provisioning using Terraform.
+* Deploying and managing enterprise scale Kubernetes cluster
+* Automate Kubernetes-based deployments (EKS) using Helm charts and manage service mesh and traffic routing with Istio for enhanced observability and resilience.
+* Orchestrate end-to-end DevOps workflows using tools like ArgoCD, GitHub Actions
+* Maintain and optimize source control systems including Git and SVN, enforcing branching strategies and code quality standards.
+* Design and implement end to end observability frameworks using logging, metrics, tracing, and alerting to ensure deep visibility into distributed systems.
+* Integrate observability into CI/CD and cloud-native platforms to enable rapid root cause analysis and continuous performance optimization.
+* Use various tools to orchestrate solutions
+* Understand how IT operations are managed
+* Experience working with AWS SDK
+* Good Knowledge on AWS PaaS, SaaS, and IaaS offerings
+* Good Knowledge on AWS Security
+* Good Knowledge on AWS Observability and resilience
+
+  
+
+**Skills and attributes for success**
+
+* Capability to develop system architecture design and high-level architecture document of DevOps implementation.
+* Capability to assess and identify gaps in the maturity of customers DevOps tools & process adoption.
+* Capability to identify, communicate, and mitigate the risks in the project.
+* Capability to create sustainable systems and services through automation and uplifts.
+* Capability to conduct DevOps workshops across organization units to align the DevOps benefits and implementation roadmap.
+* Capability to manage AWS cloud infrastructure and platform.
+* Capability to deploy & manage/troubleshoot production grade Kubernetes cluster and deploy application to it.
+* Capability to design, build, and implement DevOps solutions for complex project with emphasis on Kubernetes (EKS), Terraform,
+* Capability to develop Terraform IaC module and deploy IaC script with Terraform and DevOps pipeline.
+* Ability to communicate with customers, Good analytical skills, flexibility, ability to lead/help the team in day-to-day tasks.
+* Capability to Design, build and implement DevOps solutions to complex projects.
+* Capability to Assess and design instrumentation strategy for the applications being onboarded to DevOps platform.
+* Capability to Design and implement monitoring and observability with various monitoring tools.
+* Capability to Implement various SRE practices like resilience, reduce toils, measure, and optimize the systems on agreed reliability.
+* Strong understanding in agile methodologies
+* Capability to Design solutions confirming to the best practices of AWS Well Architected framework.
+* Capability to Deliver best practices around provisioning, operations, and management of cloud environment.
+* Capability to Manage communication and deliverables from offshore team
+* Capability to Assist the team in debugging & troubleshooting imperative and declarative scripts.
+* Capability to Assist and support presales team in reviewing the DevOps solutions.
+* Capability to identify software packages and solutions that could meet client solution requirements and develop requests for proposal (RFP’s) from these vendors.
+* Capability Design highly available and fault tolerant architectures leveraging multi AZ, auto healing, and disaster recovery strategies.
+* Capability to ensure compliance with organizational and regulatory standards through automated vulnerability detection, patching, and continuous security monitoring.
+* Capability to design and developed GenAI infused DevOps framework.
+
+  
+
+**To qualify for the role, you must have**
+
+* BE/B.Tech/MCA with a sound industry experience of 6 to 8 years
+* Cloud Computing - AWS Cloud
+* Advanced level of Kubernetes and AWS cloud platform knowledge.
+* Tailoring the DevSecOps approaches based on the industry, current maturity, and organizational set-up, and expected pace of transition.
+* DevOps – Setting up CI/CD pipeline using AWS DevOps or GitHub Action or Jenkins
+* Scripting Knowledge using CLI, PowerShell, python, Groovy, Shell Scripting
+* Working Experience in Docker, Kubernetes (EKS)
+* Must be good in IAC tools such as Terraform
+* Must be good in Config Management Tools such as Ansible or Chef or Puppet
+* Design and implement AWS cloud security controls framework
+* Design and implement AWS cloud observability & resilience framework
+* Setting up DevOps dashboards using tools like AWS Cloud watch, Hygiea, Grafana and Kibana.
+
+  
+
+**Preferred Skills**
+
+* Certified Kubernetes Administrator (CKA)
+* AWS Certified DevOps Engineer - Professional
+* AWS Certified Solutions Architect – Associate / Professional
+* AWS Certified DevOps Engineer - Professional
+* HashiCorp Certified: Terraform Associates
+* Redhat Certified Ansible Specialist
+* Good to have knowledge in Terraform Cloud, Ansible Tower
+
+  
+
+**Your people responsibilities**
+
+* Foster teamwork and lead by example
+* Participating in the organization-wide people initiatives
+* Ability to travel in accordance with client and other job requirements
+* Excellent written and oral communication skills; writing, publishing, and conference-level presentation skills a plus
+
+  
+
+**Technologies and Tools**
+
+* Cloud platform - AWS
+* SDLC Methodologies: Agile /Scrum
+* Version Control Tools – GitHub/ Bitbucket/GitLab
+* CI/CD Automation Tools – GitHub Action/Jenkins/ CloudBees CI, CD / Bamboo/ Octopus /Team City/ AWS DevOps/ Harness
+* Container Management Tools – Docker/Kubernetes/EKS
+* Application Performance Management Tools – AWS cloud watch/Prometheus/ Dynatrace/ AppDynamics
+* Monitoring Tools – ELK/Splunk/ Datadog/ Grafana
+* IAC Tools – Terraform/ Cloud Formation
+* Config Management Tools – Chef/ Puppet/ Ansible
+* Test Automation Tools – Selenium/Cucumber
+* Artifact Management Tools – Jfrog Artifactory/Nexus/CloudRepo
+* Scripting - Python/Groovy/PowerShell/Shell Scripting
+* SAST/ DAST: SonarQube / Veracode/ Fortify/Blackduck/Coverity/OWASP
+* GitOps Tool – Argo CD/ Flux CD
+
+  
+
+**What we look for**
+
+* Has successfully demonstrated CI/CD Automation skills and technologies during many relevant projects
+* Strong experience in the use of DevOps Tools and technologies, including container technologies.
+* Proven experience in Infrastructure Automation (IAC Tools + Config Mgmt. Tool) and experience in Application Automation (GitHub Action or CloudBees CI/CD or AWS DevOps)
+* Working experience in AWS and knowledge in cloud Architecture strategy.
+* Advanced level of Docker and Kubernetes knowledge to manage production grade cluster
+* Good Exposure in Cloud and Container Monitoring and logging and troubleshooting.
+* Strong understanding of AWS Cloud related concepts and technologies, and maintains an in-depth knowledge of the area
+* Experience designing and conducting research and experiments with recently developed technologies
+* Experience on cloud observability, security and resiliency
+
+  
+
+**What we offer**
+
+EY Global Delivery Services (GDS) is a dynamic and truly global delivery network. We work across six locations – Argentina, China, India, the Philippines, Poland, and the UK – and with teams from all EY service lines, geographies, and sectors, playing a vital role in the delivery of the EY growth strategy. From accountants to coders to advisory consultants, we offer a wide variety of fulfilling career opportunities that span all business disciplines. In GDS, you will collaborate with EY teams on exciting projects and work with well-known brands from across the globe. We’ll introduce you to an ever-expanding ecosystem of people, learning, skills, and insights that will stay with you throughout your career.
+
+* **Continuous learning**: You’ll develop the mindset and skills to navigate whatever comes next.
+* **Success as defined by you**: We’ll provide the tools and flexibility, so you can make a meaningful impact, your way.
+* **Transformative leadership**: We’ll give you the insights, coaching and confidence to be the leader the world needs.
+* **Diverse and inclusive culture**: You’ll be embraced for who you are and empowered to use your voice to help others find theirs.
+
+  
+
+**EY | Building a better working world**
+
+  
+
+EY exists to build a better working world, helping to create long-term value for clients, people and society and build trust in the capital markets.
+
+Enabled by data and technology, diverse EY teams in over 150 countries provide trust through assurance and help clients grow, transform and operate.
+
+Working across assurance, consulting, law, strategy, tax and transactions, EY teams ask better questions to find new answers for the complex issues facing our world today.",,https://in.indeed.com/cmp/Ey,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/82174c7d7afe2380d2d4631ea183f866,https://www.ey.com,"London, England","10,000+",more than $10B (USD),"At EY, we are committed to building a better working world.",,,3.9,10835.0,,,indeed,Linux Administrator,"Chennai, Tamil Nadu, India",https://in.indeed.com/viewjob?jk=0dbae2b01cc59c7a,50,,"Linux, Bash, Shell Scripting, Shell, Ansible, Root Cause Analysis","AWS, OCI, iLO, Grafana, Recovery, Disaster Recovery",patching,"ansible, bash, shell scripting, shell, automation",,"aws, oci",1,True,False
 in-3ca6b8dd3b562c97,indeed,https://in.indeed.com/viewjob?jk=3ca6b8dd3b562c97,,Cloud Engineer,Centre Data For Public Good,"KA, India",2026-12-01,,direct_data,yearly,800000.0,1000000.0,INR,False,,,,,"Job Description – Cloud Operations Engineer
 
 Role at a glance
@@ -245,16 +479,33 @@ Mandatory
 Pay: ₹800,000.00 - ₹1,000,000.00 per year
 
 Work Location: In person",,,,,,,,,,,,,,,indeed,Linux Administrator,"Bengaluru, Karnataka, India",https://in.indeed.com/viewjob?jk=3ca6b8dd3b562c97,49,,"Linux, Linux Administration, RHEL, Bash, Ansible","VMware, AWS, OCI, GCP, Google Cloud, TCP/IP, TCP IP, DNS, Firewall, Firewalls, Networking, DNS, Grafana, Backup, Recovery, Disaster Recovery",patching,"ansible, bash, automation",storage,"aws, oci, gcp, google cloud, vmware",1,True,False
-nk-301126505870,naukri,https://www.naukri.com/job-listings-senior-cloud-infrastructure-engineer-dns-ntp-ldap-linux-miratech-warangal-hyderabad-nizamabad-7-to-12-years-301126505870,https://jobs.smartrecruiters.com/Miratech1/744000163919989,"Senior Cloud Infrastructure Engineer (DNS, NTP, LDAP, Linux)",Miratech,"Hyderabad, Warangal, Nizamabad, India",2026-11-30,,,,,,,False,,,,,,,https://www.naukri.com/miratech-jobs-careers-2310490,https://img.naukimg.com/logo_images/groups/v1/1761976.gif,,,,,,"Senior, Cloud Infrastructure, DNS, Cloud, Recovery, Cisco, LDAP, Monitoring",7-12 Yrs,3.4,61.0,,Work from office,naukri,Linux System Administrator,"Hyderabad, Telangana, India",https://www.naukri.com/job-listings-senior-cloud-infrastructure-engineer-dns-ntp-ldap-linux-miratech-warangal-hyderabad-nizamabad-7-to-12-years-301126505870,48,"Infrastructure Engineer, Cloud Infrastructure Engineer",Linux,"DNS, DNS",,,,,0,True,False
-nk-011226021523,naukri,https://www.naukri.com/job-listings-urgent-hiring-for-linux-server-administrator-hyderabad-sb-secure-data-centers-india-hyderabad-2-to-3-years-011226021523,,Urgent Hiring For Linux / Server Administrator | Hyderabad,SB Secure Data Centers India,"Hyderabad, India",2026-12-01,,direct_data,yearly,350000.0,650000.0,INR,False,,,,,,,https://www.naukri.com/sb-secure-data-centers-india-jobs-careers-5323300,https://img.naukimg.com/logo_images/groups/v1/8313745.gif,,,,,,"Windows administration, Linux troubleshooting, Server support, Ubuntu, KVM, Linux, NFS, Windows System Administration",2-3 Yrs,1.8,14.0,5.0,Work from office,naukri,Linux Administrator,"Hyderabad, Telangana, India",https://www.naukri.com/job-listings-urgent-hiring-for-linux-server-administrator-hyderabad-sb-secure-data-centers-india-hyderabad-2-to-3-years-011226021523,48,Linux Server Administrator,Linux,,,,,,0,True,False
 nk-301126002306,naukri,https://www.naukri.com/job-listings-linux-system-administrator-vilwaa-tech-enablers-chennai-4-to-7-years-301126002306,,Linux System Administrator,Vilwaa Tech Enablers,"Chennai, India",2026-11-30,,direct_data,yearly,800000.0,1600000.0,INR,False,,,,,,,https://www.naukri.com/vilwaa-tech-enablers-jobs-careers-124023660,https://img.naukimg.com/logo_images/groups/v1/10877914.gif,,,,,,"Iac, Boot, Spring Boot, Shell scripting, System administration, Elk, Devops, Incident Resolution",4-7 Yrs,,,,Work from office,naukri,Linux System Administrator,"Chennai, Tamil Nadu, India",https://www.naukri.com/job-listings-linux-system-administrator-vilwaa-tech-enablers-chennai-4-to-7-years-301126002306,48,Linux System Administrator,Linux,,,,,,0,True,False
-nk-301126505860,naukri,https://www.naukri.com/job-listings-senior-cloud-infrastructure-engineer-dns-ntp-ldap-linux-miratech-madurai-tiruppur-salem-chennai-tiruchirappalli-coimbatore-7-to-12-years-301126505860,https://jobs.smartrecruiters.com/Miratech1/744000163920359,"Senior Cloud Infrastructure Engineer (DNS, NTP, LDAP, Linux)",Miratech,"Chennai, Madurai, Tiruppur, Salem, Tiruchirappalli, Coimbatore, India",2026-11-30,,,,,,,False,,,,,,,https://www.naukri.com/miratech-jobs-careers-2310490,https://img.naukimg.com/logo_images/groups/v1/1761976.gif,,,,,,"Senior, Cloud Infrastructure, DNS, Cloud, Recovery, Cisco, LDAP, Monitoring",7-12 Yrs,3.4,61.0,,Work from office,naukri,Linux System Administrator,"Chennai, Tamil Nadu, India",https://www.naukri.com/job-listings-senior-cloud-infrastructure-engineer-dns-ntp-ldap-linux-miratech-madurai-tiruppur-salem-chennai-tiruchirappalli-coimbatore-7-to-12-years-301126505860,48,"Infrastructure Engineer, Cloud Infrastructure Engineer",Linux,"DNS, DNS",,,,,0,True,False
-nk-011226018220,naukri,https://www.naukri.com/job-listings-linux-administrator-srs-infoway-hyderabad-pune-5-to-10-years-011226018220,,Linux Administrator,SRS Infoway,"Hyderabad, Pune, India",2026-12-01,,direct_data,yearly,500000.0,1200000.0,INR,False,,,,,,,https://www.naukri.com/srs-infoway-jobs-careers-1572268,https://img.naukimg.com/logo_images/groups/v1/1142018.gif,,,,,,"Linux administration, Jenkins, Administration, Veritas, Linux, Project, Ansible, Veritas cluster server",5-10 Yrs,,,,Work from office,naukri,Linux Administrator,"Hyderabad, Telangana, India",https://www.naukri.com/job-listings-linux-administrator-srs-infoway-hyderabad-pune-5-to-10-years-011226018220,48,Linux Administrator,Linux,,,,,,0,True,False
-nk-301126505866,naukri,https://www.naukri.com/job-listings-senior-cloud-infrastructure-engineer-dns-ntp-ldap-linux-miratech-mumbai-nagpur-thane-nashik-pune-chhatrapati-sambhajinagar-7-to-12-years-301126505866,https://jobs.smartrecruiters.com/Miratech1/744000163921729,"Senior Cloud Infrastructure Engineer (DNS, NTP, LDAP, Linux)",Miratech,"Pune, Mumbai, Nagpur, Thane, Nashik, Chhatrapati Sambhajinagar, India",2026-11-30,,,,,,,False,,,,,,,https://www.naukri.com/miratech-jobs-careers-2310490,https://img.naukimg.com/logo_images/groups/v1/1761976.gif,,,,,,"Senior, Cloud Infrastructure, DNS, Cloud, Recovery, Cisco, LDAP, Monitoring",7-12 Yrs,3.4,61.0,,Work from office,naukri,Linux System Administrator,"Pune, Maharashtra, India",https://www.naukri.com/job-listings-senior-cloud-infrastructure-engineer-dns-ntp-ldap-linux-miratech-mumbai-nagpur-thane-nashik-pune-chhatrapati-sambhajinagar-7-to-12-years-301126505866,48,"Infrastructure Engineer, Cloud Infrastructure Engineer",Linux,"DNS, DNS",,,,,0,True,False
-li-4436197883,linkedin,https://www.linkedin.com/jobs/view/4436197883,,Cloud Platforms Infrastructure Engineer,Guidehouse,"Chennai, Tamil Nadu, India",2026-11-30,,,,,,,False,,,,,,,https://www.linkedin.com/company/guidehouse,,,,,,,,,,,,,linkedin,Linux Administrator,"Chennai, Tamil Nadu, India",https://www.linkedin.com/jobs/view/4436197883,45,Infrastructure Engineer,,,,,,,0,True,False
-li-4496304851,linkedin,https://www.linkedin.com/jobs/view/4496304851,,"Spclst , Infrastructure Engineering",MSD,"Hyderabad, Telangana, India",2026-11-30,,,,,,,False,,,,,,,https://www.linkedin.com/company/msd-global,,,,,,,,,,,,,linkedin,Linux Administrator,"Hyderabad, Telangana, India",https://www.linkedin.com/jobs/view/4496304851,45,Infrastructure Engineer,,,,,,,0,True,False
+nk-021226052429,naukri,https://www.naukri.com/job-listings-linux-server-administrator-linux-system-administrator-first-object-bengaluru-6-to-11-years-021226052429,,Linux Server Administrator / Linux System Administrator,First Object,"Bengaluru, India",2026-12-02,,direct_data,yearly,500000.0,1500000.0,INR,False,,,,,,,https://www.naukri.com/first-object-jobs-careers-3587470,https://img.naukimg.com/logo_images/groups/v1/7046873.gif,,,,,,"Virtual Server, Linux, XEN, Linux system administration, Linux administration, Administration, Installation, DNS",6-11 Yrs,,,5.0,Work from office,naukri,Linux Administrator,"Bengaluru, Karnataka, India",https://www.naukri.com/job-listings-linux-server-administrator-linux-system-administrator-first-object-bengaluru-6-to-11-years-021226052429,48,"Linux System Administrator, Linux Server Administrator",Linux,,,,,,0,True,False
+nk-301126505860,naukri,https://www.naukri.com/job-listings-senior-cloud-infrastructure-engineer-dns-ntp-ldap-linux-miratech-madurai-tiruppur-salem-chennai-tiruchirappalli-coimbatore-7-to-12-years-301126505860,https://jobs.smartrecruiters.com/Miratech1/744000163920359,"Senior Cloud Infrastructure Engineer (DNS, NTP, LDAP, Linux)",Miratech,"Chennai, Madurai, Tiruppur, Salem, Tiruchirappalli, Coimbatore, India",2026-11-30,,,,,,,False,,,,,,,https://www.naukri.com/miratech-jobs-careers-2310490,https://img.naukimg.com/logo_images/groups/v1/1761976.gif,,,,,,"Senior, Cloud Infrastructure, DNS, Cloud, Recovery, Cisco, LDAP, Monitoring",7-12 Yrs,3.4,62.0,,Work from office,naukri,Linux System Administrator,"Chennai, Tamil Nadu, India",https://www.naukri.com/job-listings-senior-cloud-infrastructure-engineer-dns-ntp-ldap-linux-miratech-madurai-tiruppur-salem-chennai-tiruchirappalli-coimbatore-7-to-12-years-301126505860,48,"Infrastructure Engineer, Cloud Infrastructure Engineer",Linux,"DNS, DNS",,,,,0,True,False
+nk-021226011432,naukri,https://www.naukri.com/job-listings-infrastructure-support-engineer-linux-kvm-hpe-vm-essentials-talworx-solutions-bengaluru-3-to-8-years-021226011432,,Infrastructure Support Engineer ( Linux/KVM & HPE VM Essentials),Talworx Solutions,"Bengaluru, India",2026-12-02,,direct_data,yearly,800000.0,1500000.0,INR,False,,,,,,,https://www.naukri.com/talworx-solutions-jobs-careers-123742273,https://img.naukimg.com/logo_images/groups/v1/11720429.gif,,,,,,"Life Cycle Management, Change, VM, Incident management, Virtualization, Infrastructure, Linux, Linux administration",3-8 Yrs,,,5.0,Hybrid,naukri,Linux System Administrator,"Bengaluru, Karnataka, India",https://www.naukri.com/job-listings-infrastructure-support-engineer-linux-kvm-hpe-vm-essentials-talworx-solutions-bengaluru-3-to-8-years-021226011432,48,Infrastructure Support Engineer,Linux,,,,,,0,True,False
+nk-021226052164,naukri,https://www.naukri.com/job-listings-linux-server-administrator-first-object-hyderabad-chennai-bengaluru-6-to-11-years-021226052164,,Linux Server Administrator,First Object,"Hyderabad, Chennai, Bengaluru, India",2026-12-02,,direct_data,yearly,50000.0,300000.0,INR,False,,,,,,,https://www.naukri.com/first-object-jobs-careers-3587470,https://img.naukimg.com/logo_images/groups/v1/7046873.gif,,,,,,"Linux server, Linux, Serv, Server management, Server administration, Linux Server Administration, Server, Management",6-11 Yrs,,,,Work from office,naukri,Linux Administrator,"Hyderabad, Telangana, India",https://www.naukri.com/job-listings-linux-server-administrator-first-object-hyderabad-chennai-bengaluru-6-to-11-years-021226052164,48,Linux Server Administrator,Linux,,,,,,0,True,False
+nk-021226054590,naukri,https://www.naukri.com/job-listings-linux-administrator-esoftlabs-bengaluru-5-to-10-years-021226054590,,Linux Administrator,Esoftlabs,"Bengaluru, India",2026-12-02,,direct_data,yearly,500000.0,1400000.0,INR,False,,,,,,,https://www.naukri.com/esoftlabs-jobs-careers-3711106,https://img.naukimg.com/logo_images/groups/v1/4733061.gif,,,,,,"Linux administration, Serv, Management, Server administration, Administration, Linux, Server management, Server",5-10 Yrs,,,,Work from office,naukri,Linux Administrator,"Bengaluru, Karnataka, India",https://www.naukri.com/job-listings-linux-administrator-esoftlabs-bengaluru-5-to-10-years-021226054590,48,Linux Administrator,Linux,,,,,,0,True,False
+nk-021226049272,naukri,https://www.naukri.com/job-listings-linux-system-administrator-l1-ubona-bengaluru-2-to-4-years-021226049272,,Linux System Administrator L1,Ubona,"Bengaluru, India",2026-12-02,,,,,,,False,,,,,,,https://www.naukri.com/ubona-jobs-careers-1764144,https://img.naukimg.com/logo_images/groups/v1/4636453.gif,,,,,,"Ubuntu, Redhat Linux, Linux system administration, Center, Linux, Linux administration, Data center, L1",2-4 Yrs,4.0,39.0,,Work from office,naukri,Linux System Administrator,"Bengaluru, Karnataka, India",https://www.naukri.com/job-listings-linux-system-administrator-l1-ubona-bengaluru-2-to-4-years-021226049272,48,Linux System Administrator,Linux,,,,,,0,True,False
+nk-011226021523,naukri,https://www.naukri.com/job-listings-urgent-hiring-for-linux-server-administrator-hyderabad-sb-secure-data-centers-india-hyderabad-2-to-3-years-011226021523,,Urgent Hiring For Linux / Server Administrator | Hyderabad,SB Secure Data Centers India,"Hyderabad, India",2026-12-01,,direct_data,yearly,350000.0,650000.0,INR,False,,,,,,,https://www.naukri.com/sb-secure-data-centers-india-jobs-careers-5323300,https://img.naukimg.com/logo_images/groups/v1/8313745.gif,,,,,,"Windows administration, Linux troubleshooting, Server support, Ubuntu, KVM, Linux, NFS, Windows System Administration",2-3 Yrs,1.8,14.0,5.0,Work from office,naukri,Linux System Administrator,"Hyderabad, Telangana, India",https://www.naukri.com/job-listings-urgent-hiring-for-linux-server-administrator-hyderabad-sb-secure-data-centers-india-hyderabad-2-to-3-years-011226021523,48,Linux Server Administrator,Linux,,,,,,0,True,False
+nk-021226022455,naukri,https://www.naukri.com/job-listings-linux-support-engineer-nsight-inc-hyderabad-8-to-13-years-021226022455,,Linux Support Engineer,Nsight Inc,"Hyderabad, India",2026-12-02,,,,,,,False,,,,,,,https://www.naukri.com/4sight-jobs-careers-1096220,https://img.naukimg.com/logo_images/groups/v1/4575105.gif,,,,,,"Linux Support, Linux, Redhat Linux, VMware",8-13 Yrs,1.8,7.0,,Work from office,naukri,Linux System Administrator,"Hyderabad, Telangana, India",https://www.naukri.com/job-listings-linux-support-engineer-nsight-inc-hyderabad-8-to-13-years-021226022455,48,Linux Support Engineer,Linux,,,,,,0,True,False
+nk-021226914705,naukri,https://www.naukri.com/job-listings-linux-administrator-wits-innovation-lab-hyderabad-chennai-5-to-8-years-021226914705,,Linux Administrator,Wits Innovation Lab,"Hyderabad, Chennai, India",2026-12-02,,,,,,,False,,,,,,,https://www.naukri.com/wits-innovation-lab-jobs-careers-5930634,https://img.naukimg.com/logo_images/groups/v1/6285953.gif,,,,,,"Ubuntu, Linux, Hat, Grafana, Linux administration, Administration, Configuration, Bash",5-8 Yrs,3.1,53.0,,Work from office,naukri,Linux System Administrator,"Hyderabad, Telangana, India",https://www.naukri.com/job-listings-linux-administrator-wits-innovation-lab-hyderabad-chennai-5-to-8-years-021226914705,48,Linux Administrator,Linux,,,,,,0,True,False
+nk-021226054603,naukri,https://www.naukri.com/job-listings-linux-system-administrator-esoftlabs-bengaluru-5-to-10-years-021226054603,,Linux System Administrator,Esoftlabs,"Bengaluru, India",2026-12-02,,direct_data,yearly,500000.0,1000000.0,INR,False,,,,,,,https://www.naukri.com/esoftlabs-jobs-careers-3711106,https://img.naukimg.com/logo_images/groups/v1/4733061.gif,,,,,,"Linux System, Linux, Serv, System, Server administration, Linux system administration, System administration, Server",5-10 Yrs,,,,Work from office,naukri,Linux Administrator,"Bengaluru, Karnataka, India",https://www.naukri.com/job-listings-linux-system-administrator-esoftlabs-bengaluru-5-to-10-years-021226054603,48,Linux System Administrator,Linux,,,,,,0,True,False
+nk-021226047711,naukri,https://www.naukri.com/job-listings-linux-administrator-scalable-systems-hyderabad-chennai-bengaluru-6-to-10-years-021226047711,,Linux Administrator,Scalable Systems,"Hyderabad, Chennai, Bengaluru, India",2026-12-02,,direct_data,yearly,650000.0,1400000.0,INR,False,,,,,,,https://www.naukri.com/scalable-systems-jobs-careers-132016,https://img.naukimg.com/logo_images/groups/v1/92510.gif,,,,,,"Linux administration, RHEL, Unix, Administration, Linux",6-10 Yrs,4.2,49.0,,Work from office,naukri,Linux Administrator,"Hyderabad, Telangana, India",https://www.naukri.com/job-listings-linux-administrator-scalable-systems-hyderabad-chennai-bengaluru-6-to-10-years-021226047711,48,Linux Administrator,Linux,,,,,,0,True,False
+nk-301126505866,naukri,https://www.naukri.com/job-listings-senior-cloud-infrastructure-engineer-dns-ntp-ldap-linux-miratech-mumbai-nagpur-thane-nashik-pune-chhatrapati-sambhajinagar-7-to-12-years-301126505866,https://jobs.smartrecruiters.com/Miratech1/744000163921729,"Senior Cloud Infrastructure Engineer (DNS, NTP, LDAP, Linux)",Miratech,"Pune, Mumbai, Nagpur, Thane, Nashik, Chhatrapati Sambhajinagar, India",2026-11-30,,,,,,,False,,,,,,,https://www.naukri.com/miratech-jobs-careers-2310490,https://img.naukimg.com/logo_images/groups/v1/1761976.gif,,,,,,"Senior, Cloud Infrastructure, DNS, Cloud, Recovery, Cisco, LDAP, Monitoring",7-12 Yrs,3.4,62.0,,Work from office,naukri,Linux System Administrator,"Pune, Maharashtra, India",https://www.naukri.com/job-listings-senior-cloud-infrastructure-engineer-dns-ntp-ldap-linux-miratech-mumbai-nagpur-thane-nashik-pune-chhatrapati-sambhajinagar-7-to-12-years-301126505866,48,"Infrastructure Engineer, Cloud Infrastructure Engineer",Linux,"DNS, DNS",,,,,0,True,False
+li-4497629147,linkedin,https://www.linkedin.com/jobs/view/4497629147,,Cloud Operations Engineer,Candescent,Greater Hyderabad Area,2026-12-02,,,,,,,False,,,,,,,https://www.linkedin.com/company/candescent-tech,,,,,,,,,,,,,linkedin,Linux Administrator,"Hyderabad, Telangana, India",https://www.linkedin.com/jobs/view/4497629147,45,"Cloud Operations Engineer, Cloud Operations",,,,,,,0,True,False
 li-4496378825,linkedin,https://www.linkedin.com/jobs/view/4496378825,,Cloud Operations Engineer I,DigitalOcean,"Hyderabad, Telangana, India",2026-11-30,,,,,,,False,,,,,,,https://www.linkedin.com/company/digitalocean,,,,,,,,,,,,,linkedin,Linux Administrator,"Hyderabad, Telangana, India",https://www.linkedin.com/jobs/view/4496378825,45,"Cloud Operations Engineer, Cloud Operations",,,,,,,0,True,False
-li-4487611955,linkedin,https://www.linkedin.com/jobs/view/4487611955,,Sr Engineer - Cloud Operations,Tata Communications,"Chennai, Tamil Nadu, India",2026-11-29,,,,,,,False,,,,,,,https://in.linkedin.com/company/tata-communication,,,,,,,,,,,,,linkedin,Linux Administrator,"Chennai, Tamil Nadu, India",https://www.linkedin.com/jobs/view/4487611955,45,Cloud Operations,,,,,,,0,True,False
-nk-011226500909,naukri,https://www.naukri.com/job-listings-cloud-operations-engineer-i-digitalocean-inc-hyderabad-3-to-7-years-011226500909,https://www.digitalocean.com/careers/position/apply/?gh_jid=8192965,Cloud Operations Engineer I,Digitalocean,"Hyderabad, India",2026-12-01,,,,,,,False,,,,,,,https://www.naukri.com/digitalocean-jobs-careers-2607972,https://img.naukimg.com/logo_images/groups/v1/5042800.gif,,,,,,"CCNA, Incentives, Cloud, Incident management, Cloud Operations, Linux, Incident, Customer focus",3-7 Yrs,4.2,24.0,,Work from office,naukri,Linux System Administrator,"Hyderabad, Telangana, India",https://www.naukri.com/job-listings-cloud-operations-engineer-i-digitalocean-inc-hyderabad-3-to-7-years-011226500909,45,"Cloud Operations Engineer, Cloud Operations",,,,,,,0,True,False
-nk-011226930095,naukri,https://www.naukri.com/job-listings-senior-devops-engineer-cloud-operations-ernst-young-llp-bengaluru-7-to-12-years-011226930095,,Senior DevOps Engineer - Cloud Operations,EY,"Bengaluru, India",2026-12-01,,,,,,,False,,,,,,,https://www.naukri.com/ey-jobs-careers-9156,https://img.naukimg.com/logo_images/groups/v1/243080.gif,,,,,,"Storage, Senior, Blob, Automation tools, Aks, Azure Devops, CAF, Bash",7-12 Yrs,3.3,17461.0,,Work from office,naukri,Linux Administrator,"Bengaluru, Karnataka, India",https://www.naukri.com/job-listings-senior-devops-engineer-cloud-operations-ernst-young-llp-bengaluru-7-to-12-years-011226930095,45,Cloud Operations,,,,,,,0,True,False
-nk-011226024528,naukri,https://www.naukri.com/job-listings-infrastructure-engineer-ms-sql-e-solutions-pune-8-to-13-years-011226024528,,Infrastructure Engineer (MS SQL),E Solutions,"Pune, India",2026-12-01,,,,,,,False,,,,,,,https://www.naukri.com/e-solutions-jobs-careers-614017,https://img.naukimg.com/logo_images/groups/v1/277916.gif,,,,,,"Iac, C#, SQL, Microsoft, Continuous Integration, Continuous Integration, Recovery, Azure Devops",8-13 Yrs,,,12.0,Work from office,naukri,Linux Administrator,"Pune, Maharashtra, India",https://www.naukri.com/job-listings-infrastructure-engineer-ms-sql-e-solutions-pune-8-to-13-years-011226024528,45,Infrastructure Engineer,,,,,,,0,True,False
+li-4462140765,linkedin,https://www.linkedin.com/jobs/view/4462140765,,Senior Cloud Infrastructure Engineer,HealthEdge,Greater Hyderabad Area,2026-12-02,,,,,,,False,,,,,,,https://www.linkedin.com/company/healthedge,,,,,,,,,,,,,linkedin,Linux Administrator,"Hyderabad, Telangana, India",https://www.linkedin.com/jobs/view/4462140765,45,"Infrastructure Engineer, Cloud Infrastructure Engineer",,,,,,,0,True,False
+li-4497619317,linkedin,https://www.linkedin.com/jobs/view/4497619317,,Senior Cloud Operations Engineer (L2),Candescent,Greater Hyderabad Area,2026-12-02,,,,,,,False,,,,,,,https://www.linkedin.com/company/candescent-tech,,,,,,,,,,,,,linkedin,Linux Administrator,"Hyderabad, Telangana, India",https://www.linkedin.com/jobs/view/4497619317,45,"Cloud Operations Engineer, Cloud Operations",,,,,,,0,True,False
+li-4487480445,linkedin,https://www.linkedin.com/jobs/view/4487480445,,Senior Core Infrastructure Engineer,Oracle,"Chennai, Tamil Nadu, India",2026-12-01,,,,,,,False,,,,,,,https://www.linkedin.com/company/oracle,,,,,,,,,,,,,linkedin,Linux System Administrator,"Chennai, Tamil Nadu, India",https://www.linkedin.com/jobs/view/4487480445,45,Infrastructure Engineer,,,,,,,0,True,False
+nk-021226950881,naukri,https://www.naukri.com/job-listings-sr-engineer-cloud-operations-tata-communications-ltd-chennai-2-to-7-years-021226950881,,Sr Engineer - Cloud Operations,Tata Communications,"Chennai, India",2026-12-02,,,,,,,False,,,,,,,https://www.naukri.com/tata-communications-jobs-careers-961,https://img.naukimg.com/logo_images/groups/v1/230364.gif,,,,,,"Mirroring, Microsoft Windows, Microsoft Azure, Recovery, Maintenance, Cloud, Cloud Operations, Azure Database",2-7 Yrs,3.8,4521.0,,Work from office,naukri,Linux Administrator,"Chennai, Tamil Nadu, India",https://www.naukri.com/job-listings-sr-engineer-cloud-operations-tata-communications-ltd-chennai-2-to-7-years-021226950881,45,Cloud Operations,,,,,,,0,True,False
+li-4497628172,linkedin,https://www.linkedin.com/jobs/view/4497628172,,Cloud Operations Engineer,Candescent,Greater Bengaluru Area,2026-12-02,,,,,,,False,,,,,,,https://www.linkedin.com/company/candescent-tech,,,,,,,,,,,,,linkedin,Linux System Administrator,"Bengaluru, Karnataka, India",https://www.linkedin.com/jobs/view/4497628172,45,"Cloud Operations Engineer, Cloud Operations",,,,,,,0,True,False
+li-4497622258,linkedin,https://www.linkedin.com/jobs/view/4497622258,,Senior Cloud Operations Engineer (L2),Candescent,Greater Bengaluru Area,2026-12-02,,,,,,,False,,,,,,,https://www.linkedin.com/company/candescent-tech,,,,,,,,,,,,,linkedin,Linux System Administrator,"Bengaluru, Karnataka, India",https://www.linkedin.com/jobs/view/4497622258,45,"Cloud Operations Engineer, Cloud Operations",,,,,,,0,True,False
+li-4478787547,linkedin,https://www.linkedin.com/jobs/view/4478787547,,Infrastructure Engineering Engineer III,TekWissen India,"Chennai, Tamil Nadu, India",2026-12-02,,,,,,,False,,,,,,,https://in.linkedin.com/company/tekwissenindia,,,,,,,,,,,,,linkedin,Linux System Administrator,"Chennai, Tamil Nadu, India",https://www.linkedin.com/jobs/view/4478787547,45,Infrastructure Engineer,,,,,,,0,True,False
+li-4496304851,linkedin,https://www.linkedin.com/jobs/view/4496304851,,"Spclst , Infrastructure Engineering",MSD,"Hyderabad, Telangana, India",2026-11-30,,,,,,,False,,,,,,,https://www.linkedin.com/company/msd-global,,,,,,,,,,,,,linkedin,Linux Administrator,"Hyderabad, Telangana, India",https://www.linkedin.com/jobs/view/4496304851,45,Infrastructure Engineer,,,,,,,0,True,False
+li-4496681152,linkedin,https://www.linkedin.com/jobs/view/4496681152,,Jr Engineer - Cloud Operations,Tata Communications,"Chennai, Tamil Nadu, India",2026-12-01,,,,,,,False,,,,,,,https://in.linkedin.com/company/tata-communication,,,,,,,,,,,,,linkedin,Linux Administrator,"Chennai, Tamil Nadu, India",https://www.linkedin.com/jobs/view/4496681152,45,Cloud Operations,,,,,,,0,True,False
+nk-021226026766,naukri,https://www.naukri.com/job-listings-cloud-operations-manager-isolved-hcm-hyderabad-10-to-17-years-021226026766,,Cloud Operations Manager,Isolved Hcm,"Hyderabad, India",2026-12-02,,,,,,,False,,,,,,,https://www.naukri.com/isolved-hcm-jobs-careers-125191029,https://img.naukimg.com/logo_images/groups/v1/12163140.gif,,,,,,"Azure Devops, Leadership, Operations, Microsoft, Cloud Operations, Devops, Management, Engineering",10-17 Yrs,3.9,18.0,,Hybrid,naukri,Linux Administrator,"Hyderabad, Telangana, India",https://www.naukri.com/job-listings-cloud-operations-manager-isolved-hcm-hyderabad-10-to-17-years-021226026766,45,Cloud Operations,,,,,,,0,True,False
+li-4436197883,linkedin,https://www.linkedin.com/jobs/view/4436197883,,Cloud Platforms Infrastructure Engineer,Guidehouse,"Chennai, Tamil Nadu, India",2026-11-30,,,,,,,False,,,,,,,https://www.linkedin.com/company/guidehouse,,,,,,,,,,,,,linkedin,Linux Administrator,"Chennai, Tamil Nadu, India",https://www.linkedin.com/jobs/view/4436197883,45,Infrastructure Engineer,,,,,,,0,True,False
+li-4496647178,linkedin,https://www.linkedin.com/jobs/view/4496647178,,Cloud Infrastructure Operations Engineer,Siemens Digital Industries Software,"Pune Division, Maharashtra, India",2026-12-01,,,,,,,False,,,,,,,https://www.linkedin.com/company/siemenssoftware,,,,,,,,,,,,,linkedin,Linux Administrator,"Pune, Maharashtra, India",https://www.linkedin.com/jobs/view/4496647178,45,Infrastructure Operations Engineer,,Infrastructure Operations,,,,,0,True,False
+nk-021226053036,naukri,https://www.naukri.com/job-listings-sr-it-infrastructure-engineer-database-peoplefy-infosolutions-pune-4-to-7-years-021226053036,,Sr IT Infrastructure Engineer  Database,Peoplefy Infosolutions,"Pune, India",2026-12-02,,,,,,,False,,,,,,,https://www.naukri.com/peoplefy-infosolutions-jobs-careers-130052,https://img.naukimg.com/logo_images/groups/v1/4618743.gif,,,,,,"IT infrastructure, Oracle database, Key, Oracle DBA, Oracle, Administration, Infrastructure, SR",4-7 Yrs,,,,Hybrid,naukri,Linux Administrator,"Pune, Maharashtra, India",https://www.naukri.com/job-listings-sr-it-infrastructure-engineer-database-peoplefy-infosolutions-pune-4-to-7-years-021226053036,45,"Infrastructure Engineer, IT Infrastructure Engineer",,,,,,,0,True,False
+nk-021226052474,naukri,https://www.naukri.com/job-listings-it-infrastructure-engineer-database-peoplefy-infosolutions-pune-4-to-7-years-021226052474,,IT Infrastructure Engineer - Database,Peoplefy Infosolutions,"Pune, India",2026-12-02,,,,,,,False,,,,,,,https://www.naukri.com/peoplefy-infosolutions-jobs-careers-130052,https://img.naukimg.com/logo_images/groups/v1/4618743.gif,,,,,,"Data Security, Change, IT infrastructure, Access control, Cloud, SQL Server, Infrastructure, Cloud Technologies",4-7 Yrs,,,,Hybrid,naukri,Linux Administrator,"Pune, Maharashtra, India",https://www.naukri.com/job-listings-it-infrastructure-engineer-database-peoplefy-infosolutions-pune-4-to-7-years-021226052474,45,"Infrastructure Engineer, IT Infrastructure Engineer",,,,,,,0,True,False
+nk-021226950700,naukri,https://www.naukri.com/job-listings-jr-engineer-cloud-operations-tata-communications-ltd-chennai-0-to-3-years-021226950700,,Jr Engineer - Cloud Operations,Tata Communications,"Chennai, India",2026-12-02,,,,,,,False,,,,,,,https://www.naukri.com/tata-communications-jobs-careers-961,https://img.naukimg.com/logo_images/groups/v1/230364.gif,,,,,,"Operations, Cloud, Improvement, ITIL, Linux, Cloud Operations, Process, Process improvement",0-3 Yrs,3.8,4521.0,,Work from office,naukri,Linux Administrator,"Chennai, Tamil Nadu, India",https://www.naukri.com/job-listings-jr-engineer-cloud-operations-tata-communications-ltd-chennai-0-to-3-years-021226950700,45,Cloud Operations,,,,,,,0,True,False
