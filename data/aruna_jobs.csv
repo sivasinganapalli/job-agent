@@ -1,7 +1,64 @@
 id,site,job_url,job_url_direct,title,company,location,date_posted,job_type,salary_source,interval,min_amount,max_amount,currency,is_remote,job_level,job_function,listing_type,emails,description,company_industry,company_url,company_logo,company_url_direct,company_addresses,company_num_employees,company_revenue,company_description,skills,experience_range,company_rating,company_reviews_count,vacancy_count,work_from_home_type,search_site,search_term,search_location,job_key,match_score,matched_roles,matched_high_priority,matched_additional,matched_patching,matched_automation,matched_storage,matched_cloud,experience_status,location_match,excluded
-nk-071226027372,naukri,https://www.naukri.com/job-listings-linux-administrator-ntt-data-business-solutions-bengaluru-4-to-6-years-071226027372,,Linux Administrator,NTT DATA BUSINESS SOLUTIONS,"Bengaluru, India",2026-12-07,,direct_data,yearly,500000.0,1000000.0,INR,False,,,,,,,https://www.naukri.com/ntt-data-business-solutions-jobs-careers-5934,https://img.naukimg.com/logo_images/groups/v1/709704.gif,,,,,,"Troubleshooting, Veritas cluster server, Redhat Cluster, Linux, AWS, Patching, Veritas, Pacemaker",4-6 Yrs,4.0,2450.0,,Work from office,naukri,Linux Administrator,"Bengaluru, Karnataka, India",https://www.naukri.com/job-listings-linux-administrator-ntt-data-business-solutions-bengaluru-4-to-6-years-071226027372,48,Linux Administrator,Linux,,,,,,0,True,False
-nk-041226931583,naukri,https://www.naukri.com/job-listings-l2-infrastructure-support-engineer-linux-kubernetes-geneos-synechron-technologies-pvt-ltd-pune-10-to-16-years-041226931583,,"L2 Infrastructure Support Engineer - Linux, Kubernetes, Geneos",Synechron,"Pune, India",2026-12-04,,,,,,,False,,,,,,,https://www.naukri.com/synechron-jobs-careers-443,https://img.naukimg.com/logo_images/groups/v1/419316.gif,,,,,,"Access management, Marketing, Capital market, Continuous Integration, Cd Tools, Cloud, Infrastructure, Continuous Integration",10-16 Yrs,3.4,4342.0,,Work from office,naukri,Linux Administrator,"Pune, Maharashtra, India",https://www.naukri.com/job-listings-l2-infrastructure-support-engineer-linux-kubernetes-geneos-synechron-technologies-pvt-ltd-pune-10-to-16-years-041226931583,48,Infrastructure Support Engineer,Linux,,,,,,0,True,False
-li-4498414885,linkedin,https://www.linkedin.com/jobs/view/4498414885,,Infrastructure Engineer,Ericsson,"Bengaluru, Karnataka, India",2026-12-07,,,,,,,False,,,,,,,https://se.linkedin.com/company/ericsson,,,,,,,,,,,,,linkedin,Linux System Administrator,"Bengaluru, Karnataka, India",https://www.linkedin.com/jobs/view/4498414885,45,Infrastructure Engineer,,,,,,,0,True,False
-li-4488597031,linkedin,https://www.linkedin.com/jobs/view/4488597031,,Senior Core Infrastructure Engineer,Oracle,"Chennai, Tamil Nadu, India",2026-12-04,,,,,,,False,,,,,,,https://www.linkedin.com/company/oracle,,,,,,,,,,,,,linkedin,Linux Administrator,"Chennai, Tamil Nadu, India",https://www.linkedin.com/jobs/view/4488597031,45,Infrastructure Engineer,,,,,,,0,True,False
-nk-071226023424,naukri,https://www.naukri.com/job-listings-cloud-operations-manager-isolved-hcm-hyderabad-9-to-18-years-071226023424,,Cloud Operations Manager,Isolved Hcm,"Hyderabad, India",2026-12-07,,direct_data,yearly,3000000.0,5500000.0,INR,False,,,,,,,https://www.naukri.com/isolved-hcm-jobs-careers-125191029,https://img.naukimg.com/logo_images/groups/v1/12163140.gif,,,,,,"Operations, Azure Devops, Continuous Integration, Operations management, Leadership, Cd, Python, Microsoft Azure",9-18 Yrs,3.9,18.0,,Work from office,naukri,Linux Administrator,"Hyderabad, Telangana, India",https://www.naukri.com/job-listings-cloud-operations-manager-isolved-hcm-hyderabad-9-to-18-years-071226023424,45,Cloud Operations,,,,,,,0,True,False
+in-70640dbe5f1c7291,indeed,https://in.indeed.com/viewjob?jk=70640dbe5f1c7291,,VME Support Engineer,Unified Pikr Technology,"KA, India",2026-12-07,contract,direct_data,yearly,800000.0,1200000.0,INR,False,,,,info@unifiedpikr.com,"**WE ARE HIRING! | EXCITING CAREER OPPORTUNITY**
+
+**Position:** VME Support Engineer  
+**Location:** Bengaluru  
+**Experience:** 4–6 Years  
+**Employment Type:** Full-Time
+
+**Key responsibilities**
+
+* Deployment and break-fix support, plus help for customers during proof-of-concept trials (config validation, environment readiness, clearing blockers)
+* Troubleshooting complex issues across infrastructure and application layers, log analysis, root-cause analysis
+* Supporting automation and orchestration workflows
+* Working with Engineering and Product teams on bugs and enhancements
+* Using AI tools, writing scripts, documentation and FAQs, and meeting SLAs
+
+**Core skills (mandatory)**
+
+* Advanced Linux administration and troubleshooting, debugging and log analysis
+* Distributed systems and architecture
+* Infrastructure / Virtualization:
+* KVM/QEMU/libvirt and VM lifecycle management
+* Networking: Open vSwitch, VLANs, bonding, bridging, routing, iptables, TCP/IP
+* Storage: iSCSI, NFS, Fibre Channel, Ceph, GFS2, LVM
+* HA clustering: Pacemaker, Corosync, DLM
+* Bare-metal and host-level diagnostics
+* Python and Shell scripting, awareness of REST APIs
+
+**Experience**
+
+* 3–5 years relevant experience, 8+ years in IT overall
+* B.E./B.Tech or Master's degree in a technical discipline
+* Customer-facing technical support
+* Handling critical situations and customer escalations
+* Working in a 24×7 global support environment
+
+**Certifications (a plus)**
+
+* RHCSA / RHCE
+* VMware VCP / VCF
+* Certified Kubernetes Administrator (CKA)
+* ITIL Foundation v4
+
+Interested Please send your updated cv :info@unifiedpikr.com
+
+Pay: ₹800,000.00 - ₹1,200,000.00 per year
+
+Work Location: In person",,,,,,,,,,,,,,,indeed,Linux Administrator,"Bengaluru, Karnataka, India",https://in.indeed.com/viewjob?jk=70640dbe5f1c7291,51,,"Linux, Linux Administration, LVM, NFS, Shell Scripting, Shell, Root Cause Analysis","VMware, TCP/IP, TCP IP, Networking, NFS, Log Analysis, ITIL, SLA",,"shell scripting, shell, automation","lvm, nfs, storage",vmware,1,True,False
+nk-071226927945,naukri,https://www.naukri.com/job-listings-linux-administrator-wits-innovation-lab-hyderabad-chennai-5-to-8-years-071226927945,,Linux Administrator,Wits Innovation Lab,"Hyderabad, Chennai, India",2026-12-07,,,,,,,False,,,,,,,https://www.naukri.com/wits-innovation-lab-jobs-careers-5930634,https://img.naukimg.com/logo_images/groups/v1/6285953.gif,,,,,,"Ubuntu, Linux, Hat, Grafana, Linux administration, Administration, Configuration, Bash",5-8 Yrs,3.2,54.0,,Work from office,naukri,Linux System Administrator,"Hyderabad, Telangana, India",https://www.naukri.com/job-listings-linux-administrator-wits-innovation-lab-hyderabad-chennai-5-to-8-years-071226927945,48,Linux Administrator,Linux,,,,,,0,True,False
+nk-071226927879,naukri,https://www.naukri.com/job-listings-linux-administrator-wits-innovation-lab-hyderabad-chennai-5-to-8-years-071226927879,,Linux Administrator,Wits Innovation Lab,"Hyderabad, Chennai, India",2026-12-07,,,,,,,False,,,,,,,https://www.naukri.com/wits-innovation-lab-jobs-careers-5930634,https://img.naukimg.com/logo_images/groups/v1/6285953.gif,,,,,,"Ubuntu, Linux, Hat, Grafana, Linux administration, Administration, Configuration, Bash",5-8 Yrs,3.2,54.0,,Work from office,naukri,Linux System Administrator,"Hyderabad, Telangana, India",https://www.naukri.com/job-listings-linux-administrator-wits-innovation-lab-hyderabad-chennai-5-to-8-years-071226927879,48,Linux Administrator,Linux,,,,,,0,True,False
+nk-081226044904,naukri,https://www.naukri.com/job-listings-urgent-opening-linux-administrator-with-azure-migration-intellics-global-services-mumbai-hyderabad-bengaluru-14-to-20-years-081226044904,,Urgent opening | Linux Administrator With Azure Migration|,Intellics Global Services,"Hyderabad, Mumbai, Bengaluru, India",2026-12-08,,,,,,,False,,,,,,,https://www.naukri.com/intellics-global-services-jobs-careers-59036,https://img.naukimg.com/logo_images/groups/v1/11875523.gif,,,,,,"Linux administration, Redhat Linux, Azure Migration, SUSE, Administration, Microsoft Azure, Linux, Migration",14-20 Yrs,1.9,72.0,,Work from office,naukri,Linux Administrator,"Hyderabad, Telangana, India",https://www.naukri.com/job-listings-urgent-opening-linux-administrator-with-azure-migration-intellics-global-services-mumbai-hyderabad-bengaluru-14-to-20-years-081226044904,48,Linux Administrator,Linux,,,,,,0,True,False
+nk-081226021418,naukri,https://www.naukri.com/job-listings-linux-system-administrator-ntt-data-business-solutions-bengaluru-4-to-6-years-081226021418,,Walk-in || Linux System Administrator,NTT DATA BUSINESS SOLUTIONS,"Bengaluru, India",2026-12-08,,direct_data,yearly,750000.0,1500000.0,INR,False,,,,,,,https://www.naukri.com/ntt-data-business-solutions-jobs-careers-5934,https://img.naukimg.com/logo_images/groups/v1/709704.gif,,,,,,"Linux System, Pacemaker, GCP, Administration, System administration, Microsoft Azure, System, AWS",4-6 Yrs,4.0,2450.0,,Work from office,naukri,Linux System Administrator,"Bengaluru, Karnataka, India",https://www.naukri.com/job-listings-linux-system-administrator-ntt-data-business-solutions-bengaluru-4-to-6-years-081226021418,48,Linux System Administrator,Linux,,,,,,0,True,False
+gd-1010347807062,glassdoor,https://www.glassdoor.co.in/job-listing/j?jl=1010347807062,,Project Pivot - Associate - Infrastructure Engineering - IN,TIAA,"Pune, India",2026-12-08,fulltime,estimated,yearly,700000.0,1000000.0,INR,False,,,organic,,,Investment & Asset Management,https://www.glassdoor.co.in/Overview/W-EI_IE2998.htm,https://media.glassdoor.com/sql/2998/tiaa-squareLogo-1714764717158.png,https://www.tiaa.org,"New York, United States",10000+ Employees,$100 to $500 million (USD),"Every worker deserves a secure retirement. For more than 100 years, weʼve delivered it for millions of people—and weʼre not done yet. Founded to help educators retire with dignity, today weʼre a market-leading retirement company fueled by world-class asset management.
+
+But weʼre not just another legacy financial services firm. Weʼre fighting harder than ever before for our clients and the many Americans who need us.
+
+And weʼre hiring. When you work at TIAA, youʼre making a difference in the lives of our clients. Weʼre always on the lookout for great people to become part of our coalition of champions—join our diverse and inclusive team today in the fight to help more people to and through retirement.",,,3.7,,,,glassdoor,Linux Administrator,"Pune, Maharashtra, India",https://www.glassdoor.co.in/job-listing/j?jl=1010347807062,47,Infrastructure Engineer,,OCI,,,,oci,0,True,False
+li-4499493955,linkedin,https://www.linkedin.com/jobs/view/4499493955,,Cloud Operations Engineer (Azure & DevOps),iNextLabs,"Chennai, Tamil Nadu, India",2026-12-08,,,,,,,False,,,,,,,https://sg.linkedin.com/company/inextlabs,,,,,,,,,,,,,linkedin,Linux Administrator,"Chennai, Tamil Nadu, India",https://www.linkedin.com/jobs/view/4499493955,45,"Cloud Operations Engineer, Cloud Operations",,,,,,,0,True,False
+li-4488987782,linkedin,https://www.linkedin.com/jobs/view/4488987782,,Senior Core Infrastructure Engineer,Oracle,"Hyderabad, Telangana, India",2026-12-05,,,,,,,False,,,,,,,https://www.linkedin.com/company/oracle,,,,,,,,,,,,,linkedin,Linux Administrator,"Hyderabad, Telangana, India",https://www.linkedin.com/jobs/view/4488987782,45,Infrastructure Engineer,,,,,,,0,True,False
+li-4498484097,linkedin,https://www.linkedin.com/jobs/view/4498484097,,Multi-Cloud DevOps Administrator & Infrastructure Engineer,Programmers.io,"Hyderabad, Telangana, India",2026-12-07,,,,,,,False,,,,,,,https://www.linkedin.com/company/programmers-io,,,,,,,,,,,,,linkedin,Linux Administrator,"Hyderabad, Telangana, India",https://www.linkedin.com/jobs/view/4498484097,45,Infrastructure Engineer,,,,,,,0,True,False
+li-4496463814,linkedin,https://www.linkedin.com/jobs/view/4496463814,,Multi-Cloud DevOps Administrator & Infrastructure Engineer,Programmers.io,"Hyderabad, Telangana, India",2026-12-07,,,,,,,False,,,,,,,https://www.linkedin.com/company/programmers-io,,,,,,,,,,,,,linkedin,Linux Administrator,"Hyderabad, Telangana, India",https://www.linkedin.com/jobs/view/4496463814,45,Infrastructure Engineer,,,,,,,0,True,False
+li-4498414885,linkedin,https://www.linkedin.com/jobs/view/4498414885,,Infrastructure Engineer,Ericsson,"Bengaluru, Karnataka, India",2026-12-07,,,,,,,False,,,,,,,https://se.linkedin.com/company/ericsson,,,,,,,,,,,,,linkedin,Linux Administrator,"Bengaluru, Karnataka, India",https://www.linkedin.com/jobs/view/4498414885,45,Infrastructure Engineer,,,,,,,0,True,False
+nk-301126028067,naukri,https://www.naukri.com/job-listings-infrastructure-engineer-redwood-software-india-hyderabad-3-to-6-years-301126028067,,Infrastructure Engineer,Redwood Software India,"Hyderabad, India",2026-12-08,,,,,,,False,,,,,,,https://www.naukri.com/redwood-india-jobs-careers-125588908,https://img.naukimg.com/logo_images/groups/v1/12403989.gif,,,,,,"Windows administration, Windows Server Administration, Microsoft Windows, Microsoft Azure, Cloud, AWS, Infrastructure, Tools",3-6 Yrs,2.3,12.0,,Hybrid,naukri,Linux Administrator,"Hyderabad, Telangana, India",https://www.naukri.com/job-listings-infrastructure-engineer-redwood-software-india-hyderabad-3-to-6-years-301126028067,45,Infrastructure Engineer,,,,,,,0,True,False
 li-4496457252,linkedin,https://www.linkedin.com/jobs/view/4496457252,,Infrastructure Engineer,IG Group,"Bengaluru, Karnataka, India",2026-12-07,,,,,,,False,,,,,,,https://uk.linkedin.com/company/iggroup,,,,,,,,,,,,,linkedin,Linux System Administrator,"Bengaluru, Karnataka, India",https://www.linkedin.com/jobs/view/4496457252,45,Infrastructure Engineer,,,,,,,0,True,False
