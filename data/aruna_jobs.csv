@@ -219,6 +219,33 @@ Application Question(s):
 * Do you have working exposure on NVIDIA-BCM and NVIDIA Run:ai ?
 
 Work Location: In person",,https://in.indeed.com/cmp/Aicera-Systems-Pvt-Ltd,,,,,,,,,,,,,indeed,Linux Administrator,"Bengaluru, Karnataka, India",https://in.indeed.com/viewjob?jk=f1ddff09ff913fe8,73,Infrastructure Operations Engineer,"Linux, Linux Administration, Linux System Administration, Shell Scripting, Shell, Ansible, Performance Troubleshooting, Incident Management","Networking, Grafana, Infrastructure Monitoring, Incident Management, Infrastructure Operations, High Availability",patching,"ansible, shell scripting, shell, automation",,,1,False,False
+in-d52abc4b29f25634,indeed,https://in.indeed.com/viewjob?jk=d52abc4b29f25634,https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=204264&lang=en_US&jobPipeline=Indeed,"SeniorAdministrator - Linux, Red Hat Cluster, Red Hat Satellite",HCLTech,"TN, India",2026-12-09,,,,,,,False,,,,,"**Job Summary**
+---------------
+
+• System & Service Management: Install, update, and patch Linux distributions (such as Red Hat Enterprise Linux, Ubuntu, or Debian); manage services with systemd; and handle backups and disaster recovery. • Users & Security: Manage users, groups, file permissions (chmod, chown), sudo access, firewalls (firewalld, iptables, UFW), and security modules like SELinux or AppArmor. • Storage & Networking: Partition disks, manage filesystems (like ext4 or XFS), monitor CPU, memory, and disk performance, and troubleshoot network settings. • Automation & Applications: Write Bash or Python scripts for routine tasks, support web servers (Apache, Nginx) and databases, and monitor system logs. As noted in Red Hat, the role often spans physical and virtual systems, networking, and interoperability. Users agree on Reddit r/sysadmin that Linux administrators routinely work with web servers, databases, and monitoring tools in production environments
+
+**Key Responsibilities**
+------------------------
+
+Linux Administration & Maintenance: Perform OS installation, upgradepatching, troubleshooting, and lifecycle management for enterprise Linux distributions (RHEL, Rocky, Ubuntu, Debian). Security & Hardening: Implement SELinux/AppArmor enforcement, SSH key management, PAM policies, firewall rules (nftables, firewalld, iptables), and CIS security benchmarks. Automation & IaC: Develop modular Ansible playbooks, Terraform scripts, and Python/Bash automation to streamline system deployments and configuration consistency. Storage & Virtualization: Configure LVM volume groups, software RAID, iSCSI, NFS mounts, KVM hypervisors, and Docker/Podman container runtime environments. Monitoring & Incident Resolution: Monitor CPU, memory, disk I/O, network bandwidth, and system logs (journald, rsyslog); lead Tier-3 troubleshooting and RCA for system outages. Capacity & Performance Engineering: Conduct kernel tuning, swap optimization, load balancing, and resource quota planning for enterprise workloads. Consolidated Required Skills & Qualifications Linux Distribution Mastery: Advanced knowledge of Red Hat Enterprise Linux (RHEL 7/8/9), Rocky Linux, Ubuntu Server, Debian, or SUSE. Core Utilities & Diagnostics: Deep familiarity with systemd, journald, cron, top/htop, iostat, vmstat, tcpdump, netstat/ss, strace, and lsof. Scripting & Automation: Hands-on proficiency in Bash shell scripting, Python, Ansible, and Infrastructure as Code (Terraform). Storage & Networking: Expert understanding of LVM, XFS, NFS, DNS, DHCP, SSH, NTP, TCP/IP, VLANs, and bonding/teaming interfaces. Security & Access Controls: Experience enforcing SELinux policies, PAM authentication, sudo privileges, and TLS/SSL certificate installation. Containers & Cloud: Practical knowledge of Docker, Podman, Kubernetes, Cloud-init, AWS
+
+**Skill Requirements**
+----------------------
+
+patching, troubleshooting, and lifecycle management for enterprise Linux distributions (RHEL, Rocky, Ubuntu, Debian). Security & Hardening: Implement SELinux/AppArmor enforcement, SSH key management, PAM policies, firewall rules (nftables, firewalld, iptables), and CIS security benchmarks. Automation & IaC: Develop modular Ansible playbooks, Terraform scripts, and Python/Bash automation to streamline system deployments and configuration consistency. Storage & Virtualization: Configure LVM volume groups, software RAID, iSCSI, NFS mounts, KVM hypervisors, and Docker/Podman container runtime environments. Monitoring & Incident Resolution: Monitor CPU, memory, disk I/O, network bandwidth, and system logs (journald, rsyslog); lead Tier-3 troubleshooting and RCA for system outages. Capacity & Performance Engineering: Conduct kernel tuning, swap optimization, load balancing, and resource quota planning for enterprise workloads. Consolidated Required Skills & Qualifications Linux Distribution Mastery: Advanced knowledge of Red Hat Enterprise Linux (RHEL 7/8/9), Rocky Linux, Ubuntu Server, Debian, or SUSE. Core Utilities & Diagnostics: Deep familiarity with systemd, journald, cron, top/htop, iostat, vmstat, tcpdump, netstat/ss, strace, and lsof. Scripting & Automation: Hands-on proficiency in Bash shell scripting, Python, Ansible, and Infrastructure as Code (Terraform). Storage & Networking: Expert understanding of LVM, XFS, NFS, DNS, DHCP, SSH, NTP, TCP/IP, VLANs, and bonding/teaming interfaces. Security & Access Controls: Experience enforcing SELinux policies, PAM authentication, sudo privileges, and TLS/SSL certificate installation. Containers & Cloud: Practical knowledge of Docker, Podman, Kubernetes, Cloud-init, AWS
+
+**Must Have Skill**
+-------------------
+
+Red Hat Enterprise Linux,Red Hat Cluster,Red Hat Satellite
+
+**Good to Have Skill**
+----------------------
+
+**Other Requirements**
+----------------------
+
+patching, troubleshooting, and lifecycle management for enterprise Linux distributions (RHEL, Rocky, Ubuntu, Debian). Security & Hardening: Implement SELinux/AppArmor enforcement, SSH key management, PAM policies, firewall rules (nftables, firewalld, iptables), and CIS security benchmarks. Automation & IaC: Develop modular Ansible playbooks, Terraform scripts, and Python/Bash automation to streamline system deployments and configuration consistency. Storage & Virtualization: Configure LVM volume groups, software RAID, iSCSI, NFS mounts, KVM hypervisors, and Docker/Podman container runtime environments. Monitoring & Incident Resolution: Monitor CPU, memory, disk I/O, network bandwidth, and system logs (journald, rsyslog); lead Tier-3 troubleshooting and RCA for system outages. Capacity & Performance Engineering: Conduct kernel tuning, swap optimization, load balancing, and resource quota planning for enterprise workloads. Consolidated Required Skills & Qualifications Linux Distribution Mastery: Advanced knowledge of Red Hat Enterprise Linux (RHEL 7/8/9), Rocky Linux, Ubuntu Server, Debian, or SUSE. Core Utilities & Diagnostics: Deep familiarity with systemd, journald, cron, top/htop, iostat, vmstat, tcpdump, netstat/ss, strace, and lsof. Scripting & Automation: Hands-on proficiency in Bash shell scripting, Python, Ansible, and Infrastructure as Code (Terraform). Storage & Networking: Expert understanding of LVM, XFS, NFS, DNS, DHCP, SSH, NTP, TCP/IP, VLANs, and bonding/teaming interfaces. Security & Access Controls: Experience enforcing SELinux policies, PAM authentication, sudo privileges, and TLS/SSL certificate installation. Containers & Cloud: Practical knowledge of Docker, Podman, Kubernetes, Cloud-init, AWS",,https://in.indeed.com/cmp/Hcltech-2,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/40cde44a6facf2f0d15e3964cedc4417,https://www.hcltech.com,Noida,"10,000+",more than $10B (USD),,,,3.7,11380.0,,,indeed,Linux System Administrator,"Chennai, Tamil Nadu, India",https://in.indeed.com/viewjob?jk=d52abc4b29f25634,63,,"Linux, Linux Administration, RHEL, Red Hat Enterprise Linux, Red Hat, Red Hat Satellite, LVM, NFS, Bash, Shell Scripting, Shell, Ansible, RCA","RHEL 7, AWS, TCP/IP, TCP IP, DNS, DHCP, SSH, Firewall, Firewalls, Networking, NFS, DHCP, DNS, Backup, Recovery, Disaster Recovery, File Permissions, Permissions, System Logs","patching, red hat satellite","ansible, bash, shell scripting, shell, automation","lvm, filesystem, nfs, storage",aws,0,False,False
 in-48e102ac4de5d45b,indeed,https://in.indeed.com/viewjob?jk=48e102ac4de5d45b,https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=204265&lang=en_US&jobPipeline=Indeed,"SeniorAdministrator - Linux, Red Hat Cluster, Red Hat Satellite",HCLTech,"TN, India",2026-12-09,,,,,,,False,,,,,"**Job Summary**
 ---------------
 
@@ -296,102 +323,198 @@ Technical Skills:
 * Other location-specific benefits
 
 * not applicable for freelancers",,https://in.indeed.com/cmp/N--ix,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/3f34f8f66d034a13309f315d09164212,https://careers.n-ix.com/,Lviv,"1,001 to 5,000",$25M to $100M (USD),"N-iX is a global IT service company with 2,200+ specialists, 22 years on market, talents in 41 countries, and projects for 160+ industry leaders and Fortune 500 companies.",,,5.0,4.0,,,indeed,Linux Administrator,"Bengaluru, Karnataka, India",https://in.indeed.com/viewjob?jk=6ae24e744c291280,58,,"Linux, Bash, Shell","AWS, DNS, Networking, DNS, Grafana",patching,"bash, shell, automation",,aws,1,True,False
-in-70640dbe5f1c7291,indeed,https://in.indeed.com/viewjob?jk=70640dbe5f1c7291,,VME Support Engineer,Unified Pikr Technology,"KA, India",2026-12-07,contract,direct_data,yearly,800000.0,1200000.0,INR,False,,,,info@unifiedpikr.com,"**WE ARE HIRING! | EXCITING CAREER OPPORTUNITY**
+in-815470d96fd83cdb,indeed,https://in.indeed.com/viewjob?jk=815470d96fd83cdb,"https://larsentoubrocareers.peoplestrong.com/api/cp/rest/altone/cp/job/1954943/v2?part=basic,organisational,descriprion,qualification,skills&isReqId=true",Linux & Kubernetes Administrator,L&T Technology Services Ltd.,"TN, India",2026-12-11,,,,,,,False,,,,,"Required Experience, minimum: 8 years
 
-**Position:** VME Support Engineer  
-**Location:** Bengaluru  
-**Experience:** 4–6 Years  
-**Employment Type:** Full-Time
+  
 
-**Key responsibilities**
+Required Experience, maximum: 12 years
 
-* Deployment and break-fix support, plus help for customers during proof-of-concept trials (config validation, environment readiness, clearing blockers)
-* Troubleshooting complex issues across infrastructure and application layers, log analysis, root-cause analysis
-* Supporting automation and orchestration workflows
-* Working with Engineering and Product teams on bugs and enhancements
-* Using AI tools, writing scripts, documentation and FAQs, and meeting SLAs
+  
 
-**Core skills (mandatory)**
+* Skills: Linux, Platform Administration for DB, Cloud, Security, Complaince
 
-* Advanced Linux administration and troubleshooting, debugging and log analysis
-* Distributed systems and architecture
-* Infrastructure / Virtualization:
-* KVM/QEMU/libvirt and VM lifecycle management
-* Networking: Open vSwitch, VLANs, bonding, bridging, routing, iptables, TCP/IP
-* Storage: iSCSI, NFS, Fibre Channel, Ceph, GFS2, LVM
-* HA clustering: Pacemaker, Corosync, DLM
-* Bare-metal and host-level diagnostics
-* Python and Shell scripting, awareness of REST APIs
+  
 
-**Experience**
+* Minimum Qualification: Bachelor of Technology (BTech)
 
-* 3–5 years relevant experience, 8+ years in IT overall
-* B.E./B.Tech or Master's degree in a technical discipline
-* Customer-facing technical support
-* Handling critical situations and customer escalations
-* Working in a 24×7 global support environment
+  
 
-**Certifications (a plus)**
+**Job Purpose**
 
-* RHCSA / RHCE
-* VMware VCP / VCF
-* Certified Kubernetes Administrator (CKA)
-* ITIL Foundation v4
+The Linux & Kubernetes Administrator is responsible for the administration, maintenance, optimization, automation, and security of enterprise Linux platforms and containerized environments supporting mission-critical business applications. The role focuses on ensuring high availability, scalability, operational efficiency, and security compliance across cloud, on-premises and hybrid infrastructure environments leveraging Linux, Kubernetes, Docker, OpenShift, and cloud-native technologies.
 
-Interested Please send your updated cv :info@unifiedpikr.com
+  
 
-Pay: ₹800,000.00 - ₹1,200,000.00 per year
+**Role Description**
 
-Work Location: In person",,,,,,,,,,,,,,,indeed,Linux Administrator,"Bengaluru, Karnataka, India",https://in.indeed.com/viewjob?jk=70640dbe5f1c7291,51,,"Linux, Linux Administration, LVM, NFS, Shell Scripting, Shell, Root Cause Analysis","VMware, TCP/IP, TCP IP, Networking, NFS, Log Analysis, ITIL, SLA",,"shell scripting, shell, automation","lvm, nfs, storage",vmware,1,True,False
-in-c15b526c11d09f28,indeed,https://in.indeed.com/viewjob?jk=c15b526c11d09f28,https://www.paycomonline.net/v4/ats/web.php/portal/3C27575BD9BA1C74B2DFFCCAC98E3F6D/jobs/370022?source=Indeed,Infrastructure / Systems Administrator,"NAVITAS SEMICONDUCTOR USA, INC.","MH, India",2026-12-09,,,,,,,False,,,,,"**Job Purpose:**
+**Key Responsibilities**
 
-Navitas Semiconductor (Nasdaq: NVTS) is a high-growth, publicly traded technology company seeking an Infrastructure / Systems Administrator in Pune, India to manage and support the company's global server, cloud, and identity infrastructure. This role is part of the global IT team headquartered in Torrance, CA and works hours aligned with the US Pacific time zone (PST/PDT). The ideal candidate will be self-motivated, a strong troubleshooter across Windows, Linux, and Google Cloud environments, collaborative across time zones, and understands the dynamics of a fast-growing company.
+  
 
-**Key Responsibilities and Duties:**
+* **Linux Infrastructure Administration**
 
-* Administer, patch, and maintain Windows Server and Linux (RHEL) servers in cloud environments
-* Manage Google Cloud Platform (GCP) resources, including Compute Engine, VPC networking, firewall rules, IAM roles and service accounts, Cloud Storage, and cost monitoring
-* Administer Active Directory, Group Policy, DNS, and DHCP, and maintain hybrid identity with Microsoft Entra ID, including Entra Connect synchronization
-* Support Linux-based engineering environments, including EDA tool hosts, license servers, and shared storage
-* Configure and maintain Entra ID Conditional Access, MFA, single sign-on (SSO), and enterprise application integrations
-* Manage Microsoft 365 tenant services, including Exchange Online, SharePoint, OneDrive, Teams, licensing, and security and compliance settings
-* Administer and maintain network and security infrastructure, including firewalls, switches, wireless access points, and VPN
-* Monitor system health, performance, capacity, and availability; respond to alerts and resolve incidents and service requests within required SLAs
-* Manage backup, recovery, and disaster recovery processes, including regular restore testing
-* Apply security hardening, vulnerability remediation, and patch management in line with company security policies and audit requirements (e.g., SOX IT general controls)
-* Automate routine administration tasks using PowerShell, Bash, or Python
-* Serve as the escalation point for the IT support team on server, cloud, identity, and access issues
-* Document configurations, procedures, and runbooks, and follow change management processes
-* Participate in infrastructure projects such as cloud migrations, server upgrades, and system integrations
-* Any and all other duties, as assigned
+Install, configure, administer, and support Red Hat Enterprise Linux (RHEL), Ubuntu, SUSE Linux, and other enterprise Linux distributions.
 
-**Knowledge, Skills, Abilities:**
+Manage system lifecycle activities, including provisioning, patching, upgrades, hardening, and decommissioning.
 
-* Hands-on administration of Windows Server (2016/2019/2022) and enterprise Linux distributions
-* Working knowledge of GCP administration (Compute Engine, VPC, IAM, Cloud Storage, gcloud CLI)
-* Strong knowledge of Active Directory, Group Policy, Microsoft Entra ID (Azure AD), and Microsoft 365 administration
-* Solid understanding of networking fundamentals (TCP/IP, DNS, DHCP, VPN, firewalls, and routing)
-* Hands-on experience with firewalls, switches, and wireless networks, including firewall policies, VLANs, VPN, and wireless configuration
-* Scripting proficiency in PowerShell and Bash; Python is a plus
-* Familiarity with virtualization platforms (VMware or Hyper-V), monitoring tools, and backup solutions
-* Experience using AI-powered tools (e.g., Microsoft Copilot, Gemini, AI assistants) to troubleshoot, automate, and draft documentation
-* Strong analytical and problem-solving skills
-* Maintains accountability for actions (ownership of work)
-* Able to work independently and collaborate effectively with a distributed global team
-* Excellent written and verbal communication skills in English
+Monitor system health, availability, resource utilization, and performance metrics.
 
-**Basic Requirements:**
+Manage user administration, access controls, and privilege management.
 
-* 5-7 years of experience in a systems administration or infrastructure role
-* Hands-on experience with Windows servers, Linux servers, GCP administration, Microsoft 365, Microsoft Entra ID, and Active Directory
-* Willing and able to work hours aligned with the US Pacific time zone (PST/PDT) on an ongoing basis
+* **Container Platform Administration**
 
-**Preferred**
+Deploy, administer, and support container platforms including Kubernetes, OpenShift, Docker Enterprise, Rancher, and container runtime environments.
 
-* BS/BE/B.Tech in computer science, information technology, or a similar discipline
-* Experience supporting EDA environments (e.g., Cadence, Synopsys, or Siemens EDA tools, License servers, Linux compute) is a plus
-* GCP (e.g., Associate Cloud Engineer) or Microsoft (e.g., MS-102, SC-300) certifications are a plus
-* Experience in a semiconductor or high-tech company is a plus",,,,,,,,,,,,,,,indeed,Linux Administrator,"Pune, Maharashtra, India",https://in.indeed.com/viewjob?jk=c15b526c11d09f28,50,,"Linux, RHEL, Bash, Shell","VMware, OCI, GCP, Google Cloud, TCP/IP, TCP IP, DNS, DHCP, Firewall, Firewalls, Networking, DHCP, DNS, iLO, Backup, Recovery, Disaster Recovery, SLA, Change Management",,"bash, shell",storage,"oci, gcp, google cloud, vmware",-1,True,False
+Manage Kubernetes clusters across development, testing, and production environments.
+
+Configure and maintain Namespaces, Pods, StatefulSets, Deployments, Services, Ingress Controllers, and Persistent Volumes.
+
+Ensure container platform availability, scalability, and performance.
+
+* **Cloud-Native Platform Management**
+
+Support hybrid and multi-cloud containerized workloads running on L & T Vyoma, private cloud & Sovereign cloud environments.
+
+Implement cloud-native operational best practices for containerized applications.
+
+Manage container registries, image repositories, and artifact management solutions.
+
+Support microservices-based application deployments.
+
+Support AI/ML, GPU, and high-performance computing infrastructure.
+
+Support GPU/ AI environment
+
+* **Platform Reliability & Performance Management**
+
+Identify and resolve Linux and container platform performance issues.
+
+Conduct root cause analysis (RCA) for production incidents.
+
+Perform proactive health checks, capacity planning, and resource optimization.
+
+Implement monitoring and alerting for infrastructure and container workloads.
+
+* **Security & Compliance**
+
+Implement Linux OS hardening as per CIS, STIG, and organizational standards.
+
+Manage vulnerability remediation and security patching.
+
+Configure security policies for Kubernetes and OpenShift environments.
+
+Implement container image scanning, compliance monitoring, and runtime protection.
+
+Ensure compliance with ISO 27001, PCI-DSS, SOC2, and organizational governance requirements.
+
+* **Automation & DevOps Enablement**
+
+Develop automation scripts using Shell Scripting, Python, Ansible, and PowerShell where applicable.
+
+Implement Infrastructure as Code (IaC) using Terraform, Ansible, and GitOps methodologies.
+
+Support CI/CD pipelines integrated with Kubernetes and container platforms.
+
+Drive operational automation and service reliability improvements.
+
+* **Backup, Recovery & Business Continuity**
+
+Implement backup and recovery procedures for Linux and containerized platforms.
+
+Support disaster recovery planning and testing.
+
+Ensure platform resilience and adherence to RPO/RTO commitments.
+
+Participate in business continuity and disaster recovery exercises.
+
+* **Monitoring & Observability**
+
+Administer enterprise monitoring solutions such as Prometheus, Grafana, ELK, Splunk, Dynatrace, AppDynamics, and Zabbix.
+
+Configure dashboards, alerts, and operational reporting.
+
+Analyze trends and recommend performance improvements.
+
+Support observability initiatives across cloud-native platforms.
+
+* **Stakeholder & Service Management**
+
+Participate in Incident, Problem, Change, and Release Management activities.
+
+Collaborate with Application, DevOps, Cloud Engineering, Security, and Infrastructure teams.
+
+Support audits, compliance reviews, and customer governance meetings.
+
+Mentor junior administrators and provide technical leadership.
+
+  
+  
+
+**Experience & Educational Requirements**
+
+**Qualifications and Experience**
+
+  
+
+**EDUCATIONAL QUALIFICATIONS:** (degree, training, or certification required)
+
+  
+
+BE/B-Tech or equivalent with Computer Science or Electronics & Communication
+
+  
+
+**RELEVANT EXPERIENCE:** (no. of years of technical, functional, and/or leadership experience or specific exposure required)
+
+  
+
+* Minimum 8-12 years of experience in Linux System Administration.
+* Minimum 5+ years of hands-on experience supporting Kubernetes/OpenShift platforms in production environments.
+* Experience managing large-scale enterprise and cloud-native environments.
+* Strong exposure to container orchestration technologies.
+* Experience supporting mission-critical 24x7 managed services operations.
+* Experience in DevOps, CI/CD, Infrastructure as Code, and automation frameworks.
+* Understanding of SRE principles and platform reliability engineering practices.
+* Scripting knowledge in Python, Bash, or PowerShell.",Industrial Manufacturing,https://in.indeed.com/cmp/L&T-Technology-Services-Ltd.,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/8cc33ec902465d5f66c28ef156dd83b9,http://www.lnttechservices.com/,"L&T Knowledge City, Special Economic Zone (IT/ITES), West Block – II, NH No. 8, Village Ankhol
+Vadodara, Gujarat 390019
+India","10,000+",$500M to $1B (USD),L&T Technology Services Limited (LTTS) is a publicly listed subsidiary of Larsen & Toubro Limited providing Engineering and ER&D services.,,,3.9,4186.0,,,indeed,Linux Administrator,"Chennai, Tamil Nadu, India",https://in.indeed.com/viewjob?jk=815470d96fd83cdb,58,,"Linux, Linux System Administration, RHEL, Red Hat Enterprise Linux, Red Hat, Bash, Shell Scripting, Shell, Ansible, Root Cause Analysis, RCA","Grafana, Backup, Recovery, Disaster Recovery, User Administration, Security Patching, High Availability",patching,"ansible, bash, shell scripting, shell, automation",,,1,False,False
+in-2f1e70bd7cb4d6a3,indeed,https://in.indeed.com/viewjob?jk=2f1e70bd7cb4d6a3,https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=12465&source=Indeed,Linux Systems Administrator,Avature,"KA, India",2026-12-11,fulltime,,,,,,False,,,,,"**Your Role**
+
+As a Linux Systems Administrator at Kyndryl, you’ll be responsible for supporting and maintaining Linux-based operating systems in enterprise production environments. In this role, you ensure system availability, stability, performance, and security while meeting defined service levels.
+
+**What you will do**
+
+You are a hands-on technical professional who manages server operations, resolves incidents, and troubleshoots complex system issues. Working closely with cross‑functional teams, you contribute to reliable service delivery, operational excellence, and continuous improvement across infrastructure environments.
+
+**Your Future at Kyndryl**
+
+Every position at Kyndryl offers a way forward to grow your career. We have opportunities that you won’t find anywhere else, including hands-on experience, learning opportunities, and the chance to certify in all four major platforms. Whether you want to broaden your knowledge base or narrow your scope and specialize in a specific sector, you can find your opportunity here.
+
+You’re good at what you do and possess the required experience to prove it. However, equally as important – you have a growth mindset; keen to drive your own personal and professional development. You are customer-focused – someone who prioritizes customer success in their work. And finally, you’re open and borderless – naturally inclusive in how you work with others.
+
+**Required Skills and Experience**
+
+  
+
+* 5+ years of experience administering Linux operating systems in enterprise or production environments.
+* Hands‑on experience with Red Hat, CentOS, Ubuntu, or SUSE Linux distributions.
+* Experience managing server lifecycle activities, including installation, configuration, hardening, and patching.
+* Proven experience resolving incidents and troubleshooting system and performance issues under SLAs.
+* Intermediate English proficiency for technical documentation and collaboration with global teams.
+
+**Preferred Skills and Experience**
+
+* Knowledge of user, permission, and security management (sudo, ACLs, SELinux).
+* Experience administering common Linux services such as systemd, cron, SSH, NFS, Samba, Apache, and similar.
+* Basic scripting experience for automation (Bash).
+* Experience with proactive monitoring, capacity management, and operational documentation.
+* RHCSA (Red Hat Certified System Administrator) or higher certification.
+* Linux Administrator with ECS Experience
+* Preferred SAP ECS experience.
+
+  
+Hard-Coded text",,https://in.indeed.com/cmp/Avature,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/44c69fe0593243bb815878299fa744b8,https://www.avature.net/,"New York, New York","1,001 to 5,000",more than $10B (USD),"Avature is a global tech company that’s all about people. We develop our own enterprise SaaS, and our team is at the center of our work.",,,3.4,27.0,,,indeed,Linux Administrator,"Bengaluru, Karnataka, India",https://in.indeed.com/viewjob?jk=2f1e70bd7cb4d6a3,51,,"Linux, Red Hat, CentOS, NFS, Bash","CentOS, SSH, Samba, NFS, SLA",patching,"bash, automation",nfs,,1,False,False
+nk-111226024469,naukri,https://www.naukri.com/job-listings-title-red-hat-linux-administrator-lecan-solutions-noida-chennai-9-to-13-years-111226024469,,Job Title: Red Hat Linux Administrator,Lecan Solutions,"Chennai, Noida, India",2026-12-11,,,,,,,False,,,,,,,https://www.naukri.com/lecan-solutions-jobs-careers-28263,https://img.naukimg.com/logo_images/groups/v1/3623340.gif,,,,,,"Redhat Cluster, Linux administration, RED Hat OS Administration, Redhat Linux, Redhat Satellite, Administration, Linux, Hat",9-13 Yrs,,,10.0,Work from office,naukri,Linux Administrator,"Chennai, Tamil Nadu, India",https://www.naukri.com/job-listings-title-red-hat-linux-administrator-lecan-solutions-noida-chennai-9-to-13-years-111226024469,51,"Linux Administrator, Red Hat Linux Administrator","Linux, Red Hat",,,,,,0,True,False
 in-834f8ec16e7dc859,indeed,https://in.indeed.com/viewjob?jk=834f8ec16e7dc859,,Server Administrator,Global Tech College,"MH, India",2026-12-09,"parttime, contract",direct_data,hourly,2000.0,2500.0,INR,True,,,,,"**Job Description: Server, DNS, Cloudflare & Moodle Infrastructure Administrator**
 
 **Job Title:** Server, DNS, Cloudflare
@@ -584,9 +707,161 @@ Pay: ₹2,000.00 - ₹2,500.00 per hour
 Expected hours: 6.0 per week
 
 Work Location: Remote",,https://in.indeed.com/cmp/Global-Tech-College-1,,,,,,,,,,,,,indeed,Linux Administrator,"Pune, Maharashtra, India",https://in.indeed.com/viewjob?jk=834f8ec16e7dc859,50,,"Linux, Red Hat, CentOS","CentOS, AWS, OCI, DNS, HTTPS, Firewall, Networking, HTTP, DNS, Tar, Backup, Recovery, Disaster Recovery, OOM, SLA, Vulnerability Management",,,storage,"aws, oci",1,True,False
-nk-101226026338,naukri,https://www.naukri.com/job-listings-linux-administrator-ifinsol-global-pune-8-to-12-years-101226026338,,Linux Administrator,Ifinsol Global,"Pune, India",2026-12-10,,direct_data,yearly,1000000.0,2000000.0,INR,False,,,,,,,https://www.naukri.com/ifinsol-global-jobs-careers-842181,https://img.naukimg.com/logo_images/groups/v1/6755683.gif,,,,,,"KVM, Linux, Infrastructure, Linux administration, Administration",8-12 Yrs,,,,Work from office,naukri,Linux Administrator,"Pune, Maharashtra, India",https://www.naukri.com/job-listings-linux-administrator-ifinsol-global-pune-8-to-12-years-101226026338,48,Linux Administrator,Linux,,,,,,0,True,False
-nk-091226048915,naukri,https://www.naukri.com/job-listings-linux-system-administrator-wipro-pune-4-to-7-years-091226048915,,Linux System Administrator,Wipro,"Pune, India",2026-12-09,,direct_data,yearly,500000.0,1000000.0,INR,False,,,,,,,https://www.naukri.com/wipro-jobs-careers-1384,https://img.naukimg.com/logo_images/groups/v1/41608.gif,,,,,,"RCA, KVM, Linux System, Linux, System, Rhev, Linux system administration, System administration",4-7 Yrs,3.6,74194.0,,Work from office,naukri,Linux System Administrator,"Pune, Maharashtra, India",https://www.naukri.com/job-listings-linux-system-administrator-wipro-pune-4-to-7-years-091226048915,48,Linux System Administrator,Linux,,,,,,0,True,False
+in-c15b526c11d09f28,indeed,https://in.indeed.com/viewjob?jk=c15b526c11d09f28,https://www.paycomonline.net/v4/ats/web.php/portal/3C27575BD9BA1C74B2DFFCCAC98E3F6D/jobs/370022?source=Indeed,Infrastructure / Systems Administrator,"NAVITAS SEMICONDUCTOR USA, INC.","MH, India",2026-12-09,,,,,,,False,,,,,"**Job Purpose:**
+
+Navitas Semiconductor (Nasdaq: NVTS) is a high-growth, publicly traded technology company seeking an Infrastructure / Systems Administrator in Pune, India to manage and support the company's global server, cloud, and identity infrastructure. This role is part of the global IT team headquartered in Torrance, CA and works hours aligned with the US Pacific time zone (PST/PDT). The ideal candidate will be self-motivated, a strong troubleshooter across Windows, Linux, and Google Cloud environments, collaborative across time zones, and understands the dynamics of a fast-growing company.
+
+**Key Responsibilities and Duties:**
+
+* Administer, patch, and maintain Windows Server and Linux (RHEL) servers in cloud environments
+* Manage Google Cloud Platform (GCP) resources, including Compute Engine, VPC networking, firewall rules, IAM roles and service accounts, Cloud Storage, and cost monitoring
+* Administer Active Directory, Group Policy, DNS, and DHCP, and maintain hybrid identity with Microsoft Entra ID, including Entra Connect synchronization
+* Support Linux-based engineering environments, including EDA tool hosts, license servers, and shared storage
+* Configure and maintain Entra ID Conditional Access, MFA, single sign-on (SSO), and enterprise application integrations
+* Manage Microsoft 365 tenant services, including Exchange Online, SharePoint, OneDrive, Teams, licensing, and security and compliance settings
+* Administer and maintain network and security infrastructure, including firewalls, switches, wireless access points, and VPN
+* Monitor system health, performance, capacity, and availability; respond to alerts and resolve incidents and service requests within required SLAs
+* Manage backup, recovery, and disaster recovery processes, including regular restore testing
+* Apply security hardening, vulnerability remediation, and patch management in line with company security policies and audit requirements (e.g., SOX IT general controls)
+* Automate routine administration tasks using PowerShell, Bash, or Python
+* Serve as the escalation point for the IT support team on server, cloud, identity, and access issues
+* Document configurations, procedures, and runbooks, and follow change management processes
+* Participate in infrastructure projects such as cloud migrations, server upgrades, and system integrations
+* Any and all other duties, as assigned
+
+**Knowledge, Skills, Abilities:**
+
+* Hands-on administration of Windows Server (2016/2019/2022) and enterprise Linux distributions
+* Working knowledge of GCP administration (Compute Engine, VPC, IAM, Cloud Storage, gcloud CLI)
+* Strong knowledge of Active Directory, Group Policy, Microsoft Entra ID (Azure AD), and Microsoft 365 administration
+* Solid understanding of networking fundamentals (TCP/IP, DNS, DHCP, VPN, firewalls, and routing)
+* Hands-on experience with firewalls, switches, and wireless networks, including firewall policies, VLANs, VPN, and wireless configuration
+* Scripting proficiency in PowerShell and Bash; Python is a plus
+* Familiarity with virtualization platforms (VMware or Hyper-V), monitoring tools, and backup solutions
+* Experience using AI-powered tools (e.g., Microsoft Copilot, Gemini, AI assistants) to troubleshoot, automate, and draft documentation
+* Strong analytical and problem-solving skills
+* Maintains accountability for actions (ownership of work)
+* Able to work independently and collaborate effectively with a distributed global team
+* Excellent written and verbal communication skills in English
+
+**Basic Requirements:**
+
+* 5-7 years of experience in a systems administration or infrastructure role
+* Hands-on experience with Windows servers, Linux servers, GCP administration, Microsoft 365, Microsoft Entra ID, and Active Directory
+* Willing and able to work hours aligned with the US Pacific time zone (PST/PDT) on an ongoing basis
+
+**Preferred**
+
+* BS/BE/B.Tech in computer science, information technology, or a similar discipline
+* Experience supporting EDA environments (e.g., Cadence, Synopsys, or Siemens EDA tools, License servers, Linux compute) is a plus
+* GCP (e.g., Associate Cloud Engineer) or Microsoft (e.g., MS-102, SC-300) certifications are a plus
+* Experience in a semiconductor or high-tech company is a plus",,,,,,,,,,,,,,,indeed,Linux Administrator,"Pune, Maharashtra, India",https://in.indeed.com/viewjob?jk=c15b526c11d09f28,50,,"Linux, RHEL, Bash, Shell","VMware, OCI, GCP, Google Cloud, TCP/IP, TCP IP, DNS, DHCP, Firewall, Firewalls, Networking, DHCP, DNS, iLO, Backup, Recovery, Disaster Recovery, SLA, Change Management",,"bash, shell",storage,"oci, gcp, google cloud, vmware",-1,True,False
+in-6e4092763c23d7d6,indeed,https://in.indeed.com/viewjob?jk=6e4092763c23d7d6,,Infrastructure Specialist – System Administration,Clock Edge Technologies Pvt Lt,"KA, India",2026-12-11,contract,direct_data,yearly,,800000.0,INR,False,,,,,"# Job Description – Infrastructure Specialist – System Administration
+
+## L2 Data Protection & Backup Engineer (Rubrik)
+
+\*\*JP ID:\*\* IBMFG2JP00048984
+
+\*\*Client:\*\* IBM
+
+\*\*Payroll:\*\* Artech
+
+\*\*Employment Type:\*\* Contract
+
+\*\*Total Experience:\*\* 3+ Years
+
+\*\*Relevant Experience:\*\* 3 Years
+
+\*\*Hands-on Rubrik Experience:\*\* 2+ Years
+
+\*\*Location:\*\* Bangalore
+
+\*\*Interview Mode:\*\* Face-to-Face
+
+\*\*Budget:\*\* Up to ₹8 LPA
+
+\*\*Profile Submission:\*\* Only 1 profile to be processed at a time.
+
+### Job Overview
+
+We are seeking an experienced L2 Data Protection & Backup Engineer specializing in the Rubrik platform to manage, troubleshoot and optimize enterprise backup and recovery operations across hybrid-cloud and on-premises environments.
+
+The candidate will act as an escalation point for L1 operations, ensure SLA/RPO/RTO compliance, execute complex recovery workflows and maintain operational stability.
+
+### Key Responsibilities
+
+- \*\*Rubrik Platform Administration:\*\* Manage day-to-day administration of Rubrik Cloud Data Management (CDM) clusters and Rubrik Security Cloud (RSC), including configuring SLA Domains, retention policies, replication and archival targets.
+
+- \*\*Incident & Escalation Management:\*\* Handle complex backup and replication failures, Rubrik Backup Service (RBS) agent connectivity issues, and snapshot/VSS errors across Windows, Linux, UNIX and virtualized workloads.
+
+- \*\*Recovery & Disaster Recovery:\*\* Execute and validate file-level, VM-level (Live Mount / Instant Recovery) and application-level restores. Support scheduled DR drills and audit readiness.
+
+- \*\*Hybrid & Cloud Workload Protection:\*\* Manage backup policies and protection workflows for VMware vSphere, NAS shares (SMB/NFS), physical servers and cloud-native workloads (Azure/AWS).
+
+- \*\*Change Management & Maintenance:\*\* Execute Rubrik CDM software upgrades, node additions/replacements and RBS agent version compliance audits following ITIL change management processes.
+
+- \*\*Reporting & Automation:\*\* Track backup success rates, storage capacity trends and SLA compliance metrics. Maintain SOPs and use scripting tools such as Python, PowerShell or Bash to automate routine checks and reporting.
+
+### Mandatory Skills
+
+- 3+ years of experience in enterprise backup and recovery operations.
+
+- Minimum 2 years of hands-on experience administering Rubrik CDM and RSC.
+
+- Strong knowledge of Rubrik SLA Domains, Live Mounts, archival and replication topologies.
+
+- Experience troubleshooting Rubrik Backup Service (RBS) and managing capacity.
+
+- Working knowledge of VMware vSphere.
+
+- Experience with Windows Server, including VSS and NTFS permissions.
+
+- Working knowledge of Linux/UNIX administration.
+
+- Knowledge of NAS protocols such as SMB/NFS.
+
+- Understanding of TCP/IP ports, firewalls, DNS and storage concepts (SAN/NAS/Object Storage).
+
+- Knowledge of cloud storage tiers such as Azure Blob and AWS S3.
+
+- Hands-on experience with ITSM tools such as ServiceNow for Incident, Change and Problem Management.
+
+- Experience working in a 24x7 enterprise environment.
+
+### Good to Have
+
+- Rubrik Certified System Administrator (RCSA) certification.
+
+- Rubrik Technical Professional (RTP) certification.
+
+- ITIL Foundation certification.
+
+- Experience with legacy backup platforms such as Dell Avamar, NetWorker, Commvault or Veritas NetBackup, particularly during migrations.
+
+### Important Requirements
+
+- Candidates must have hands-on Rubrik administration experience.
+
+- Minimum 2 years of relevant Rubrik CDM and RSC experience is required.
+
+- Face-to-face interview in Bangalore is mandatory.
+
+- Only one candidate profile should be processed at a time.
+
+Pay: Up to ₹800,000.00 per year
+
+Work Location: In person",,https://in.indeed.com/cmp/Clock-Edge-Technologies-Pvt-Lt,,,,,,,,,,,,,indeed,Linux Administrator,"Bengaluru, Karnataka, India",https://in.indeed.com/viewjob?jk=6e4092763c23d7d6,48,,"Linux, Unix, NFS, Bash, Shell","VMware, VMware vSphere, vSphere, AWS, TCP/IP, TCP IP, DNS, Firewall, Firewalls, NFS, DNS, Tar, Commvault, Backup, Recovery, Disaster Recovery, Permissions, ServiceNow, ITIL, SLA, Change Management",,"bash, shell, automation","nfs, storage","aws, vmware, vsphere",1,True,False
 nk-091226009240,naukri,https://www.naukri.com/job-listings-linux-system-administrator-e-solutions-pune-8-to-13-years-091226009240,,Linux System Administrator,E Solutions,"Pune, India",2026-12-09,,,,,,,False,,,,,,,https://www.naukri.com/e-solutions-jobs-careers-614017,https://img.naukimg.com/logo_images/groups/v1/277916.gif,,,,,,"Linux System, Python, Bash Scripting, Administration, Scripting, System administration, Shell scripting, Progress 4GL",8-13 Yrs,,,7.0,Work from office,naukri,Linux System Administrator,"Pune, Maharashtra, India",https://www.naukri.com/job-listings-linux-system-administrator-e-solutions-pune-8-to-13-years-091226009240,48,Linux System Administrator,Linux,,,,,,0,True,False
+nk-091226048915,naukri,https://www.naukri.com/job-listings-linux-system-administrator-wipro-pune-4-to-7-years-091226048915,,Linux System Administrator,Wipro,"Pune, India",2026-12-09,,direct_data,yearly,500000.0,1000000.0,INR,False,,,,,,,https://www.naukri.com/wipro-jobs-careers-1384,https://img.naukimg.com/logo_images/groups/v1/41608.gif,,,,,,"RCA, KVM, Linux System, Linux, System, Rhev, Linux system administration, System administration",4-7 Yrs,3.6,74233.0,,Work from office,naukri,Linux System Administrator,"Pune, Maharashtra, India",https://www.naukri.com/job-listings-linux-system-administrator-wipro-pune-4-to-7-years-091226048915,48,Linux System Administrator,Linux,,,,,,0,True,False
+gd-1010351773586,glassdoor,https://www.glassdoor.co.in/job-listing/j?jl=1010351773586,,Linux Administrator,Ericsson,"Bengaluru, India",2026-12-11,,estimated,yearly,394000.0,559994.0,INR,False,,,organic,,,Telecommunications Services,https://www.glassdoor.co.in/Overview/W-EI_IE3472.htm,https://media.glassdoor.com/sql/3472/ericsson-worldwide-squareLogo-1633528460972.png,https://www.ericsson.com,"Stockholm, Sweden",10000+ Employees,$10+ billion (USD),"Ericsson is one of the leading providers of Information and Communication Technology (ICT) to service providers, with about 40% of the world’s mobile traffic carried through our networks. We enable the full value of connectivity by creating game-changing technology and services that are easy to use, adopt and scale, making our customers successful in a fully connected world. For more than 140 years, our ideas, technology and people have changed the world: real turning points that have transformed lives, industries and society as a whole.",,,4.0,,,,glassdoor,Linux Administrator,"Bengaluru, Karnataka, India",https://www.glassdoor.co.in/job-listing/j?jl=1010351773586,48,Linux Administrator,Linux,,,,,,0,True,False
+nk-091226008353,naukri,https://www.naukri.com/job-listings-linux-administrator-e-solutions-pune-7-to-10-years-091226008353,,Linux Administrator,E Solutions,"Pune, India",2026-12-11,,,,,,,False,,,,,,,https://www.naukri.com/e-solutions-jobs-careers-614017,https://img.naukimg.com/logo_images/groups/v1/277916.gif,,,,,,"Bash, Mft, Python, Linux, Scripting, Shell scripting, Linux administration, Administration",7-10 Yrs,,,5.0,Hybrid,naukri,Linux Administrator,"Pune, Maharashtra, India",https://www.naukri.com/job-listings-linux-administrator-e-solutions-pune-7-to-10-years-091226008353,48,Linux Administrator,Linux,,,,,,0,True,False
+nk-111226026051,naukri,https://www.naukri.com/job-listings-linux-administrator-l2-data-center-jobaaj-com-hyderabad-5-to-7-years-111226026051,,Linux Administrator (L2 Data Center),Jobaaj Com,"Hyderabad, India",2026-12-11,,direct_data,yearly,1800000.0,1900000.0,INR,False,,,,,,,https://www.naukri.com/jobaaj-com-jobs-careers-5230756,https://img.naukimg.com/logo_images/groups/v1/9476439.gif,,,,,,"L2, Python, Automation, Production, Ubuntu, Incident, Scripting, Ansible",5-7 Yrs,,,,Work from office,naukri,Linux Administrator,"Hyderabad, Telangana, India",https://www.naukri.com/job-listings-linux-administrator-l2-data-center-jobaaj-com-hyderabad-5-to-7-years-111226026051,48,Linux Administrator,Linux,,,,,,0,True,False
+li-4499172692,linkedin,https://www.linkedin.com/jobs/view/4499172692,,Infrastructure Engineer,Barclays,"Pune Division, Maharashtra, India",2026-12-11,,,,,,,False,,,,,,,https://uk.linkedin.com/company/barclays-bank,,,,,,,,,,,,,linkedin,Linux Administrator,"Pune, Maharashtra, India",https://www.linkedin.com/jobs/view/4499172692,45,Infrastructure Engineer,,,,,,,0,True,False
+nk-101226039516,naukri,https://www.naukri.com/job-listings-senior-infrastructure-engineer-intraedge-technology-pune-8-to-13-years-101226039516,,Senior Infrastructure Engineer,IntraEdge Technology,"Pune, India",2026-12-10,,,,,,,False,,,,,,,https://www.naukri.com/intraedge-technology-jobs-careers-160660,https://img.naukimg.com/logo_images/groups/v1/4706559.gif,,,,,,"Continuous Integration, GCP, Terraform, Microsoft, Microsoft Azure, Senior, Cloud, Kubernetes",8-13 Yrs,4.1,46.0,,Hybrid,naukri,Linux System Administrator,"Pune, Maharashtra, India",https://www.naukri.com/job-listings-senior-infrastructure-engineer-intraedge-technology-pune-8-to-13-years-101226039516,45,Infrastructure Engineer,,,,,,,0,True,False
+nk-101226929658,naukri,https://www.naukri.com/job-listings-devops-infrastructure-engineer-f-f-consulting-services-chennai-4-to-5-years-101226929658,,DevOps Infrastructure Engineer,F&F Consulting Services,"Chennai, India",2026-12-10,,direct_data,yearly,1400000.0,1500000.0,INR,False,,,,,,,https://www.naukri.com/f-consulting-services-jobs-careers-3723696,https://img.naukimg.com/logo_images/groups/v1/2985380.gif,,,,,,"Delivery, Linux, Production support, JIRA, Continuous Integration, Continuous Integration, Docker, Devops Tools",4-5 Yrs,,,,Work from office,naukri,Linux System Administrator,"Chennai, Tamil Nadu, India",https://www.naukri.com/job-listings-devops-infrastructure-engineer-f-f-consulting-services-chennai-4-to-5-years-101226929658,45,Infrastructure Engineer,,,,,,,0,True,False
+nk-101226929639,naukri,https://www.naukri.com/job-listings-devops-infrastructure-engineer-f-f-consulting-services-bengaluru-4-to-5-years-101226929639,,DevOps Infrastructure Engineer,F&F Consulting Services,"Bengaluru, India",2026-12-10,,direct_data,yearly,1400000.0,1500000.0,INR,False,,,,,,,https://www.naukri.com/f-consulting-services-jobs-careers-3723696,https://img.naukimg.com/logo_images/groups/v1/2985380.gif,,,,,,"Continuous Delivery, Tools, Docker, Devops, Production support, AWS, JIRA, Continuous Integration",4-5 Yrs,,,,Work from office,naukri,Linux System Administrator,"Bengaluru, Karnataka, India",https://www.naukri.com/job-listings-devops-infrastructure-engineer-f-f-consulting-services-bengaluru-4-to-5-years-101226929639,45,Infrastructure Engineer,,,,,,,0,True,False
 nk-091226004101,naukri,https://www.naukri.com/job-listings-cloud-operations-engineer-indmax-it-services-hyderabad-1-to-2-years-091226004101,,Walk-in || Cloud Operations Engineer,Indmax It Services,"Hyderabad, India",2026-12-10,,,,,,,False,,,,,,,https://www.naukri.com/indmax-it-services-jobs-careers-358897,https://img.naukimg.com/logo_images/groups/v1/4602775.gif,,,,,,"Kubernetes, Cloud, AWS, Administration, System, Linux system administration, Linux, System administration",1-2 Yrs,3.7,65.0,,Work from office,naukri,Linux System Administrator,"Hyderabad, Telangana, India",https://www.naukri.com/job-listings-cloud-operations-engineer-indmax-it-services-hyderabad-1-to-2-years-091226004101,45,"Cloud Operations Engineer, Cloud Operations",,,,,,,0,True,False
-nk-101226015106,naukri,https://www.naukri.com/job-listings-infrastructure-support-engineer-windows-dell-technologies-chennai-delhi-ncr-4-to-7-years-101226015106,,Infrastructure Support Engineer (Windows),Dell Technologies,"Chennai, Delhi / NCR, India",2026-12-10,,,,,,,False,,,,,,,https://www.naukri.com/dell-technologies-jobs-careers-11887,https://img.naukimg.com/logo_images/groups/v1/27742.gif,,,,,,"Unix, Windows administration, MWS, KM, Redhat Linux, Windows Server Administration, Microsoft Windows, Certified",4-7 Yrs,3.6,5238.0,,Work from office,naukri,Linux Administrator,"Chennai, Tamil Nadu, India",https://www.naukri.com/job-listings-infrastructure-support-engineer-windows-dell-technologies-chennai-delhi-ncr-4-to-7-years-101226015106,45,Infrastructure Support Engineer,,,,,,,0,True,False
-nk-101226039516,naukri,https://www.naukri.com/job-listings-senior-infrastructure-engineer-intraedge-technology-pune-8-to-13-years-101226039516,,Senior Infrastructure Engineer,IntraEdge Technology,"Pune, India",2026-12-10,,,,,,,False,,,,,,,https://www.naukri.com/intraedge-technology-jobs-careers-160660,https://img.naukimg.com/logo_images/groups/v1/4706559.gif,,,,,,"Continuous Integration, GCP, Terraform, Microsoft, Microsoft Azure, Senior, Cloud, Kubernetes",8-13 Yrs,4.1,46.0,,Hybrid,naukri,Linux Administrator,"Pune, Maharashtra, India",https://www.naukri.com/job-listings-senior-infrastructure-engineer-intraedge-technology-pune-8-to-13-years-101226039516,45,Infrastructure Engineer,,,,,,,0,True,False
+nk-101226929653,naukri,https://www.naukri.com/job-listings-devops-infrastructure-engineer-f-f-consulting-services-hyderabad-4-to-5-years-101226929653,,DevOps Infrastructure Engineer,F&F Consulting Services,"Hyderabad, India",2026-12-10,,direct_data,yearly,1400000.0,1500000.0,INR,False,,,,,,,https://www.naukri.com/f-consulting-services-jobs-careers-3723696,https://img.naukimg.com/logo_images/groups/v1/2985380.gif,,,,,,"Delivery, Linux, Production support, JIRA, Continuous Integration, Continuous Integration, Docker, Devops Tools",4-5 Yrs,,,,Work from office,naukri,Linux System Administrator,"Hyderabad, Telangana, India",https://www.naukri.com/job-listings-devops-infrastructure-engineer-f-f-consulting-services-hyderabad-4-to-5-years-101226929653,45,Infrastructure Engineer,,,,,,,0,True,False
+nk-101226929655,naukri,https://www.naukri.com/job-listings-devops-infrastructure-engineer-f-f-consulting-services-pune-4-to-5-years-101226929655,,DevOps Infrastructure Engineer,F&F Consulting Services,"Pune, India",2026-12-10,,direct_data,yearly,1400000.0,1500000.0,INR,False,,,,,,,https://www.naukri.com/f-consulting-services-jobs-careers-3723696,https://img.naukimg.com/logo_images/groups/v1/2985380.gif,,,,,,"Delivery, Linux, Production support, JIRA, Continuous Integration, Continuous Integration, Docker, Devops Tools",4-5 Yrs,,,,Work from office,naukri,Linux System Administrator,"Pune, Maharashtra, India",https://www.naukri.com/job-listings-devops-infrastructure-engineer-f-f-consulting-services-pune-4-to-5-years-101226929655,45,Infrastructure Engineer,,,,,,,0,True,False
+gd-1010349837235,glassdoor,https://www.glassdoor.co.in/job-listing/j?jl=1010349837235,,Cloud Operations Engineer,Neo4j,"Bengaluru, India",2026-12-10,,,,,,,False,,,organic,,,Enterprise Software & Network Solutions,https://www.glassdoor.co.in/Overview/W-EI_IE665767.htm,https://media.glassdoor.com/sql/665767/neo4j-squareLogo-1697487652716.png,https://www.neo4j.com,"San Mateo, United States",501 to 1000 Employees,Unknown / Non-Applicable,"Neo4j enables organizations to unlock the business value of connections, influences and relationships in data: through new applications that can adapt to changing business needs, and by enabling existing applications to scale with the business. Headquartered in San Mateo, USA, Neo4j has offices in Sweden, UK, Germany, and France. In 2023, we were recognised as a Global Top 100 Most Loved Workplace by Newsweek.",,,3.7,,,,glassdoor,Linux Administrator,"Bengaluru, Karnataka, India",https://www.glassdoor.co.in/job-listing/j?jl=1010349837235,45,"Cloud Operations Engineer, Cloud Operations",,,,,,,0,True,False
+gd-1010349079894,glassdoor,https://www.glassdoor.co.in/job-listing/j?jl=1010349079894,,AI Infrastructure Operations Engineer,AICERA Systems Pvt Ltd,"Bengaluru, India",2026-12-09,fulltime,direct_data,yearly,3000000.0,3500000.0,INR,False,,,organic,,,,,,,,,,,,,,,,,glassdoor,Linux Administrator,"Bengaluru, Karnataka, India",https://www.glassdoor.co.in/job-listing/j?jl=1010349079894,45,Infrastructure Operations Engineer,,Infrastructure Operations,,,,,0,True,False
