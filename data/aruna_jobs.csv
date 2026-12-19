@@ -122,7 +122,7 @@ Desirable Skills
 
 192401
 
-Job Code",,https://in.indeed.com/cmp/Persistent-Systems,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/2c0b523fb0ae6f66f0f011fba4994cb5,http://www.persistent.com,Pune,"10,000+",$500M to $1B (USD),Let's unleash your full potential,,,3.9,630.0,,,indeed,Linux Administrator,"Pune, Maharashtra, India",https://in.indeed.com/viewjob?jk=49637c4f33bd8a7d,64,,"Linux, Linux Administration, RHEL, Unix, CentOS, Storage Management, Bash, Shell, Root Cause Analysis","CentOS, VMware, VMware vSphere, vSphere, AWS, TCP/IP, TCP IP, DNS, DHCP, Firewall, Networking, DHCP, DNS, Nagios, Tar, Commvault, Backup, Recovery, Disaster Recovery, Permissions, SLA, Vulnerability Management, High Availability",patching,"bash, shell, automation",storage,"aws, vmware, vsphere",-1,True,False
+Job Code",,https://in.indeed.com/cmp/Persistent-Systems,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/8a8f0bcc275ded4c9278d95835348814,http://www.persistent.com,Pune,"10,000+",$500M to $1B (USD),Let's unleash your full potential,,,3.9,630.0,,,indeed,Linux Administrator,"Pune, Maharashtra, India",https://in.indeed.com/viewjob?jk=49637c4f33bd8a7d,64,,"Linux, Linux Administration, RHEL, Unix, CentOS, Storage Management, Bash, Shell, Root Cause Analysis","CentOS, VMware, VMware vSphere, vSphere, AWS, TCP/IP, TCP IP, DNS, DHCP, Firewall, Networking, DHCP, DNS, Nagios, Tar, Commvault, Backup, Recovery, Disaster Recovery, Permissions, SLA, Vulnerability Management, High Availability",patching,"bash, shell, automation",storage,"aws, vmware, vsphere",-1,True,False
 in-a6f804c084ffef50,indeed,https://in.indeed.com/viewjob?jk=a6f804c084ffef50,https://jobs.radcube.com/jobs/Careers/208841000009546420/System-Administrator?source=CareerSite,System Administrator,RadCube,"TS, India",2026-12-17,fulltime,,,,,,False,,,,,"**Job Information**
 -------------------
 
@@ -270,6 +270,77 @@ Experience:
 * ServiceNow: 1 year (Preferred)
 
 Work Location: In person",,https://in.indeed.com/cmp/Raah-Techservices,,,,,,,,,,,,,indeed,Linux Administrator,"Bengaluru, Karnataka, India",https://in.indeed.com/viewjob?jk=aed5e586cd14e55c,55,Linux System Administrator,"Linux, Linux Administration, Linux System Administration, Unix","System Monitoring, ServiceNow, Change Management, Infrastructure Operations",,automation,,,1,False,False
+in-2de74661d3a4f40f,indeed,https://in.indeed.com/viewjob?jk=2de74661d3a4f40f,https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-INDEED1-257875&sourceId=4010,Linux Engineer and AWS Infra Admin,Infosys,"KA, India",2026-12-18,,,,,,,False,,,,,"**Job Description:**
+--------------------
+
+  
+
+* We are looking for a senior Linux engineer with solid AWS infrastructure administration experience to design build and operate secure scalable and resilient cloud platforms based on Amazon Linux and Red Hat Enterprise Linux
+
+  
+
+**Key Responsibilities:**
+-------------------------
+
+  
+
+* Design provision and maintain infrastructure on Amazon Linux and Red Hat Enterprise Linux
+* Administer and optimize AWS infrastructure components and services
+* Diagnose troubleshoot and resolve complex Linux system issues
+* Implement and maintain Infrastructure as Code solutions using Terraform
+* Participate in an on call rota and lead technical response during major incidents
+* Collaborate with cross functional teams to drive infrastructure improvements and automation initiatives
+
+  
+
+**Technical Requirements:**
+---------------------------
+
+  
+
+* Technology Infrastructure Server Administration Cloud Infrastructure Amazon Webservices Administration
+* Technology Infrastructure Server Administration Linux Admin
+
+  
+
+**Additional Responsibilities:**
+--------------------------------
+
+  
+
+* Communication Leadership
+* Strong written and verbal communication skills
+* Willingness and ability to participate in an on call rota
+* Experience leading technical incident response and driving resolution
+* Ability to work effectively with distributed cross functional teams
+* Desirable Skills
+* Experience using Ansible for configuration management
+* Strong Bash scripting skills
+* Experience designing or contributing to automation frameworks
+* Exposure to container platforms and orchestration e
+* g
+* Docker Kubernetes
+* Experience implementing and maintaining CI CD pipelines
+* Certifications optional
+* Red Hat Certified System Administrator RHCSA
+* AWS Associate level certification Solutions Architect Developer or SysOps Administrator
+* Qualifications
+* Minimum 7 years of professional Linux system administration experience
+* Minimum 5 years of hands on AWS infrastructure experience
+* Proven experience working in fast paced incident driven production environments
+* Strong analytical and problem solving skills
+* Preferred Background
+* Experience in financial services SaaS or large scale enterprise environments
+* Demonstrated track record of infrastructure optimization and cost efficiency
+* Experience mentoring colleagues and promoting knowledge sharing
+* Strong interest in automation reliability engineering and continuous improvement of infrastructure platforms
+
+  
+
+**Preferred Skills:**
+---------------------
+
+Technology->Cloud->Cloud Platforms->Redhat Cloudforms,Technology->DevOps->AWS - Infrastructure Core Services,Technology->Server and OS Administration->Linux",,https://in.indeed.com/cmp/Infosys,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/3da3b97b6f16b9eaf7b736ff548625f2,https://www.infosys.com,Bengaluru,"10,000+",more than $10B (USD),Infosys is a global leader in next-generation digital services and consulting. We enable clients in 59 countries to navigate their digital transformation.,,,3.8,16861.0,,,indeed,Linux Administrator,"Bengaluru, Karnataka, India",https://in.indeed.com/viewjob?jk=2de74661d3a4f40f,51,,"Linux, Linux System Administration, Red Hat Enterprise Linux, Red Hat, Bash, Ansible","AWS, OCI",,"ansible, bash, automation",,"aws, oci",0,False,False
 in-39414551a209c302,indeed,https://in.indeed.com/viewjob?jk=39414551a209c302,https://jobs.paccar.com/job/Pune-Database-Administrator-%28Oracle%29/1467241333/,Database Administrator (Oracle),PACCAR,"MH, India",2026-12-17,,,,,,,False,,,,,"**Date:** Dec 17, 2026
 
   
@@ -373,20 +444,20 @@ in-39414551a209c302,indeed,https://in.indeed.com/viewjob?jk=39414551a209c302,htt
   
 
 **Job Segment:** DBA, System Administrator, Database, Computer Science, Oracle, Technology",,https://in.indeed.com/cmp/Paccar-9ca188e4,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/014520698725b03ad13fe8a0d2ed7e7e,http://www.paccar.com,"Bellevue, WA","10,000+",more than $10B (USD),"PACCAR is a dynamic leader in truck manufacturing. Our brands are not only global; they’re iconic and include Kenworth, Peterbilt and DAF.",,,3.5,374.0,,,indeed,Linux Administrator,"Pune, Maharashtra, India",https://in.indeed.com/viewjob?jk=39414551a209c302,51,,"Linux, Linux Administration, Unix, Shell Scripting, Shell, Ansible","AWS, OCI, Oracle Cloud, Backup, Recovery, Disaster Recovery, ITIL, Change Management",patching,"ansible, shell scripting, shell, automation",,"aws, oci, oracle cloud",1,True,False
-in-2f148fe0b6b78cee,indeed,https://in.indeed.com/viewjob?jk=2f148fe0b6b78cee,https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=206604&lang=en_US&jobPipeline=Indeed,Track Lead (Support & Operations),HCLTech,"TS, India",2026-12-15,,,,,,,False,,,,,"**Job Summary**
+in-cf6ed3779e45fb38,indeed,https://in.indeed.com/viewjob?jk=cf6ed3779e45fb38,https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=206969&lang=en_US&jobPipeline=Indeed,Track Lead (Support & Operations),HCLTech,"TS, India",2026-12-16,,,,,,,False,,,,,"**Job Summary**
 ---------------
 
-The Level 2 Compute Engineer provides advanced operational support for the server, virtualisation and cloud estate covering Windows, Linux, AIX and VMware / Nutanix platforms. The role resolves escalated incidents, executes patching and change activities, supports cloud operations and works with the Integrated Command Center to keep services within SLA. 2. Tower Scope Server operations: Windows, Linux, AIX and VMware / Nutanix Database support Cloud operations 24x7 Integrated Command Center (NOC, monitoring and batch operations) Estate in scope: Windows servers: 4,176 Linux servers: 3,164 AIX / PowerVM: 538 VMware / Nutanix: 647 Data centres: 1 EDC and 1 DR site (Switch – Atlanta) Hardware technology: HP, Dell and Cisco
+Compute Engineer provides advanced operational support for the server, virtualisation and cloud estate covering Windows, Linux, AIX and VMware / Nutanix platforms. The role resolves escalated incidents, executes patching and change activities, supports cloud operations and works with the Integrated Command Center to keep services within SLA. Server operations: Windows, Linux, AIX and VMware / Nutanix Database support Cloud operations 24x7 Integrated Command Center (NOC, monitoring and batch operations) Estate in scope: Windows servers: 4,176 Linux servers: 3,164 AIX / PowerVM: 538 VMware / Nutanix: 647 Data centres: 1 EDC and 1 DR site (Switch – Atlanta) Hardware technology: HP, Dell and Cisco Tower toolset: AI Force | AI IT Force | Nutanix | Red Hat OpenShift | VMware ESX | Terraform | Flexera | Ansible | Jenkins
 
 **Key Responsibilities**
 ------------------------
 
-Server operations: Administer and troubleshoot Windows, Linux and AIX servers, and resolve escalated incidents and requests within SLA. Virtualisation: Provision, modify and troubleshoot virtual machines on VMware and Nutanix and perform routine host and cluster health checks. Patching and compliance: Execute OS patching and vulnerability remediation in approved windows, and verify backups and compliance baselines. Hardware support: Coordinate break-fix with OEM vendors for HP, Dell and Cisco hardware, and track resolution to closure. Cloud operations: Perform day-to-day cloud operations such as resource provisioning, monitoring, tagging and utilisation checks under standard procedures. Automation execution: Run approved Ansible playbooks, Terraform pipelines and Jenkins jobs, and report and troubleshoot failures. Database and command center support: Provide first-level database support (service checks, connectivity, job status), respond to monitoring alerts with the Integrated Command Center and engage the Platform – Database tower for DBA tasks. DR and inventory: Participate in DR drills between the EDC and DR site, and keep server inventory and licence data in Flexera
+Server operations: Administer and troubleshoot Windows, Linux and AIX servers, and resolve escalated incidents and requests within SLA. Virtualisation: Provision, modify and troubleshoot virtual machines on VMware and Nutanix and perform routine host and cluster health checks. Patching and compliance: Execute OS patching and vulnerability remediation in approved windows, and verify backups and compliance baselines. Hardware support: Coordinate break-fix with OEM vendors for HP, Dell and Cisco hardware, and track resolution to closure. Cloud operations: Perform day-to-day cloud operations such as resource provisioning, monitoring, tagging and utilisation checks under standard procedures. Automation execution: Run approved Ansible playbooks, Terraform pipelines and Jenkins jobs, and report and troubleshoot failures. Database and command center support: Provide first-level database support (service checks, connectivity, job status), respond to monitoring alerts with the Integrated Command Center and engage the Platform – Database tower for DBA tasks. DR and inventory: Participate in DR drills between the EDC and DR site, and keep server inventory and licence data in Flexera accurate.
 
 **Skill Requirements**
 ----------------------
 
-Windows Server Administration, patching, performance troubleshooting, Active Directory integration. Linux and AIX RHEL administration (shell, LVM, services, networking); AIX and PowerVM fundamentals. Virtualisation VMware ESXi / vCenter and Nutanix Prism operations. Automation Working knowledge of Ansible, Terraform and Jenkins pipelines. Cloud Fundamentals of a major public cloud (Azure or AWS) and cloud operations. Monitoring and ITSM Alert handling, ServiceNow incident, request and change handling. The Level 2 Compute Engineer provides advanced operational support for the server, virtualisation and cloud estate covering Windows, Linux, AIX and VMware / Nutanix platforms. The role resolves escalated incidents, executes patching and change activities, supports cloud operations and works with the Integrated Command Center to keep services within SLA. 2. Tower Scope Server operations: Windows, Linux, AIX and VMware / Nutanix Database support Cloud operations 24x7 Integrated Command Center (NOC, monitoring and batch operations) Estate in scope: Windows servers: 4,176 Linux servers: 3,164 AIX / PowerVM: 538 VMware / Nutanix: 647 Data centres: 1 EDC and 1 DR site (Switch – Atlanta) Hardware technology: HP, Dell and Cisco
+Skill area Expected capability Windows Server Administration, patching, performance troubleshooting, Active Directory integration. Linux and AIX RHEL administration (shell, LVM, services, networking); AIX and PowerVM fundamentals. Virtualisation VMware ESXi / vCenter and Nutanix Prism operations. Automation Working knowledge of Ansible, Terraform and Jenkins pipelines. Cloud Fundamentals of a major public cloud (Azure or AWS) and cloud operations. Monitoring and ITSM Alert handling, ServiceNow incident, request and change handling. Red Hat Certified System Administrator (RHCSA) VMware Certified Professional – Data Center Virtualization (VCP-DCV) or Nutanix Certified Professional – Multicloud Infrastructure (NCP-MCI) Microsoft Certified: Windows Server Hybrid Administrator Associate ITIL 4 Foundation
 
 **Must Have Skill**
 -------------------
@@ -396,14 +467,49 @@ Red Hat Enterprise Linux,Red Hat Satellite
 **Good to Have Skill**
 ----------------------
 
-Red Hat Cluster
-
 **Other Requirements**
 ----------------------
 
-Red Hat Certified System Administrator (RHCSA) VMware Certified Professional – Data Center Virtualization (VCP-DCV) or Nutanix Certified Professional – Multicloud Infrastructure (NCP-MCI) Microsoft Certified: Windows Server Hybrid Administrator Associate ITIL 4 Foundation 6. Qualifications and Experience Bachelor’s degree or diploma in Engineering, Computer Science, Information Technology or a related discipline (equivalent experience considered). 4–7 years of relevant experience in Compute (Server, Cloud and Tools) operations in an enterprise or managed-services environment. Hands-on experience with Windows, Linux, AIX, VMware, Nutanix, OpenShift, Terraform, Ansible and Jenkins. Working knowledge of ITIL-aligned incident, problem and change management. Strong written and spoken English for customer and cross-tower communication. Willingness to work 24x7 rotational shifts, as per service roster.",,https://in.indeed.com/cmp/Hcltech-2,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/40cde44a6facf2f0d15e3964cedc4417,https://www.hcltech.com,Noida,"10,000+",more than $10B (USD),,,,3.7,11380.0,,,indeed,Linux Administrator,"Hyderabad, Telangana, India",https://in.indeed.com/viewjob?jk=2f148fe0b6b78cee,50,,"Linux, RHEL, Red Hat Enterprise Linux, Red Hat, OS Patching, Red Hat Satellite, LVM, Shell, Ansible, Performance Troubleshooting","VMware, AWS, OCI, Networking, Backup, ServiceNow, ITIL, SLA, Change Management, RHEL Administration","patching, os patching, red hat satellite","ansible, shell, automation",lvm,"aws, oci, vmware",1,False,False
-li-4502364827,linkedin,https://www.linkedin.com/jobs/view/4502364827,,Linux System Administrator,Programmers.io,"Hyderabad, Telangana, India",2026-12-17,,,,,,,False,,,,,,,https://www.linkedin.com/company/programmers-io,,,,,,,,,,,,,linkedin,Linux System Administrator,"Hyderabad, Telangana, India",https://www.linkedin.com/jobs/view/4502364827,48,Linux System Administrator,Linux,,,,,,0,True,False
+Bachelor’s degree or diploma in Engineering, Computer Science, Information Technology or a related discipline (equivalent experience considered). 4–7 years of relevant experience in Compute (Server, Cloud and Tools) operations in an enterprise or managed-services environment. Hands-on experience with Windows, Linux, AIX, VMware, Nutanix, OpenShift, Terraform, Ansible and Jenkins. Working knowledge of ITIL-aligned incident, problem and change management. Strong written and spoken English for customer and cross-tower communication. Willingness to work 24x7 rotational shifts, as per service roster.",,https://in.indeed.com/cmp/Hcltech-2,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/40cde44a6facf2f0d15e3964cedc4417,https://www.hcltech.com,Noida,"10,000+",more than $10B (USD),,,,3.7,11380.0,,,indeed,Linux Administrator,"Hyderabad, Telangana, India",https://in.indeed.com/viewjob?jk=cf6ed3779e45fb38,50,,"Linux, RHEL, Red Hat Enterprise Linux, Red Hat, OS Patching, Red Hat Satellite, LVM, Shell, Ansible, Performance Troubleshooting","VMware, AWS, OCI, Networking, Backup, ServiceNow, ITIL, SLA, Change Management, RHEL Administration","patching, os patching, red hat satellite","ansible, shell, automation",lvm,"aws, oci, vmware",1,False,False
+li-4502364827,linkedin,https://www.linkedin.com/jobs/view/4502364827,,Linux System Administrator,Programmers.io,"Hyderabad, Telangana, India",2026-12-17,,,,,,,False,,,,,,,https://www.linkedin.com/company/programmers-io,,,,,,,,,,,,,linkedin,Linux Administrator,"Hyderabad, Telangana, India",https://www.linkedin.com/jobs/view/4502364827,48,Linux System Administrator,Linux,,,,,,0,True,False
+nk-181226025525,naukri,https://www.naukri.com/job-listings-linux-system-administrator-l3-consult-asia-hyderabad-bengaluru-6-to-8-years-181226025525,,Linux System Administrator (L3),Consult Asia,"Hyderabad, Bengaluru, India",2026-12-18,,direct_data,yearly,1200000.0,1400000.0,INR,False,,,,,,,https://www.naukri.com/consult-asia-jobs-careers-124082074,https://img.naukimg.com/logo_images/groups/v1/11720725.gif,,,,,,"XEN, AWS, Linux administration, RHEL, NFS, IPTABLES, Administration, Netapp",6-8 Yrs,,,10.0,Work from office,naukri,Linux Administrator,"Hyderabad, Telangana, India",https://www.naukri.com/job-listings-linux-system-administrator-l3-consult-asia-hyderabad-bengaluru-6-to-8-years-181226025525,48,Linux System Administrator,Linux,,,,,,0,True,False
+nk-181226926636,naukri,https://www.naukri.com/job-listings-linux-administrator-wits-innovation-lab-hyderabad-chennai-5-to-8-years-181226926636,,Linux Administrator,Wits Innovation Lab,"Hyderabad, Chennai, India",2026-12-18,,,,,,,False,,,,,,,https://www.naukri.com/wits-innovation-lab-jobs-careers-5930634,https://img.naukimg.com/logo_images/groups/v1/6285953.gif,,,,,,"Data center, Security, Hyper, Operations, Languages, Operating, Linux administration, Administration",5-8 Yrs,3.2,55.0,,Work from office,naukri,Linux Administrator,"Hyderabad, Telangana, India",https://www.naukri.com/job-listings-linux-administrator-wits-innovation-lab-hyderabad-chennai-5-to-8-years-181226926636,48,Linux Administrator,Linux,,,,,,0,True,False
+li-4502382105,linkedin,https://www.linkedin.com/jobs/view/4502382105,,Linux System Administrator,Programmers.io,"Pune District, Maharashtra, India",2026-12-17,,,,,,,False,,,,,,,https://www.linkedin.com/company/programmers-io,,,,,,,,,,,,,linkedin,Linux System Administrator,"Pune, Maharashtra, India",https://www.linkedin.com/jobs/view/4502382105,48,Linux System Administrator,Linux,,,,,,0,True,False
 nk-171226010538,naukri,https://www.naukri.com/job-listings-systems-engineer-linux-system-programming-creeno-solutions-bengaluru-8-to-13-years-171226010538,,Systems Engineer Linux System Programming,Creeno Solutions,"Bengaluru, India",2026-12-17,,,,,,,False,,,,,,,https://www.naukri.com/creeno-solutions-jobs-careers-4306406,https://img.naukimg.com/logo_images/groups/v1/5821756.gif,,,,,,"Kernel, System, Analysis, System programming, Linux System Programming, Linux System, C++, Linux",8-13 Yrs,,,,Hybrid,naukri,Linux System Administrator,"Bengaluru, Karnataka, India",https://www.naukri.com/job-listings-systems-engineer-linux-system-programming-creeno-solutions-bengaluru-8-to-13-years-171226010538,48,Systems Engineer Linux,Linux,,,,,,0,True,False
+in-bc671db73f52f491,indeed,https://in.indeed.com/viewjob?jk=bc671db73f52f491,https://systems-plus.com/career-details?id=1793&location=Pune,Systems Engineer,Systems Plus,"MH, India",2026-12-16,fulltime,,,,,,False,,,,,"Location: Pune Employment Type: Full-time Designation: Systems Engineer
+
+### **Job Details**
+
+The Systems Engineer is responsible for delivering secure, reliable, and efficient patching services across a variety of client environments. This role plays a critical part in reducing cyber risk by ensuring timely deployment of security updates and patches for operating systems and third-party applications. The Systems Engineer works within a managed services framework, using industry-leading tools and automation to monitor, deploy, verify patches, and troubleshooting while maintaining compliance. The ideal candidate has a strong background in systems administration, a proactive approach to risk mitigation, and a service-oriented mindset focused on delivering consistent value to clients.
+
+**SUMMARY OF ESSENTIAL JOB FUNCTIONS:**
+
+* Deliver patch management services to clients as part of a broader managed service offering.
+* Maintain and enhance automation tools for assessing and deploying security patches to Windows, Linux, Mac, and third-party applications.
+* Monitor patch deployment dashboards, identify issues, and ensure successful remediation.
+* Develop and maintain patch schedules in line with customer service level agreements and maintenance windows.
+* Perform patch impact analysis, testing, and change control procedures in pre-production environments.
+* Generate and analyze compliance and vulnerability reports and provide actionable insights.
+* Collaborate with security, compliance, and service desk teams to ensure coordinated response to vulnerabilities.
+* Create and maintain up-to-date documentation, runbooks, and client communication templates.
+* Respond to patch-related incidents and requests in a timely manner.
+* Continuously improve patching processes through scripting and tool integration.
+
+**REQUIRED SKILLS AND EXPERIENCE:**
+
+* 4+ years of experience in IT infrastructure, systems administration, or managed services.
+* Strong understanding of patch management processes and tools (e.g., Microsoft MECM, WSUS, Intune, Datto (RMM), Patch my PC, Automox, Ansible, Jamf Pro).
+* Familiarity with enterprise OS environments: Windows Server/Desktop, Linux (RHEL, Ubuntu), and MacOS.
+* Experience with scripting languages such as PowerShell, Bash, or Python.
+* Strong troubleshooting skills and familiarity with vulnerability management and compliance frameworks.
+* Excellent communication and documentation skills.
+* Experience in a managed services provider (MSP) or service delivery role.
+* Knowledge of ITIL and service management practices.
+* Exposure to vulnerability scanning tools (e.g., Tenable, Qualys, Rapid7).
+* Experience with automation.
+* Relevant certifications (e.g., CompTIA Security+, Microsoft Certified: Modern Desktop Administrator, Red Hat Certified System Administrator, ITIL Foundation).",Industrial Manufacturing,https://in.indeed.com/cmp/Systems-Plus,,http://www.splus.ca,"Baden,ONTARIO
+Edmonton, ALBERTA
+Burnaby, BC",11 to 50,,,,,4.3,48.0,,,indeed,Linux Administrator,"Pune, Maharashtra, India",https://in.indeed.com/viewjob?jk=bc671db73f52f491,46,,"Linux, RHEL, Red Hat, Bash, Shell, Ansible","ITIL, Vulnerability Management",patching,"ansible, bash, shell, automation",,,1,True,False
 in-e943600d703a79d8,indeed,https://in.indeed.com/viewjob?jk=e943600d703a79d8,https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207822&lang=en_US&jobPipeline=Indeed,"Sr Administrator - Linux,System and Server Administration",HCLTech,"TN, India",2026-12-18,,,,,,,False,,,,,"**Job Summary**
 ---------------
 
@@ -441,47 +547,9 @@ System and Server Administration,Linux
 ----------------------
 
 1. Optional but valuable: Red Hat Certified System Administrator (RHCSA) or CompTIA Linux+ certification.",,https://in.indeed.com/cmp/Hcltech-2,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/40cde44a6facf2f0d15e3964cedc4417,https://www.hcltech.com,Noida,"10,000+",more than $10B (USD),,,,3.7,11380.0,,,indeed,Linux Administrator,"Chennai, Tamil Nadu, India",https://in.indeed.com/viewjob?jk=e943600d703a79d8,46,,"Linux, Linux Administration, Linux System Administration, Red Hat, Bash, Shell, Root Cause Analysis, Incident Management","Permissions, Log Analysis, SLA, Incident Management",,"bash, shell",,,0,False,False
-in-bc671db73f52f491,indeed,https://in.indeed.com/viewjob?jk=bc671db73f52f491,https://systems-plus.com/career-details?id=1793&location=Pune,Systems Engineer,Systems Plus,"MH, India",2026-12-16,fulltime,,,,,,False,,,,,"Location: Pune Employment Type: Full-time Designation: Systems Engineer
-
-### **Job Details**
-
-The Systems Engineer is responsible for delivering secure, reliable, and efficient patching services across a variety of client environments. This role plays a critical part in reducing cyber risk by ensuring timely deployment of security updates and patches for operating systems and third-party applications. The Systems Engineer works within a managed services framework, using industry-leading tools and automation to monitor, deploy, verify patches, and troubleshooting while maintaining compliance. The ideal candidate has a strong background in systems administration, a proactive approach to risk mitigation, and a service-oriented mindset focused on delivering consistent value to clients.
-
-**SUMMARY OF ESSENTIAL JOB FUNCTIONS:**
-
-* Deliver patch management services to clients as part of a broader managed service offering.
-* Maintain and enhance automation tools for assessing and deploying security patches to Windows, Linux, Mac, and third-party applications.
-* Monitor patch deployment dashboards, identify issues, and ensure successful remediation.
-* Develop and maintain patch schedules in line with customer service level agreements and maintenance windows.
-* Perform patch impact analysis, testing, and change control procedures in pre-production environments.
-* Generate and analyze compliance and vulnerability reports and provide actionable insights.
-* Collaborate with security, compliance, and service desk teams to ensure coordinated response to vulnerabilities.
-* Create and maintain up-to-date documentation, runbooks, and client communication templates.
-* Respond to patch-related incidents and requests in a timely manner.
-* Continuously improve patching processes through scripting and tool integration.
-
-**REQUIRED SKILLS AND EXPERIENCE:**
-
-* 4+ years of experience in IT infrastructure, systems administration, or managed services.
-* Strong understanding of patch management processes and tools (e.g., Microsoft MECM, WSUS, Intune, Datto (RMM), Patch my PC, Automox, Ansible, Jamf Pro).
-* Familiarity with enterprise OS environments: Windows Server/Desktop, Linux (RHEL, Ubuntu), and MacOS.
-* Experience with scripting languages such as PowerShell, Bash, or Python.
-* Strong troubleshooting skills and familiarity with vulnerability management and compliance frameworks.
-* Excellent communication and documentation skills.
-* Experience in a managed services provider (MSP) or service delivery role.
-* Knowledge of ITIL and service management practices.
-* Exposure to vulnerability scanning tools (e.g., Tenable, Qualys, Rapid7).
-* Experience with automation.
-* Relevant certifications (e.g., CompTIA Security+, Microsoft Certified: Modern Desktop Administrator, Red Hat Certified System Administrator, ITIL Foundation).",Industrial Manufacturing,https://in.indeed.com/cmp/Systems-Plus,,http://www.splus.ca,"Baden,ONTARIO
-Edmonton, ALBERTA
-Burnaby, BC",11 to 50,,,,,4.3,48.0,,,indeed,Linux Administrator,"Pune, Maharashtra, India",https://in.indeed.com/viewjob?jk=bc671db73f52f491,46,,"Linux, RHEL, Red Hat, Bash, Shell, Ansible","ITIL, Vulnerability Management",patching,"ansible, bash, shell, automation",,,1,True,False
-nk-161226013778,naukri,https://www.naukri.com/job-listings-it-infrastructure-engineer-database-peoplefy-infosolutions-pune-4-to-8-years-161226013778,,IT Infrastructure Engineer - Database,Peoplefy Infosolutions,"Pune, India",2026-12-16,,,,,,,False,,,,,,,https://www.naukri.com/peoplefy-infosolutions-jobs-careers-130052,https://img.naukimg.com/logo_images/groups/v1/4618743.gif,,,,,,"DBMS, IT infrastructure, Infrastructure, Oracle, Imperva, Database administration, Microsoft Azure, Unix",4-8 Yrs,,,,Hybrid,naukri,Linux System Administrator,"Pune, Maharashtra, India",https://www.naukri.com/job-listings-it-infrastructure-engineer-database-peoplefy-infosolutions-pune-4-to-8-years-161226013778,45,"Infrastructure Engineer, IT Infrastructure Engineer",,,,,,,0,True,False
-nk-161226918917,naukri,https://www.naukri.com/job-listings-ai-infrastructure-engineer-sre-aumni-techworks-llp-pune-5-to-10-years-161226918917,,AI Infrastructure Engineer (SRE),Aumni Techworks Llp,"Pune, India",2026-12-16,,,,,,,False,,,,,,,https://www.naukri.com/aumni-techworks-jobs-careers-124578116,https://img.naukimg.com/logo_images/groups/v1/11495024.gif,,,,,,"Clustering, Scripting, Site Reliability Engineering, Management, Puppet, Linux, Linux administration, Site",5-10 Yrs,3.8,45.0,,Work from office,naukri,Linux System Administrator,"Pune, Maharashtra, India",https://www.naukri.com/job-listings-ai-infrastructure-engineer-sre-aumni-techworks-llp-pune-5-to-10-years-161226918917,45,Infrastructure Engineer,,,,,,,0,True,False
-nk-151226503270,naukri,https://www.naukri.com/job-listings-it-infrastructure-support-engineer-pvinsight-inc-warangal-hyderabad-nizamabad-3-to-8-years-151226503270,https://pvinsight.keka.com/careers/jobdetails/7938,IT Infrastructure Support Engineer,Pvinsight Inc,"Hyderabad, Warangal, Nizamabad, India",2026-12-15,,,,,,,False,,,,,,,https://www.naukri.com/pvinsight-jobs-careers-124593674,https://img.naukimg.com/logo_images/groups/v1/11572660.gif,,,,,,"Disaster recovery, Application support, CCNA, Database administration, IT infrastructure support, Interpersonal skills, Interpersonal, Interpersonal Skill",3-8 Yrs,4.2,29.0,,Work from office,naukri,Linux System Administrator,"Hyderabad, Telangana, India",https://www.naukri.com/job-listings-it-infrastructure-support-engineer-pvinsight-inc-warangal-hyderabad-nizamabad-3-to-8-years-151226503270,45,Infrastructure Support Engineer,,,,,,,0,True,False
-nk-181226018044,naukri,https://www.naukri.com/job-listings-senior-infrastructure-engineer-nisum-hyderabad-10-to-20-years-181226018044,,Senior Infrastructure Engineer,Nisum,"Hyderabad(Madhapur), India",2026-12-18,,,,,,,False,,,,,,,https://www.naukri.com/nisum-jobs-careers-1686224,https://img.naukimg.com/logo_images/groups/v1/4657475.gif,,,,,,"Microsoft Azure, Senior, Infrastructure, Azure Active Directory, Management, SCCM, Id, Security",10-20 Yrs,2.8,245.0,,Work from office,naukri,Linux Administrator,"Hyderabad, Telangana, India",https://www.naukri.com/job-listings-senior-infrastructure-engineer-nisum-hyderabad-10-to-20-years-181226018044,45,Infrastructure Engineer,,,,,,,0,True,False
-li-4478055153,linkedin,https://www.linkedin.com/jobs/view/4478055153,,"Senior Cloud Operations Engineer, Staff",Synopsys Inc,"Hyderabad, Telangana, India",2026-12-15,,,,,,,False,,,,,,,https://www.linkedin.com/company/synopsys,,,,,,,,,,,,,linkedin,Linux System Administrator,"Hyderabad, Telangana, India",https://www.linkedin.com/jobs/view/4478055153,45,"Cloud Operations Engineer, Cloud Operations",,,,,,,0,True,False
-li-4502318551,linkedin,https://www.linkedin.com/jobs/view/4502318551,,L2 & L3 Server & Infrastructure Engineer,TECEZE,"Chennai, Tamil Nadu, India",2026-12-17,,,,,,,False,,,,,,,https://www.linkedin.com/company/teceze,,,,,,,,,,,,,linkedin,Linux System Administrator,"Chennai, Tamil Nadu, India",https://www.linkedin.com/jobs/view/4502318551,45,Infrastructure Engineer,,,,,,,0,True,False
-li-4501610083,linkedin,https://www.linkedin.com/jobs/view/4501610083,,Principal Core Infrastructure Engineer,Oracle,"Hyderabad, Telangana, India",2026-12-17,,,,,,,False,,,,,,,https://www.linkedin.com/company/oracle,,,,,,,,,,,,,linkedin,Linux System Administrator,"Hyderabad, Telangana, India",https://www.linkedin.com/jobs/view/4501610083,45,Infrastructure Engineer,,,,,,,0,True,False
+nk-181226018044,naukri,https://www.naukri.com/job-listings-senior-infrastructure-engineer-nisum-hyderabad-10-to-20-years-181226018044,,Senior Infrastructure Engineer,Nisum,"Hyderabad(Madhapur), India",2026-12-18,,,,,,,False,,,,,,,https://www.naukri.com/nisum-jobs-careers-1686224,https://img.naukimg.com/logo_images/groups/v1/4657475.gif,,,,,,"Microsoft Azure, Senior, Infrastructure, Azure Active Directory, Management, SCCM, Id, Security",10-20 Yrs,2.8,246.0,,Work from office,naukri,Linux Administrator,"Hyderabad, Telangana, India",https://www.naukri.com/job-listings-senior-infrastructure-engineer-nisum-hyderabad-10-to-20-years-181226018044,45,Infrastructure Engineer,,,,,,,0,True,False
+li-4501610083,linkedin,https://www.linkedin.com/jobs/view/4501610083,,Principal Core Infrastructure Engineer,Oracle,"Hyderabad, Telangana, India",2026-12-17,,,,,,,False,,,,,,,https://www.linkedin.com/company/oracle,,,,,,,,,,,,,linkedin,Linux Administrator,"Hyderabad, Telangana, India",https://www.linkedin.com/jobs/view/4501610083,45,Infrastructure Engineer,,,,,,,0,True,False
+li-4502318551,linkedin,https://www.linkedin.com/jobs/view/4502318551,,L2 & L3 Server & Infrastructure Engineer,TECEZE,"Chennai, Tamil Nadu, India",2026-12-17,,,,,,,False,,,,,,,https://www.linkedin.com/company/teceze,,,,,,,,,,,,,linkedin,Linux Administrator,"Chennai, Tamil Nadu, India",https://www.linkedin.com/jobs/view/4502318551,45,Infrastructure Engineer,,,,,,,0,True,False
 in-ce83212f3050e4f0,indeed,https://in.indeed.com/viewjob?jk=ce83212f3050e4f0,,System Administrator L1,Sarbajira Software,"TN, India",2026-12-17,fulltime,direct_data,yearly,190000.0,190000.0,INR,False,,,,,"System Administrator L1 - Job Description
 
 \*Responsibilities:\*
