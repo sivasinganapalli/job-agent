@@ -28,6 +28,89 @@ Red Hat Enterprise Linux,Red Hat Cluster,Red Hat Satellite
 ----------------------
 
 patching, troubleshooting, and lifecycle management for enterprise Linux distributions (RHEL, Rocky, Ubuntu, Debian).\\\\r\\\\nSecurity & Hardening: Implement SELinux/AppArmor enforcement, SSH key management, PAM policies, firewall rules (nftables, firewalld, iptables), and CIS security benchmarks.\\\\r\\\\nAutomation & IaC: Develop modular Ansible playbooks, Terraform scripts, and Python/Bash automation to streamline system deployments and configuration consistency.\\\\r\\\\nStorage & Virtualization: Configure LVM volume groups, software RAID, iSCSI, NFS mounts, KVM hypervisors, and Docker/Podman container runtime environments.\\\\r\\\\nMonitoring & Incident Resolution: Monitor CPU, memory, disk I/O, network bandwidth, and system logs (journald, rsyslog); lead Tier-3 troubleshooting and RCA for system outages.\\\\r\\\\nCapacity & Performance Engineering: Conduct kernel tuning, swap optimization, load balancing, and resource quota planning for enterprise workloads.\\\\r\\\\nConsolidated Required Skills & Qualifications\\\\r\\\\nLinux Distribution Mastery: Advanced knowledge of Red Hat Enterprise Linux (RHEL 7/8/9), Rocky Linux, Ubuntu Server, Debian, or SUSE.\\\\r\\\\nCore Utilities & Diagnostics: Deep familiarity with systemd, journald, cron, top/htop, iostat, vmstat, tcpdump, netstat/ss, strace, and lsof.\\\\r\\\\nScripting & Automation: Hands-on proficiency in Bash shell scripting, Python, Ansible, and Infrastructure as Code (Terraform).\\\\r\\\\nStorage & Networking: Expert understanding of LVM, XFS, NFS, DNS, DHCP, SSH, NTP, TCP/IP, VLANs, and bonding/teaming interfaces.\\\\r\\\\nSecurity & Access Controls: Experience enforcing SELinux policies, PAM authentication, sudo privileges, and TLS/SSL certificate installation.\\\\r\\\\nContainers & Cloud: Practical knowledge of Docker, Podman, Kubernetes, Cloud-init, AWS",,https://in.indeed.com/cmp/Hcltech-2,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/40cde44a6facf2f0d15e3964cedc4417,https://www.hcltech.com,Noida,"10,000+",more than $10B (USD),,,,3.7,11380.0,,,indeed,Linux Administrator,"Chennai, Tamil Nadu, India",https://in.indeed.com/viewjob?jk=e6ee171500664273,63,,"Linux, RHEL, Red Hat Enterprise Linux, Red Hat, Red Hat Satellite, LVM, NFS, Bash, Shell Scripting, Shell, Ansible, RCA","RHEL 7, AWS, TCP/IP, TCP IP, DNS, DHCP, SSH, Firewall, Firewalls, Networking, NFS, DHCP, DNS, Backup, Recovery, Disaster Recovery, File Permissions, Permissions, System Logs","patching, red hat satellite","ansible, bash, shell scripting, shell, automation","lvm, filesystem, nfs, storage",aws,0,False,False
+in-b7cc62119babfd7d,indeed,https://in.indeed.com/viewjob?jk=b7cc62119babfd7d,https://cnx.wd1.myworkdayjobs.com/external_global/job/India-Hyderabad-Telangana/Senior-Linux-Administrator_R1784134?source=Indeed,Senior Linux Administrator,Concentrix,"TS, India",2026-12-22,fulltime,,,,,,False,,,,,"**Required Skills:**  
+  
+
+* Hands-on experience delivering and supporting production embedded Linux systems.
+
+  
+
+* Strong Yocto/Open Embedded skills, including custom layers, recipes and BSP integration.
+
+  
+
+* Experience with ARM-based platforms, U-Boot, Linux kernel configuration, device trees and Linux service management using systemd.
+
+  
+
+* Ability to evaluate and work with SOMs and vendor BSPs from multiple manufacturers.
+
+  
+
+* Practical experience with secure boot, signed updates, key management and recovery mechanisms.
+
+  
+
+* Proficiency in C, shell scripting, Git and build automation.
+
+  
+
+* Experience integrating and debugging Ethernet, UART, I2C, SPI, GPIO and USB interfaces.
+
+  
+
+* Experience keeping embedded Linux products secure through dependency tracking, security patching and long-term maintenance
+
+  
+
+* Knowledge of industrial embedded-system best practices, including fault recovery, power-loss resilience, secure defaults, testing and controlled releases.
+
+  
+**Nice to Have:**  
+  
+
+* Experience with embedded update frameworks such as SWUpdate, RAUC or Mender.
+
+  
+
+* Experience deploying .NET applications on embedded Linux.",,https://in.indeed.com/cmp/Concentrix,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/dc0e868d737c929fab77e2fd6c770494,https://www.concentrix.com,"Newark, CA","10,000+",$1B to $5B (USD),"A technology and services leader, helping the world's best brands cut through AI hype and create intelligent operations that perform in the real world.
+",,,3.3,42312.0,,,indeed,Linux Administrator,"Hyderabad, Telangana, India",https://in.indeed.com/viewjob?jk=b7cc62119babfd7d,56,Linux Administrator,"Linux, Shell Scripting, Shell","Recovery, Security Patching",patching,"shell scripting, shell, automation",,,0,False,False
+in-7d4805be2a567426,indeed,https://in.indeed.com/viewjob?jk=7d4805be2a567426,https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=12465&source=Indeed,Linux Systems Administrator,5100 Kyndryl Solutions Private Limited,"KA, India",2026-12-22,fulltime,,,,,,False,,,,,"**Your Role**
+
+As a Linux Systems Administrator at Kyndryl, you’ll be responsible for supporting and maintaining Linux-based operating systems in enterprise production environments. In this role, you ensure system availability, stability, performance, and security while meeting defined service levels.
+
+**What you will do**
+
+You are a hands-on technical professional who manages server operations, resolves incidents, and troubleshoots complex system issues. Working closely with cross‑functional teams, you contribute to reliable service delivery, operational excellence, and continuous improvement across infrastructure environments.
+
+**Your Future at Kyndryl**
+
+Every position at Kyndryl offers a way forward to grow your career. We have opportunities that you won’t find anywhere else, including hands-on experience, learning opportunities, and the chance to certify in all four major platforms. Whether you want to broaden your knowledge base or narrow your scope and specialize in a specific sector, you can find your opportunity here.
+
+You’re good at what you do and possess the required experience to prove it. However, equally as important – you have a growth mindset; keen to drive your own personal and professional development. You are customer-focused – someone who prioritizes customer success in their work. And finally, you’re open and borderless – naturally inclusive in how you work with others.
+
+**Required Skills and Experience**
+
+  
+
+* 5+ years of experience administering Linux operating systems in enterprise or production environments.
+* Hands‑on experience with Red Hat, CentOS, Ubuntu, or SUSE Linux distributions.
+* Experience managing server lifecycle activities, including installation, configuration, hardening, and patching.
+* Proven experience resolving incidents and troubleshooting system and performance issues under SLAs.
+* Intermediate English proficiency for technical documentation and collaboration with global teams.
+
+**Preferred Skills and Experience**
+
+* Knowledge of user, permission, and security management (sudo, ACLs, SELinux).
+* Experience administering common Linux services such as systemd, cron, SSH, NFS, Samba, Apache, and similar.
+* Basic scripting experience for automation (Bash).
+* Experience with proactive monitoring, capacity management, and operational documentation.
+* RHCSA (Red Hat Certified System Administrator) or higher certification.
+* Linux Administrator with ECS Experience
+* Preferred SAP ECS experience.
+
+  
+Hard-Coded text",,,,,,,,,,,,,,,indeed,Linux Administrator,"Bengaluru, Karnataka, India",https://in.indeed.com/viewjob?jk=7d4805be2a567426,51,,"Linux, Red Hat, CentOS, NFS, Bash","CentOS, SSH, Samba, NFS, SLA",patching,"bash, automation",nfs,,1,False,False
 li-4504435506,linkedin,https://www.linkedin.com/jobs/view/4504435506,,Unix/Linux Systems Engineer,Sonata Software,"Bangalore Rural, Karnataka, India",2026-12-22,,,,,,,False,,,,,,,https://in.linkedin.com/company/sonata-software,,,,,,,,,,,,,linkedin,Linux Administrator,"Bengaluru, Karnataka, India",https://www.linkedin.com/jobs/view/4504435506,51,Linux Systems Engineer,"Linux, Unix",,,,,,0,True,False
 li-4492073071,linkedin,https://www.linkedin.com/jobs/view/4492073071,,Unix/Linux Systems Engineer,Sonata Software,"Bengaluru, Karnataka, India",2026-12-22,,,,,,,False,,,,,,,https://in.linkedin.com/company/sonata-software,,,,,,,,,,,,,linkedin,Linux Administrator,"Bengaluru, Karnataka, India",https://www.linkedin.com/jobs/view/4492073071,51,Linux Systems Engineer,"Linux, Unix",,,,,,0,True,False
 in-fb3d8ee0c2efe61f,indeed,https://in.indeed.com/viewjob?jk=fb3d8ee0c2efe61f,https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-RMZ-One-Paramount-Porur-Chennai/Tech-Lead--Cloud---Infra-Services-4C_JR10042115,"Tech Lead, Cloud & Infra Services 4C",Genpact,"TN, India",2026-12-21,fulltime,,,,,,False,,,,,"Tech Lead, Cloud & Infra Services
@@ -119,7 +202,10 @@ Come join the 140,000+ coders, tech shapers, and growth makers at Genpact and ta
 Let’s build tomorrow together.  
   
 Genpact is an Equal Opportunity Employer and considers applicants for all positions without regard to race, color, religion or belief, sex, age, national origin, citizenship status, marital status, military/veteran status, genetic information, sexual orientation, gender identity, physical or mental disability or any other characteristic protected by applicable laws. Genpact is committed to creating a dynamic work environment that values respect and integrity, customer focus, and innovation.  
-Furthermore, please do note that Genpact does not charge fees to process job applications and applicants are not required to pay to participate in our hiring process in any other way. Examples of such scams include purchasing a 'starter kit,' paying to apply, or purchasing equipment or training.",,https://in.indeed.com/cmp/Genpact,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/505bd58a0a332271212ac1b411dd3cd0,https://www.genpact.com,"New York, NY","10,000+",$1B to $5B (USD),"Genpact (NYSE: G) is a global professional services firm that makes business transformation real, driving digital-led innovation and digitally-enabled intelligent operations for our clients.",,,3.8,7903.0,,,indeed,Linux Administrator,"Chennai, Tamil Nadu, India",https://in.indeed.com/viewjob?jk=fb3d8ee0c2efe61f,50,,"Linux, RHEL, CentOS, Bash, Shell Scripting, Shell, Ansible, Incident Management","CentOS, VMware, AWS, OCI, Google Cloud, Tar, Package Management, YUM, DNF, Incident Management",patching,"ansible, bash, shell scripting, shell, automation",storage,"aws, oci, google cloud, vmware",0,True,False
+Furthermore, please do note that Genpact does not charge fees to process job applications and applicants are not required to pay to participate in our hiring process in any other way. Examples of such scams include purchasing a 'starter kit,' paying to apply, or purchasing equipment or training.",,https://in.indeed.com/cmp/Genpact,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/505bd58a0a332271212ac1b411dd3cd0,https://www.genpact.com,"New York, NY","10,000+",$1B to $5B (USD),"Genpact (NYSE: G) is a global professional services firm that makes business transformation real, driving digital-led innovation and digitally-enabled intelligent operations for our clients.",,,3.8,7902.0,,,indeed,Linux Administrator,"Chennai, Tamil Nadu, India",https://in.indeed.com/viewjob?jk=fb3d8ee0c2efe61f,50,,"Linux, RHEL, CentOS, Bash, Shell Scripting, Shell, Ansible, Incident Management","CentOS, VMware, AWS, OCI, Google Cloud, Tar, Package Management, YUM, DNF, Incident Management",patching,"ansible, bash, shell scripting, shell, automation",storage,"aws, oci, google cloud, vmware",0,True,False
+li-4503534676,linkedin,https://www.linkedin.com/jobs/view/4503534676,,Principal Linux Administrator,Oracle,"Bengaluru, Karnataka, India",2026-12-22,,,,,,,False,,,,,,,https://www.linkedin.com/company/oracle,,,,,,,,,,,,,linkedin,Linux Administrator,"Bengaluru, Karnataka, India",https://www.linkedin.com/jobs/view/4503534676,48,Linux Administrator,Linux,,,,,,0,True,False
+li-4503192249,linkedin,https://www.linkedin.com/jobs/view/4503192249,,Senior Linux Administrator,Concentrix,Greater Hyderabad Area,2026-12-22,,,,,,,False,,,,,,,https://www.linkedin.com/company/concentrix,,,,,,,,,,,,,linkedin,Linux Administrator,"Hyderabad, Telangana, India",https://www.linkedin.com/jobs/view/4503192249,48,Linux Administrator,Linux,,,,,,0,True,False
+li-4503527917,linkedin,https://www.linkedin.com/jobs/view/4503527917,,Senior Linux Administrator,Oracle,"Bengaluru, Karnataka, India",2026-12-22,,,,,,,False,,,,,,,https://www.linkedin.com/company/oracle,,,,,,,,,,,,,linkedin,Linux Administrator,"Bengaluru, Karnataka, India",https://www.linkedin.com/jobs/view/4503527917,48,Linux Administrator,Linux,,,,,,0,True,False
 in-8aac802991895876,indeed,https://in.indeed.com/viewjob?jk=8aac802991895876,https://vgreentek.oorwin.ai/#/careers/index.html/job/details/042338d46c2028808f298dec735dc7adf0c162f6?source=indeed&postedby=3,UNIX IBM AIX Senior Administrator- Bengaluru,VGreenTek,"KA, India",2026-12-22,fulltime,direct_data,hourly,1400000.0,1650000.0,INR,False,,,,,"**Job Title: UNIX IBM AIX Senior Administrator**  
 **Location: Whitefield, Bengaluru - 5 Days WFO**  
 **Job Type: Full-time**  
@@ -134,11 +220,62 @@ in-8aac802991895876,indeed,https://in.indeed.com/viewjob?jk=8aac802991895876,htt
 * Experience in server security, hardening, firewall configuration, access controls, user administration, and compliance management.
 * Strong knowledge of IT infrastructure operations, including incident, problem, and change management, along with automation and process optimization.
 * Ability to design and implement UNIX/Linux infrastructure solutions, evaluate emerging technologies, and maintain technical documentation and operational standards.",,https://in.indeed.com/cmp/Vgreentek,,,,,,,,,,,,,indeed,Linux Administrator,"Bengaluru, Karnataka, India",https://in.indeed.com/viewjob?jk=8aac802991895876,48,,"Linux, Linux Server Administration, Unix, Solaris","Solaris, Firewall, User Administration, Change Management, Infrastructure Operations",patching,automation,,,0,True,False
-li-4504365385,linkedin,https://www.linkedin.com/jobs/view/4504365385,,Infrastructure Engineer III,JPMorganChase,"Hyderabad, Telangana, India",2026-12-19,,,,,,,False,,,,,,,https://www.linkedin.com/company/jpmorganchase,,,,,,,,,,,,,linkedin,Linux Administrator,"Hyderabad, Telangana, India",https://www.linkedin.com/jobs/view/4504365385,45,Infrastructure Engineer,,,,,,,0,True,False
-li-4472097298,linkedin,https://www.linkedin.com/jobs/view/4472097298,,Lead Systems Operations Engineer,Wells Fargo,Greater Hyderabad Area,2026-12-21,,,,,,,False,,,,,,,https://www.linkedin.com/company/wellsfargo,,,,,,,,,,,,,linkedin,Linux Administrator,"Hyderabad, Telangana, India",https://www.linkedin.com/jobs/view/4472097298,45,Systems Operations Engineer,,,,,,,0,True,False
+nk-231226010361,naukri,https://www.naukri.com/job-listings-hiring-for-linux-system-administrator-l1-fourth-dimension-technologies-chennai-2-to-4-years-231226010361,,Hiring For Linux System Administrator - L1,Fourth Dimension Technologies,"Chennai, India",2026-12-23,,direct_data,yearly,400000.0,500000.0,INR,False,,,,,,,https://www.naukri.com/computer-enterprises-jobs-careers-131524,https://img.naukimg.com/logo_images/groups/v1/4712173.gif,,,,,,"Patching, Centos, Management, Linux, Linux administration, Hiring, Linux server, RED",2-4 Yrs,4.2,43.0,3.0,Work from office,naukri,Linux Administrator,"Chennai, Tamil Nadu, India",https://www.naukri.com/job-listings-hiring-for-linux-system-administrator-l1-fourth-dimension-technologies-chennai-2-to-4-years-231226010361,48,Linux System Administrator,Linux,,,,,,0,True,False
+in-84f1527770d74fae,indeed,https://in.indeed.com/viewjob?jk=84f1527770d74fae,https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/Pune/Data-Platform-Administrator_R2624446,Data Platform Administrator,Medline Industries,"MH, India",2026-12-23,fulltime,,,,,,False,,,,,"**About Medline**
+
+Medline is the largest provider of medical-surgical products and supply chain solutions serving all points of care. Through its broad product portfolio, resilient supply chain and leading clinical solutions, Medline helps healthcare providers improve their clinical, financial and operational outcomes. Headquartered in Northfield, Ill., the company employs more than 45,000 people worldwide and operates in more than 100 countries. To learn more about how Medline makes healthcare run better, visit www.medline.com.
+
+**Medline India**
+
+Medline India was established in 2010 in Pune as Global Capability Center to support Medline, headquartered in Illinois, USA. Over the years, it has grown into a 1,800+ strong team of technology, finance, and business support professionals who contribute to Medline’s global mission: to make healthcare run better. Medline India offers a dynamic and collaborative work environment with ample opportunities to learn, innovate, and grow. With a highly engaged and empowered team, Medline India plays a vital role in driving business excellence and supporting healthcare systems across the globe.
+
+**Job Summary**
+
+Technologies: Databricks | Microsoft Fabric | Linux | Azure
+  
+Role Summary
+  
+We are seeking an experienced, hands-on Data Platform Administrator to manage, maintain, and optimize enterprise data platforms, primarily Azure Databricks and Microsoft Fabric. The role requires strong Linux and system administration expertise, with responsibility for platform reliability, security, performance, automation, and production support.
+
+**Job Description**
+
+**Key Responsibilities**
+
+* Administer and manage **Databricks and Microsoft Fabric** , including workspaces, compute resources, capacities, security, and configurations.
+* Perform **Linux and system administration** , including server maintenance, patching, troubleshooting, and performance optimization.
+* Manage platform installations, upgrades, deployments, access controls, and infrastructure configurations.
+* Monitor platform health, troubleshoot production incidents, perform root cause analysis, and ensure service availability.
+* Automate operational activities using Shell scripting, Python, and platform APIs.
+* Optimize platform performance, resource utilization, and cloud infrastructure costs.
+* Support enterprise data integration applications and coordinate with cloud, infrastructure, security, and engineering teams.
+* Maintain operational procedures, monitoring, alerting, and disaster recovery readiness.
+
+**Required Skills**
+
+* **Hands-on experience administering Azure Databricks and Microsoft Fabric.**
+* **Strong Linux administration skills** , including shell scripting, troubleshooting, and system performance management.
+* Proven **system administration experience** supporting enterprise applications and infrastructure.
+* Experience with Azure cloud services, networking, storage, security, and identity management.
+* Strong production support, incident management, troubleshooting, and automation capabilities.
+
+**Preferred (not Mandatory) Skills**
+
+* System administration experience in Talend, TIBCO Data Virtualization (TDV) or any other applications.
+* Python, PowerShell, and API automation.
+* Knowledge of Spark, PySpark, and enterprise data integration platforms.
+
+**Experience & Qualifications**
+
+* **6–9 years** of relevant experience in platform, infrastructure, or system administration.
+* Minimum **2 years of hands-on experience** with Databricks and/or Microsoft Fabric, with working knowledge of both.
+* Experience supporting business-critical enterprise data platforms.
+* Bachelor’s degree in computer science, IT, or equivalent experience.",,https://in.indeed.com/cmp/Medline-Industries,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/3f75bb8fb39f180b8bcd4a9702da08de,https://www.medline.com,"Northfield, IL","10,000+",more than $10B (USD),"Medline is the largest privately held manufacturer and distributor of medical supplies uniquely positioned to provide products, education and support across the continuum of care.",,,3.2,3506.0,,,indeed,Linux Administrator,"Pune, Maharashtra, India",https://in.indeed.com/viewjob?jk=84f1527770d74fae,47,,"Linux, Linux Administration, Shell Scripting, Shell, Root Cause Analysis, Incident Management","Networking, Recovery, Disaster Recovery, Incident Management, Production Support, System Performance",patching,"shell scripting, shell, automation",storage,,1,True,False
 li-4503661692,linkedin,https://www.linkedin.com/jobs/view/4503661692,,SAP Infrastructure Support Engineer,VISEO,"Hyderabad, Telangana, India",2026-12-21,,,,,,,False,,,,,,,https://fr.linkedin.com/company/viseo,,,,,,,,,,,,,linkedin,Linux Administrator,"Hyderabad, Telangana, India",https://www.linkedin.com/jobs/view/4503661692,45,Infrastructure Support Engineer,,,,,,,0,True,False
-li-4502873347,linkedin,https://www.linkedin.com/jobs/view/4502873347,,Infrastructure Engineer,Turium Ai,"Hyderabad, Telangana, India",2026-12-21,,,,,,,False,,,,,,,https://www.linkedin.com/company/turium-ai,,,,,,,,,,,,,linkedin,Linux Administrator,"Hyderabad, Telangana, India",https://www.linkedin.com/jobs/view/4502873347,45,Infrastructure Engineer,,,,,,,0,True,False
-nk-221226016803,naukri,https://www.naukri.com/job-listings-hpc-infrastructure-support-engineer-allegis-group-bengaluru-5-to-10-years-221226016803,,HPC Infrastructure Support Engineer,Allegis Group,"Bengaluru, India",2026-12-22,,direct_data,yearly,1500000.0,2250000.0,INR,False,,,,,,,https://www.naukri.com/allegis-group-jobs-careers-10698,https://img.naukimg.com/logo_images/groups/v1/2861454.gif,,,,,,"Hpc, Infrastructure, Lsf, Infrastructure support, Kubernetes",5-10 Yrs,,,3.0,Work from office,naukri,Linux Administrator,"Bengaluru, Karnataka, India",https://www.naukri.com/job-listings-hpc-infrastructure-support-engineer-allegis-group-bengaluru-5-to-10-years-221226016803,45,Infrastructure Support Engineer,,,,,,,0,True,False
-nk-221226018308,naukri,https://www.naukri.com/job-listings-ci-cd-pipeline-infrastructure-engineer-luxoft-hyderabad-7-to-10-years-221226018308,,CI/CD Pipeline Infrastructure Engineer,Luxoft,"Hyderabad, India",2026-12-22,,,,,,,False,,,,,,,https://www.naukri.com/luxoft-jobs-careers-210236,https://img.naukimg.com/logo_images/groups/v1/1744734.gif,,,,,,"Cd, Server, Infrastructure, Microsoft Windows, Devops, Pipeline, Jenkins, Server administration",7-10 Yrs,3.5,976.0,,Work from office,naukri,Linux Administrator,"Hyderabad, Telangana, India",https://www.naukri.com/job-listings-ci-cd-pipeline-infrastructure-engineer-luxoft-hyderabad-7-to-10-years-221226018308,45,Infrastructure Engineer,,,,,,,0,True,False
+nk-231226010032,naukri,https://www.naukri.com/job-listings-cloud-ai-infrastructure-engineer-l-t-valves-larsen-toubro-l-t-chennai-3-to-6-years-231226010032,,Cloud & AI Infrastructure Engineer (L&T Valves),Larsen & Toubro (L&T),"Chennai, India",2026-12-23,,,,,,,False,,,,,,,https://www.naukri.com/larsen-toubro-l-t-jobs-careers-689,https://img.naukimg.com/logo_images/groups/v1/23318.gif,,,,,,"T, Infrastructure, IT management, Valves, Management, Infrastructure management, IT infrastructure support, Artificial Intelligence",3-6 Yrs,3.9,29701.0,,Work from office,naukri,Linux Administrator,"Chennai, Tamil Nadu, India",https://www.naukri.com/job-listings-cloud-ai-infrastructure-engineer-l-t-valves-larsen-toubro-l-t-chennai-3-to-6-years-231226010032,45,Infrastructure Engineer,,,,,,,0,True,False
+nk-221226927441,naukri,https://www.naukri.com/job-listings-senior-manager-infrastructure-engineering-kroll-llc-mumbai-hyderabad-6-to-10-years-221226927441,,"Senior Manager, Infrastructure Engineering",Kroll,"Hyderabad, Mumbai, India",2026-12-22,,,,,,,False,,,,,,,https://www.naukri.com/kroll-jobs-careers-46521,https://img.naukimg.com/logo_images/groups/v1/38648.gif,,,,,,"Acquisition, Engineering management, Microsoft Azure, Recovery, Analytics, AWS, Ansible, Senior management",6-10 Yrs,3.5,305.0,,Work from office,naukri,Linux Administrator,"Hyderabad, Telangana, India",https://www.naukri.com/job-listings-senior-manager-infrastructure-engineering-kroll-llc-mumbai-hyderabad-6-to-10-years-221226927441,45,Infrastructure Engineer,,,,,,,0,True,False
+nk-221226930287,naukri,https://www.naukri.com/job-listings-advanced-infrastructure-operations-engineer-ii-invesco-hyderabad-pvt-ltd-hyderabad-9-to-14-years-221226930287,https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Hyderabad-Telangana/Adv-Eng-II--Infra-Run_R-15941?Source=Naukri,Advanced Infrastructure Operations Engineer II,Invesco,"Hyderabad, India",2026-12-22,,,,,,,False,,,,,,,https://www.naukri.com/invesco-jobs-careers-571789,https://img.naukimg.com/logo_images/groups/v1/374224.gif,,,,,,"Calling, Microsoft Azure, Artificial Intelligence, Insurance, Operations, Investment, AWS, Amazon Ec2",9-14 Yrs,3.7,578.0,,Work from office,naukri,Linux Administrator,"Hyderabad, Telangana, India",https://www.naukri.com/job-listings-advanced-infrastructure-operations-engineer-ii-invesco-hyderabad-pvt-ltd-hyderabad-9-to-14-years-221226930287,45,Infrastructure Operations Engineer,,Infrastructure Operations,,,,,0,True,False
 li-4436197883,linkedin,https://www.linkedin.com/jobs/view/4436197883,,Cloud Platforms Infrastructure Engineer,Guidehouse,"Chennai, Tamil Nadu, India",2026-12-21,,,,,,,False,,,,,,,https://www.linkedin.com/company/guidehouse,,,,,,,,,,,,,linkedin,Linux Administrator,"Chennai, Tamil Nadu, India",https://www.linkedin.com/jobs/view/4436197883,45,Infrastructure Engineer,,,,,,,0,True,False
-nk-211226506114,naukri,https://www.naukri.com/job-listings-principal-network-infrastructure-engineer-nvidia-mumbai-hyderabad-pune-gurugram-15-to-20-years-211226506114,https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/{{VARJOBLINK})?source=Eightfold&locationHierarchy1=2fcb99c455831013ea52b82135ba3266,Principal Network Infrastructure Engineer,Nvidia,"Hyderabad, Mumbai, Pune, Gurugram, India",2026-12-21,,,,,,,False,,,,,,,https://www.naukri.com/nvidia-jobs-careers-43040,https://img.naukimg.com/logo_images/groups/v1/80560.gif,,,,,,"Automation, Network infrastructure, Networking, Change management, Monitoring, Management, OSPF, Workflow",15-20 Yrs,3.4,877.0,,Work from office,naukri,Linux System Administrator,"Hyderabad, Telangana, India",https://www.naukri.com/job-listings-principal-network-infrastructure-engineer-nvidia-mumbai-hyderabad-pune-gurugram-15-to-20-years-211226506114,45,Infrastructure Engineer,,,,,,,0,True,False
+li-4505698982,linkedin,https://www.linkedin.com/jobs/view/4505698982,,Cloud Infrastructure Engineer,WillWare Technologies,"Chennai, Tamil Nadu, India",2026-12-23,,,,,,,False,,,,,,,https://www.linkedin.com/company/willware-technologies,,,,,,,,,,,,,linkedin,Linux Administrator,"Chennai, Tamil Nadu, India",https://www.linkedin.com/jobs/view/4505698982,45,"Infrastructure Engineer, Cloud Infrastructure Engineer",,,,,,,0,True,False
+li-4487480445,linkedin,https://www.linkedin.com/jobs/view/4487480445,,Senior Core Infrastructure Engineer,Oracle,"Chennai, Tamil Nadu, India",2026-12-22,,,,,,,False,,,,,,,https://www.linkedin.com/company/oracle,,,,,,,,,,,,,linkedin,Linux Administrator,"Chennai, Tamil Nadu, India",https://www.linkedin.com/jobs/view/4487480445,45,Infrastructure Engineer,,,,,,,0,True,False
+nk-231226019934,naukri,https://www.naukri.com/job-listings-senior-infrastructure-engineer-pune-intraedge-technology-pune-10-to-16-years-231226019934,,Senior Infrastructure Engineer-Pune,IntraEdge Technology,"Pune, India",2026-12-23,,,,,,,False,,,,,,,https://www.naukri.com/intraedge-technology-jobs-careers-160660,https://img.naukimg.com/logo_images/groups/v1/4706559.gif,,,,,,"Senior, Continuous Integration, Microsoft Azure, Continuous Integration, Cd, Infrastructure, Terraform, Kubernetes",10-16 Yrs,3.9,47.0,,Hybrid,naukri,Linux Administrator,"Pune, Maharashtra, India",https://www.naukri.com/job-listings-senior-infrastructure-engineer-pune-intraedge-technology-pune-10-to-16-years-231226019934,45,Infrastructure Engineer,,,,,,,0,True,False
+nk-211226506114,naukri,https://www.naukri.com/job-listings-principal-network-infrastructure-engineer-nvidia-pune-15-to-20-years-211226506114,https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/{{VARJOBLINK})?source=Eightfold&locationHierarchy1=2fcb99c455831013ea52b82135ba3266,Principal Network Infrastructure Engineer,Nvidia,"Pune, India",2026-12-21,,,,,,,False,,,,,,,https://www.naukri.com/nvidia-jobs-careers-43040,https://img.naukimg.com/logo_images/groups/v1/80560.gif,,,,,,"Automation, Network infrastructure, Networking, Change management, Monitoring, Management, OSPF, Workflow",15-20 Yrs,3.4,879.0,,Work from office,naukri,Linux System Administrator,"Pune, Maharashtra, India",https://www.naukri.com/job-listings-principal-network-infrastructure-engineer-nvidia-pune-15-to-20-years-211226506114,45,Infrastructure Engineer,,,,,,,0,True,False
