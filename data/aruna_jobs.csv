@@ -1,6 +1,269 @@
 id,site,job_url,job_url_direct,title,company,location,date_posted,job_type,salary_source,interval,min_amount,max_amount,currency,is_remote,job_level,job_function,listing_type,emails,description,company_industry,company_url,company_logo,company_url_direct,company_addresses,company_num_employees,company_revenue,company_description,skills,experience_range,company_rating,company_reviews_count,vacancy_count,work_from_home_type,search_site,search_term,search_location,job_key,match_score,matched_roles,matched_high_priority,matched_additional,matched_patching,matched_automation,matched_storage,matched_cloud,experience_status,location_match,excluded
-nk-261226005975,naukri,https://www.naukri.com/job-listings-linux-system-administrator-clover-infotech-chennai-3-to-7-years-261226005975,,Linux System Administrator,Clover Infotech,"Chennai, India",2026-12-26,,direct_data,yearly,450000.0,550000.0,INR,False,,,,,,,https://www.naukri.com/clover-infotech-jobs-careers-4458,https://img.naukimg.com/logo_images/groups/v1/776998.gif,,,,,,"System administration, Linux administration, Linux system administration, Linux System, Redhat Linux, Administration, Linux, System",3-7 Yrs,3.2,2087.0,,Work from office,naukri,Linux System Administrator,"Chennai, Tamil Nadu, India",https://www.naukri.com/job-listings-linux-system-administrator-clover-infotech-chennai-3-to-7-years-261226005975,48,Linux System Administrator,Linux,,,,,,0,True,False
-li-4488987782,linkedin,https://www.linkedin.com/jobs/view/4488987782,,Senior Core Infrastructure Engineer,Oracle,"Hyderabad, Telangana, India",2026-12-27,,,,,,,False,,,,,,,https://www.linkedin.com/company/oracle,,,,,,,,,,,,,linkedin,Linux Administrator,"Hyderabad, Telangana, India",https://www.linkedin.com/jobs/view/4488987782,45,Infrastructure Engineer,,,,,,,0,True,False
+in-5c78fcbad88e2db5,indeed,https://in.indeed.com/viewjob?jk=5c78fcbad88e2db5,,Linux / VMware Administrator,Aurelix Technologies Private Limited,"MH, India",2026-12-28,fulltime,direct_data,monthly,30000.0,44000.0,INR,False,,,,,"**. Mandatory Technical Skills**
+
+* 3–5 years of experience in Linux System Administration.
+* Strong hands-on experience with RHEL and SUSE Linux.
+* Good understanding of RHEL and SUSE OS architecture.
+* Experience with Linux server installation, configuration, and troubleshooting.
+* Strong knowledge of LVM, RAID, file systems, and disk management.
+* Experience with OS patching, kernel upgrades, and vulnerability remediation.
+* Hands-on experience with VMware vSphere, ESXi, and vCenter from a Linux support perspective.
+* Knowledge of VMware virtual machine provisioning and troubleshooting.
+* Strong understanding of TCP/IP, DNS, DHCP, SSH, routing, and networking.
+* Good knowledge of Shell scripting.
+* Experience in production and enterprise infrastructure support.
+* Strong troubleshooting and root cause analysis skills.
+
+Pay: ₹30,000.00 - ₹44,000.00 per month
+
+Benefits:
+
+* Flexible schedule
+* Provident Fund
+
+Work Location: In person",,,,,,,,,,,,,,,indeed,Linux Administrator,"Pune, Maharashtra, India",https://in.indeed.com/viewjob?jk=5c78fcbad88e2db5,69,,"Linux, Linux System Administration, RHEL, OS Patching, Kernel Upgrade, LVM, Disk Management, Shell Scripting, Shell, Root Cause Analysis","VMware, VMware vSphere, vSphere, TCP/IP, TCP IP, DNS, DHCP, SSH, Networking, DHCP, DNS","patching, os patching, kernel upgrade","shell scripting, shell","lvm, file system, disk management","vmware, vsphere",1,False,False
+in-4491b557bc8acdc6,indeed,https://in.indeed.com/viewjob?jk=4491b557bc8acdc6,https://kyndryl.avature.net/careersmarketplace/JobDetail/Linux-Systems-Administrator/12465?qtvc=7c150a04edc9c6192935c110f25b74094597a4bab644bdfb8ce557f1a2bbe771,Linux Systems Administrator,Kyndryl,"KA, India",2026-12-28,fulltime,,,,,,False,,,,KyndrylApplicantAccommodations@Kyndryl.com,"**Job description**
+-------------------
+
+Your Role
+
+**Your Role**
+
+  
+  
+
+As a Linux Systems Administrator at Kyndryl, you’ll be responsible for supporting and maintaining Linux-based operating systems in enterprise production environments. In this role, you ensure system availability, stability, performance, and security while meeting defined service levels.
+
+  
+  
+
+**What you will do**
+
+  
+  
+
+You are a hands-on technical professional who manages server operations, resolves incidents, and troubleshoots complex system issues. Working closely with cross‑functional teams, you contribute to reliable service delivery, operational excellence, and continuous improvement across infrastructure environments.
+
+  
+  
+
+**Your Future at Kyndryl**
+
+Every position at Kyndryl offers a way forward to grow your career. We have opportunities that you won’t find anywhere else, including hands-on experience, learning opportunities, and the chance to certify in all four major platforms. Whether you want to broaden your knowledge base or narrow your scope and specialize in a specific sector, you can find your opportunity here.
+
+Job Qualifications
+
+You’re good at what you do and possess the required experience to prove it. However, equally as important – you have a growth mindset; keen to drive your own personal and professional development. You are customer-focused – someone who prioritizes customer success in their work. And finally, you’re open and borderless – naturally inclusive in how you work with others.
+
+  
+
+**Required Skills and Experience**
+
+  
+
+* 5+ years of experience administering Linux operating systems in enterprise or production environments.
+* Hands‑on experience with Red Hat, CentOS, Ubuntu, or SUSE Linux distributions.
+* Experience managing server lifecycle activities, including installation, configuration, hardening, and patching.
+* Proven experience resolving incidents and troubleshooting system and performance issues under SLAs.
+* Intermediate English proficiency for technical documentation and collaboration with global teams.
+  
+
+  
+
+**Preferred Skills and Experience**
+
+* Knowledge of user, permission, and security management (sudo, ACLs, SELinux).
+* Experience administering common Linux services such as systemd, cron, SSH, NFS, Samba, Apache, and similar.
+* Basic scripting experience for automation (Bash).
+* Experience with proactive monitoring, capacity management, and operational documentation.
+* RHCSA (Red Hat Certified System Administrator) or higher certification.
+* Linux Administrator with ECS Experience
+* Preferred SAP ECS experience.
+
+**Being you**
+-------------
+
+The “Kyn” in Kyndryl means kinship, which represents the strong bonds we have with each other, our customers and our communities. We focus on ensuring all Kyndryls feel included and we welcome people of all cultures, backgrounds, and experiences. Even if you don’t meet every requirement, we encourage you to apply. We believe in growth, and we’re excited to see what you can bring. At Kyndryl, employee feedback has told us that our number one driver of employee engagement is belonging. That sense of belonging, being a valued, respected, trusted member of the team is fundamental to our culture and fuelling great experiences for our customers. This dedication to welcoming everyone into our company means that Kyndryl gives you the ability to thrive and contribute to our culture of empathy and shared success. That’s The Kyndryl Way.
+
+**What you can expect**
+-----------------------
+
+Your career with us isn’t just a job, it’s an adventure with purpose. We offer a dynamic, hybrid-friendly culture that supports your well-being and empowers you to grow. Our Be Well programs are thoughtfully designed to support your financial, mental, physical, and social health - because we know that when you feel your best, you do your best. From your very first day, you’ll dive into impactful work that powers the systems our customers rely on every day. You won’t just contribute, you’ll make a difference, tackling meaningful projects that sharpen your skills and fuel your growth. We’re here to champion your journey. With powerful tools to chart your career path, personalized development goals aligned with your ambitions, and continuous feedback to keep you inspired and on track, you’ll have everything you need to thrive and evolve. You’ll develop in-demand skills to grow your career and achieve your ambitions with access to cutting-edge learning opportunities, from certifications with Microsoft, Google, and Amazon to coaching and hands-on experiences. And through it all, you’ll be part of a culture that values empathy, restless learning, and a devotion to shared success. We want you to thrive here, and we’re committed to helping you do just that. Ready to make an impact? Join us and help shape what’s next.
+
+**Who we are**
+--------------
+
+At Kyndryl, we run and reimagine the mission-critical technology systems that drive advantage for the world’s leading businesses. We are at the heart of progress; with proven expertise and a continuous flow of AI-powered insight, enabling smarter decisions, faster innovation, and a lasting competitive edge. For our people, Kyndryls, that means doing purposeful work that powers human progress. Join us and experience a flexible, supportive environment where your well-being is prioritized and your potential can thrive.
+
+Kyndryl, Inc. is committed to providing equal employment opportunities for persons with disabilities, including reasonable accommodations, as required by law.  
+  
+  
+  
+If you would like to request an accommodation to complete the job application or at any time during your recruitment experience due to a disability or medical condition, send an email to KyndrylApplicantAccommodations@Kyndryl.com to request assistance (please note that this email is only for accommodation requests). A member of our team will contact you within 48 hours.
+
+Go back
+
+**General information**
+-----------------------
+
+Location
+
+Bangalore, Karnataka, India
+
+Job ref
+
+R-71207
+
+Date posted
+
+12-11-2026
+
+Job area
+
+06bP - Systems Administration
+
+Remote type
+
+Partially remote
+
+Time type
+
+Full time",,https://in.indeed.com/cmp/Kyndryl,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/0fa041766388e801af9df38db401e16a,http://kyndryl.com/careers,,"10,000+",Decline to state,"We design, build, manage and modernize the mission-critical technology systems that the world depends on every day.",,,3.6,316.0,,,indeed,Linux Administrator,"Bengaluru, Karnataka, India",https://in.indeed.com/viewjob?jk=4491b557bc8acdc6,63,,"Linux, Red Hat, CentOS, NFS, Bash","CentOS, OCI, SSH, Samba, NFS, SLA",patching,"bash, automation",nfs,oci,1,True,False
+in-7001b58bb01650d3,indeed,https://in.indeed.com/viewjob?jk=7001b58bb01650d3,https://kyndryl.avature.net/careersmarketplace/JobDetail/System-Administrator/12280?qtvc=7c150a04edc9c6192935c110f25b74094597a4bab644bdfb8ce557f1a2bbe771,System Administrator,Kyndryl,"KA, India",2026-12-28,fulltime,,,,,,False,,,,KyndrylApplicantAccommodations@Kyndryl.com,"**Job description**
+-------------------
+
+Your Role
+
+**Your Role**
+
+  
+  
+
+As a System Administrator at Kyndryl, you’ll solve complex problems and identify potential future issues across the spectrum of platforms and services. You’ll be at the forefront of new technology and modernization, working with some of our biggest clients – which means some of the biggest in the world.
+  
+  
+There’s never a typical day as a System Administrator at Kyndryl, because no two projects are alike. You’ll be managing systems data for clients and providing day-to-day solutions and security compliance. You’ll oversee a queue of assignments and work directly with technicians, prioritizing tickets to deliver the best solutions to our clients.
+  
+  
+One of the benefits of Kyndryl is that we work with clients in a variety of industries, from banking to retail. Whether you want to broaden your knowledge base or narrow your scope and specialize in a specific sector, you can find your opportunity here. You’ll also get the chance to share your expertise by recommending modernization options, identifying new business opportunities, and cultivating relationships with other teams and stakeholders. Does the work get challenging at times? Yes! But you’ll collaborate with a diverse group of talented people and gain invaluable management and organizational skills, which will come in handy as you move forward in your career.
+
+  
+  
+
+**What you will do**
+
+  
+  
+
+* Perform SAP BASIS administration activities across SAP landscapes (ECC, BW, Solution Manager, S/4HANA, Java systems).
+* Monitor and maintain SAP systems to ensure high availability and optimal performance.
+* Execute SAP kernel upgrades, support package implementations, and system refreshes/copies.
+* Manage SAP transport activities and troubleshoot transport-related issues.
+* Perform client administration, user administration, and security-related BASIS tasks.
+* Monitor SAP background jobs, system logs, spool management, and interface connectivity. Prepare and maintain technical documentation, SOPs, and operational reports.
+* Support HANA database administration activities, including backups and recovery. Support cloud-based SAP environments (AWS, Azure, GCP, SAP RISE) as required.
+* Execute OS and database-level troubleshooting in collaboration with infrastructure teams. Participate in incident, problem, change, and release management processes. Provide on-call support and participate in planned maintenance activities..
+  
+
+  
+
+**Your future at Kyndryl**
+
+  
+
+Every position at Kyndryl offers a way forward to grow your career, from Junior System Administrator to Architect. We have opportunities for Cloud Hyperscalers that you won’t find anywhere else, including hands-on experience, learning opportunities, and the chance to certify in all four major platforms. One of the benefits of Kyndryl is that we work with clients in a variety of industries, from banking to retail. Whether you want to broaden your knowledge base or narrow your scope and specialize in a specific sector, you can find your opportunity here.
+
+Job Qualifications
+
+You’re good at what you do and possess the required experience to prove it. However, equally as important – you have a growth mindset; keen to drive your own personal and professional development. You are customer-focused – someone who prioritizes customer success in their work. And finally, you’re open and borderless – naturally inclusive in how you work with others.
+
+  
+  
+
+**Required Skills**
+
+  
+  
+
+* 3-5 years of SAP BASIS administration experience.
+* Strong knowledge of SAP ECC, S/4HANA, NetWeaver, and SAP HANA.
+* Experience with system monitoring, performance tuning, and troubleshooting.
+* Knowledge of SAP transport management and change management processes.
+* Experience in system copy, client copy, refresh, upgrades, and patching activities.
+* Familiarity with Linux/Unix and Windows server administration.
+* Understanding of backup, recovery, disaster recovery, and high-availability concepts.
+* Exposure to cloud platforms such as AWS, Azure, or SAP RISE environments. Good understanding of ITIL processes and ticketing tools.
+  
+
+  
+
+**Preferred Qualifications**
+
+  
+  
+
+* SAP BASIS or SAP HANA certification(not mandator. Cloud certifications (AWS, Azure, or GCP) are a plus.
+* Experience in SAP RISE operations.
+* Strong communication, customer handling, and documentation skills.
+
+**Being you**
+-------------
+
+The “Kyn” in Kyndryl means kinship, which represents the strong bonds we have with each other, our customers and our communities. We focus on ensuring all Kyndryls feel included and we welcome people of all cultures, backgrounds, and experiences. Even if you don’t meet every requirement, we encourage you to apply. We believe in growth, and we’re excited to see what you can bring. At Kyndryl, employee feedback has told us that our number one driver of employee engagement is belonging. That sense of belonging, being a valued, respected, trusted member of the team is fundamental to our culture and fuelling great experiences for our customers. This dedication to welcoming everyone into our company means that Kyndryl gives you the ability to thrive and contribute to our culture of empathy and shared success. That’s The Kyndryl Way.
+
+**What you can expect**
+-----------------------
+
+Your career with us isn’t just a job, it’s an adventure with purpose. We offer a dynamic, hybrid-friendly culture that supports your well-being and empowers you to grow. Our Be Well programs are thoughtfully designed to support your financial, mental, physical, and social health - because we know that when you feel your best, you do your best. From your very first day, you’ll dive into impactful work that powers the systems our customers rely on every day. You won’t just contribute, you’ll make a difference, tackling meaningful projects that sharpen your skills and fuel your growth. We’re here to champion your journey. With powerful tools to chart your career path, personalized development goals aligned with your ambitions, and continuous feedback to keep you inspired and on track, you’ll have everything you need to thrive and evolve. You’ll develop in-demand skills to grow your career and achieve your ambitions with access to cutting-edge learning opportunities, from certifications with Microsoft, Google, and Amazon to coaching and hands-on experiences. And through it all, you’ll be part of a culture that values empathy, restless learning, and a devotion to shared success. We want you to thrive here, and we’re committed to helping you do just that. Ready to make an impact? Join us and help shape what’s next.
+
+**Who we are**
+--------------
+
+At Kyndryl, we run and reimagine the mission-critical technology systems that drive advantage for the world’s leading businesses. We are at the heart of progress; with proven expertise and a continuous flow of AI-powered insight, enabling smarter decisions, faster innovation, and a lasting competitive edge. For our people, Kyndryls, that means doing purposeful work that powers human progress. Join us and experience a flexible, supportive environment where your well-being is prioritized and your potential can thrive.
+
+Kyndryl, Inc. is committed to providing equal employment opportunities for persons with disabilities, including reasonable accommodations, as required by law.  
+  
+  
+  
+If you would like to request an accommodation to complete the job application or at any time during your recruitment experience due to a disability or medical condition, send an email to KyndrylApplicantAccommodations@Kyndryl.com to request assistance (please note that this email is only for accommodation requests). A member of our team will contact you within 48 hours.
+
+Go back
+
+**General information**
+-----------------------
+
+Location
+
+Bangalore, Karnataka, India
+
+Job ref
+
+R-70953
+
+Date posted
+
+12-10-2026
+
+Job area
+
+05P - Systems Administration
+
+Remote type
+
+In person
+
+Time type
+
+Full time",,https://in.indeed.com/cmp/Kyndryl,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/0fa041766388e801af9df38db401e16a,http://kyndryl.com/careers,,"10,000+",Decline to state,"We design, build, manage and modernize the mission-critical technology systems that the world depends on every day.",,,3.6,316.0,,,indeed,Linux Administrator,"Bengaluru, Karnataka, India",https://in.indeed.com/viewjob?jk=7001b58bb01650d3,50,,"Linux, Unix, Kernel Upgrade","AWS, OCI, GCP, System Monitoring, Backup, Recovery, Disaster Recovery, User Administration, System Logs, ITIL, Change Management, High Availability","patching, kernel upgrade",,,"aws, oci, gcp",0,True,False
+nk-291226010277,naukri,https://www.naukri.com/job-listings-hiring-for-linux-administrator-contract-to-hire-position-radiant-systems-pune-bangalore-rural-bengaluru-8-to-13-years-291226010277,,Hiring For Linux Administrator - Contract To Hire Position,Radiant Systems,"Bengaluru, Pune, Bangalore Rural, India",2026-12-29,,,,,,,False,,,,,,,https://www.naukri.com/radiant-systems-jobs-careers-12267,https://img.naukimg.com/logo_images/groups/v1/189994.gif,,,,,,"Contracts, Hiring, Positioning, Linux administration, Administration, Unix, Linux, Unix administration",8-13 Yrs,,,,Work from office,naukri,Linux Administrator,"Bengaluru, Karnataka, India",https://www.naukri.com/job-listings-hiring-for-linux-administrator-contract-to-hire-position-radiant-systems-pune-bangalore-rural-bengaluru-8-to-13-years-291226010277,48,Linux Administrator,Linux,,,,,,0,True,False
+nk-261226005975,naukri,https://www.naukri.com/job-listings-linux-system-administrator-clover-infotech-chennai-3-to-7-years-261226005975,,Linux System Administrator,Clover Infotech,"Chennai, India",2026-12-26,,direct_data,yearly,450000.0,550000.0,INR,False,,,,,,,https://www.naukri.com/clover-infotech-jobs-careers-4458,https://img.naukimg.com/logo_images/groups/v1/776998.gif,,,,,,"System administration, Linux administration, Linux system administration, Linux System, Redhat Linux, Administration, Linux, System",3-7 Yrs,3.2,2088.0,,Work from office,naukri,Linux System Administrator,"Chennai, Tamil Nadu, India",https://www.naukri.com/job-listings-linux-system-administrator-clover-infotech-chennai-3-to-7-years-261226005975,48,Linux System Administrator,Linux,,,,,,0,True,False
 li-4456344383,linkedin,https://www.linkedin.com/jobs/view/4456344383,,Cloud Operations Engineer - Technology R&D,Signant Health,"Hyderabad, Telangana, India",2026-12-26,,,,,,,False,,,,,,,https://www.linkedin.com/company/signant-health,,,,,,,,,,,,,linkedin,Linux Administrator,"Hyderabad, Telangana, India",https://www.linkedin.com/jobs/view/4456344383,45,"Cloud Operations Engineer, Cloud Operations",,,,,,,0,True,False
-li-4462987610,linkedin,https://www.linkedin.com/jobs/view/4462987610,,Senior Network Infrastructure Engineer,NVIDIA,"Hyderabad, Telangana, India",2026-12-25,,,,,,,False,,,,,,,https://www.linkedin.com/company/nvidia,,,,,,,,,,,,,linkedin,Linux Administrator,"Hyderabad, Telangana, India",https://www.linkedin.com/jobs/view/4462987610,45,Infrastructure Engineer,,,,,,,0,True,False
-li-4490340075,linkedin,https://www.linkedin.com/jobs/view/4490340075,,Group Senior Infrastructure Engineer,DP World,"Hyderabad, Telangana, India",2026-12-25,,,,,,,False,,,,,,,https://ae.linkedin.com/company/dp-world,,,,,,,,,,,,,linkedin,Linux Administrator,"Hyderabad, Telangana, India",https://www.linkedin.com/jobs/view/4490340075,45,Infrastructure Engineer,,,,,,,0,True,False
+li-4488987782,linkedin,https://www.linkedin.com/jobs/view/4488987782,,Senior Core Infrastructure Engineer,Oracle,"Hyderabad, Telangana, India",2026-12-27,,,,,,,False,,,,,,,https://www.linkedin.com/company/oracle,,,,,,,,,,,,,linkedin,Linux Administrator,"Hyderabad, Telangana, India",https://www.linkedin.com/jobs/view/4488987782,45,Infrastructure Engineer,,,,,,,0,True,False
+li-4488597031,linkedin,https://www.linkedin.com/jobs/view/4488597031,,Senior Core Infrastructure Engineer,Oracle,"Chennai, Tamil Nadu, India",2026-12-26,,,,,,,False,,,,,,,https://www.linkedin.com/company/oracle,,,,,,,,,,,,,linkedin,Linux Administrator,"Chennai, Tamil Nadu, India",https://www.linkedin.com/jobs/view/4488597031,45,Infrastructure Engineer,,,,,,,0,True,False
+li-4505554316,linkedin,https://www.linkedin.com/jobs/view/4505554316,,Sr Engineer - Cloud Operations,Tata Communications,"Chennai, Tamil Nadu, India",2026-12-28,,,,,,,False,,,,,,,https://in.linkedin.com/company/tata-communication,,,,,,,,,,,,,linkedin,Linux Administrator,"Chennai, Tamil Nadu, India",https://www.linkedin.com/jobs/view/4505554316,45,Cloud Operations,,,,,,,0,True,False
+li-4503956637,linkedin,https://www.linkedin.com/jobs/view/4503956637,,Cloud Operations Consultant,Westernacher Consulting,"Bengaluru East, Karnataka, India",2026-12-27,,,,,,,False,,,,,,,https://de.linkedin.com/company/westernacherconsulting,,,,,,,,,,,,,linkedin,Linux Administrator,"Bengaluru, Karnataka, India",https://www.linkedin.com/jobs/view/4503956637,45,Cloud Operations,,,,,,,0,True,False
+li-4496457252,linkedin,https://www.linkedin.com/jobs/view/4496457252,,Infrastructure Engineer,IG Group,"Bengaluru, Karnataka, India",2026-12-28,,,,,,,False,,,,,,,https://uk.linkedin.com/company/iggroup,,,,,,,,,,,,,linkedin,Linux Administrator,"Bengaluru, Karnataka, India",https://www.linkedin.com/jobs/view/4496457252,45,Infrastructure Engineer,,,,,,,0,True,False
+li-4506830214,linkedin,https://www.linkedin.com/jobs/view/4506830214,,Cloud Operations Administrator,Accenture in India,"Bengaluru, Karnataka, India",2026-12-28,,,,,,,False,,,,,,,https://in.linkedin.com/company/accentureindia,,,,,,,,,,,,,linkedin,Linux Administrator,"Bengaluru, Karnataka, India",https://www.linkedin.com/jobs/view/4506830214,45,Cloud Operations,,,,,,,0,True,False
+nk-281226503928,naukri,https://www.naukri.com/job-listings-sr-it-infrastructure-engineer-nuvacore-bengaluru-5-to-10-years-281226503928,https://jobs.lever.co/nuvacore/1aad2849-3fcb-4bfb-9c20-c21a1774e417,Sr IT Infrastructure Engineer,Nuvacore,"Bengaluru, India",2026-12-28,,,,,,,False,,,,,,,https://www.naukri.com/nuvacore-jobs-careers-126010229,https://img.naukimg.com/logo_images/groups/v1/12621441.gif,,,,,,"Debugging, Docker, SR, Enterprise Storage, EDA, Storage, Administration, AWS",5-10 Yrs,,,,Work from office,naukri,Linux System Administrator,"Bengaluru, Karnataka, India",https://www.naukri.com/job-listings-sr-it-infrastructure-engineer-nuvacore-bengaluru-5-to-10-years-281226503928,45,"Infrastructure Engineer, IT Infrastructure Engineer",,,,,,,0,True,False
+nk-291226018127,naukri,https://www.naukri.com/job-listings-infrastructure-engineer-ai-and-data-platforms-gspann-hyderabad-pune-gurugram-8-to-13-years-291226018127,,Infrastructure Engineer: AI and Data Platforms,GSPANN,"Hyderabad, Pune, Gurugram, India",2026-12-29,,,,,,,False,,,,,,,https://www.naukri.com/gspann-jobs-careers-168283,https://img.naukimg.com/logo_images/groups/v1/1185500.gif,,,,,,"Microsoft Azure, Palantir, API, Functional, Infrastructure, Infrastructure Architecture, Azure Logic Apps, Artificial Intelligence",8-13 Yrs,3.9,698.0,4.0,Work from office,naukri,Linux Administrator,"Hyderabad, Telangana, India",https://www.naukri.com/job-listings-infrastructure-engineer-ai-and-data-platforms-gspann-hyderabad-pune-gurugram-8-to-13-years-291226018127,45,Infrastructure Engineer,,,,,,,0,True,False
+nk-281226019745,naukri,https://www.naukri.com/job-listings-openshift-administrator-infrastructure-engineer-bangalore-night-shift-lester-infoservices-bengaluru-3-to-5-years-281226019745,,Openshift Administrator(Infrastructure Engineer)_Bangalore_Night Shift,Lester Infoservices,"Bengaluru, India",2026-12-28,,,,,,,False,,,,,,,https://www.naukri.com/lester-infoservices-jobs-careers-714649,https://img.naukimg.com/logo_images/groups/v1/4608697.gif,,,,,,"Continuous Integration, Virtualization, Engineering Support, Infrastructure, Grafana, Prometheus, Kubernetes, Redhat Linux",3-5 Yrs,2.9,180.0,2.0,Work from office,naukri,Linux System Administrator,"Bengaluru, Karnataka, India",https://www.naukri.com/job-listings-openshift-administrator-infrastructure-engineer-bangalore-night-shift-lester-infoservices-bengaluru-3-to-5-years-281226019745,45,Infrastructure Engineer,,,,,,,0,True,False
